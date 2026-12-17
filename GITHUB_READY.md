@@ -5,7 +5,7 @@ disclaimer at the end.
 
 | item | state | evidence |
 |---|---|---|
-| `Code/`, `Documents/` and `media/` at top level | PASS | folder layout; `Code/` 103 files (101 shipped files plus `MANIFEST.json` and `MANIFEST.counts`), `Documents/` 21 files, `media/` 3 recordings built from the current build |
+| `Code/`, `Documents/` and `media/` at top level | PASS | folder layout; `Code/` 103 files (101 shipped files plus `MANIFEST.json` and `MANIFEST.counts`), `Documents/` 13 files, `media/` 3 recordings built from the current build |
 | README.md present at the repository root | PASS | `README.md` beside `Code/` is the GitHub landing page, the one a visitor reads first; `Code/README.md` is the detailed reference behind it. Three recordings sit in `media/`, built from the current build's own output and from real graph rows; `Documents/README_AR.md` is the Arabic summary |
 | LICENSE | **not added, deliberately** | the owner has not confirmed rights. Recommendation: MIT for the code and CC BY 4.0 for the data and documents, to be confirmed by the author and the university before any licence file is added. No licence file is present, so the default is all rights reserved |
 | .gitignore | PASS | `Code/.gitignore` excludes `.env`, local Neo4j state and caches, and keeps `.env.example`. Checked the way it matters: in a throwaway repository, `git add -A` stages `.env.example` and never `.env` |
