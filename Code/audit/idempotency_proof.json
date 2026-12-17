@@ -1,0 +1,98 @@
+{
+ "digest_scope": "The sha256 values are canonical over content: every node's label, business key and property map with its keys sorted inside the query, and every relationship's type, endpoints and property map likewise. They do not depend on property insertion order, so a different machine that loads the same input bytes can reproduce them. What they do NOT claim: they are a before/after comparison taken on one store in one run, not a signature of the release. The portable evidence for idempotency is the write counters (nodes_created=0, relationships_created=0, properties_set only from re-setting the same values) and the verifier's own independent load from the shipped bytes.",
+ "counts": {
+  "nodes": 44461,
+  "relationships": 104210
+ },
+ "rendered_line_note": "count is the graph's own answer (count(n) / count(r)). rendered_lines is how many lines the digest actually hashed, recorded separately on purpose: the first version of this proof hashed cypher-shell's printed output, where a long property list wraps over several lines, so 44,461 nodes printed 44,469 lines. With the driver the two numbers agree, and keeping both makes that difference visible instead of being read as eight extra nodes.",
+ "loader": "cypher/neo4j_schema_and_load.cypher",
+ "statements_replayed": 107,
+ "write_counters": {
+  "contains_updates": 14,
+  "nodes_created": 0,
+  "nodes_deleted": 0,
+  "properties_set": 370799,
+  "relationships_created": 0,
+  "relationship_deleted": 0,
+  "labels_added": 0,
+  "labels_removed": 0,
+  "indexes_added": 0,
+  "indexes_removed": 0,
+  "constraints_added": 0,
+  "constraints_removed": 0,
+  "contains_system_updates": 0,
+  "system_updates": 0
+ },
+ "value_digest_before": {
+  "nodes": {
+   "count": 44461,
+   "rendered_lines": 44461,
+   "sha256": "dc07f9ad7d4bba32105c955078e993a19e9f1d2c0bc7701154f2a806e488f069"
+  },
+  "relationships": {
+   "count": 104210,
+   "rendered_lines": 104210,
+   "sha256": "cb78ca80e8c32dc44db90f61e9afb82217c678041d0f9dc7b4c16214d0bccc0a"
+  }
+ },
+ "value_digest_after": {
+  "nodes": {
+   "count": 44461,
+   "rendered_lines": 44461,
+   "sha256": "dc07f9ad7d4bba32105c955078e993a19e9f1d2c0bc7701154f2a806e488f069"
+  },
+  "relationships": {
+   "count": 104210,
+   "rendered_lines": 104210,
+   "sha256": "cb78ca80e8c32dc44db90f61e9afb82217c678041d0f9dc7b4c16214d0bccc0a"
+  }
+ },
+ "unchanged": true,
+ "line_diff": {
+  "nodes": {
+   "changed_lines": 0,
+   "sample": [],
+   "lines_before": 44469,
+   "lines_after": 44469
+  },
+  "relationships": {
+   "changed_lines": 0,
+   "sample": [],
+   "lines_before": 104210,
+   "lines_after": 104210
+  }
+ },
+ "proved_at": "2026-12-17T13:06:19+02:00",
+ "engine": "Neo4j 4.4.28 Community, native install on this machine (Docker is not installed here; the compose path is reviewed statically only)",
+ "import_dir_confirmed": "/tmp/r442/Code/data/neo4j_import",
+ "input_files": 27,
+ "input_hashes": {
+  "alias_map.csv": "3fa3f8716dc60e352d7c73d2ffeb9dbdfd33b92149dd54f9aa8c7ea0f205066f",
+  "all_claim_rows.csv": "3d7a26493a966abaa2d1d807dfdf45cb848af4e2234f3b3b32133b8292c90adf",
+  "atc_groups.csv": "4243bfcc6ec851dd5116c42f1679495cfd3c2567ff748c0d4fce045537dadded",
+  "class_rule_requirements.csv": "68d2a2c83d6089807e0e8c04869b49d2d6f36d008bf39896a0603210d88827db",
+  "class_rules.csv": "04aac467b141472809b21ef742a9222c60d5b687371a6dc3ae62eebc0a7c21a3",
+  "condition_canonical_map.csv": "88afeec915ba01d32aa739c2fc893760559665fe50a34955ea8501e33a6b4608",
+  "conditions.csv": "c1d2adf838e113f3e3a1ffd067750fad91e68ea9791f680c6e53fb8107ff64ce",
+  "conflict_register.csv": "2c3fe0aeb7af411b6e5a07065ef732d239b77400acf258014b5952accdab4594",
+  "contraindication_superseded.csv": "80b4c3a57335c5e9470642ace7578f61c54cc9fed333e22a3f7e16185dd47b8f",
+  "contraindications.csv": "c41bc88afe24990a67cf20bb714804349bf99062f8b57b86ea3a51f733c0eff9",
+  "drug_classes.csv": "30ac9c85592b790d6b683b248c0ada785206345d7b91b4829f4d9c02945dbfcf",
+  "food_members.csv": "1baef6542ad5c732dddf1f8b88fbe0865d594ac004de6b6d74868e64326282db",
+  "ingredient_alias_map.csv": "1ee4e28c2fdee72d12a7fb97d9041c31e4a2739db26bed1ae93a9e2dce24f39c",
+  "ingredient_arabic.csv": "eecf2840fbf4451b3acbbf2bec544548bb95258bc3156232fedad344874e4630",
+  "ingredient_class.csv": "e5d8382fe0f8eab73eb21239abcfb946658993b71432f5446234e53618b1fb4e",
+  "ingredient_salt_synonym_map.csv": "dc30b917e6ca796b34216592f93001702d0cb554e773fd1bf4d3069c583d8bf4",
+  "ingredients.csv": "8ba307b5ad96f8eb933b1c7e122d9e442b491bd5bd1e770661733ca592c28ebf",
+  "interaction_escalations.csv": "799246108f7d40d5b454fb16ec9fb25f9c27d574dfbec69df8c6c992b4467085",
+  "interaction_members.csv": "5e82e03051e5b4bb8733ca5edfaa026a408481f0b57b7a403c1a1af979b1b3a9",
+  "interactions.csv": "13bc992d79196a73c872c8238d43a4472116eb3824883fba0712812b5113900d",
+  "near_duplicate_decisions.csv": "aac895e4b3e59274aa54b52d11e5368ca0fbf88b06b00758efd46ffee9d94eb3",
+  "no_documented_interaction_found.csv": "5897154290466e8beb0df74b257f373ec4da9df4051e0c13d8cbc114586d6ef1",
+  "product_ingredient.csv": "7bc9968a1d7361c971b48cfc0f7ed11413770f5f3ecd6aefd2a16a9c97db29a3",
+  "products.csv": "390f002579b01ee339c7b9daa47e99b178765362faa7a358c0ad8ec4705e3500",
+  "products_full.csv": "9559233faad74c6ba54be396aae500c15c91febc35e31cbb1fa8a30d01038575",
+  "publishable_contraindications.csv": "79f6761f95340e74a1078c464dc7d12a975fe480b41dc83e19b7690a7385adc5",
+  "sources.csv": "c71edeb3db202e5ab7bb55718c8127cac624eddd1a18f95ead99640c73f2c4de"
+ }
+}
