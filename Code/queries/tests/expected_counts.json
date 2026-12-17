@@ -60,7 +60,7 @@
   },
   "11_unreachable_absences.cypher": {
    "params": {},
-   "rows": 62
+   "rows": 61
   },
   "_disclaimer.cypher": {
    "params": {},

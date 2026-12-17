@@ -10,6 +10,6 @@ PASS 07_search_bare_fragment.cypher     rows=50    rows for the fragment
 PASS 08_figure_neighbourhood.cypher     rows=12    the neighbourhood used in the module document
 PASS 09_ingredient_arabic.cypher        rows=1     one explicit message row, never empty
 PASS 10_search_tolerant.cypher          rows=25    labelled spelling variants
-PASS 11_unreachable_absences.cypher     rows=62    the composite absence records
+PASS 11_unreachable_absences.cypher     rows=61    the composite absence records
 
 11 queries, 0 failed

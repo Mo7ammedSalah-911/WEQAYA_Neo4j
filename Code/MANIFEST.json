@@ -2,7 +2,7 @@
  "archive": "WEQAYA Part 07 delivery folders",
  "revision": "R442",
  "generated": "2026-12-17",
- "file_count": 110,
+ "file_count": 112,
  "note": "This manifest describes exactly the files that ship inside Code/. It does not cover Documents/ or the landing README.md and GITHUB_READY.md that sit beside Code/ at the delivery root, and it does not list itself.",
  "counts": {
   "claim_rows": 10106,
@@ -12,7 +12,7 @@
   "products_delivered": 15116,
   "sources": 2491,
   "nodes": 44497,
-  "relationships": 104314,
+  "relationships": 104319,
   "counts_from_graph": "audit/load_verification.json"
  },
  "files": [
@@ -38,18 +38,18 @@
   },
   {
    "path": "COVERAGE.md",
-   "sha256": "3b832b9baae591f914451840ad2294390099d9994b160272d873860e4afedd7c",
-   "bytes": 4780
+   "sha256": "6f340840deb8a3fa103783a5323c0377a9d72ed491d24335960f1160a0906eed",
+   "bytes": 4782
   },
   {
    "path": "MANIFEST.counts",
-   "sha256": "78a3ba58a4ba24aa97d17312b804fa1d79af16b06b72a6b5922857ca0747682f",
+   "sha256": "e7cda12e19041d7bc38f92936a13650526da4670c1fcad428a36e1436e75c618",
    "bytes": 301
   },
   {
    "path": "README.md",
-   "sha256": "997ebd02fcb85ecb8646fe8356b5f63ab4b653fef6b5d3cbfdb1d964914bcf52",
-   "bytes": 20595
+   "sha256": "a4408a84cc570f26255462d7ab913d4ba4d43d0af2cd31d4f55684544f5c86e6",
+   "bytes": 20598
   },
   {
    "path": "REMAINING_WORK.md",
@@ -68,7 +68,7 @@
   },
   {
    "path": "VERSION.txt",
-   "sha256": "02764e9b017d14a9892bf6a63c021513f9144372c6df3ea399aa76296b32cf3a",
+   "sha256": "f6e2c2d23ebcb93dcf67d1860527bb59a3d06e5edd51f9245023dbbe9434ebf5",
    "bytes": 173
   },
   {
@@ -143,8 +143,8 @@
   },
   {
    "path": "audit/load_verification.json",
-   "sha256": "0e9bc3a7fb20201a40e21c49b7f035b6319969f36a8336f294382a00b577befc",
-   "bytes": 1609
+   "sha256": "5d564570e41d815d6e7edb818a8df420afc8128e2b8c7ba7e36b7f276d1a8afc",
+   "bytes": 1610
   },
   {
    "path": "audit/near_duplicate_check.txt",
@@ -168,8 +168,8 @@
   },
   {
    "path": "cypher/neo4j_schema_and_load.cypher",
-   "sha256": "4a7f923e7ee3712b0c5d0ee887d771050040885548c29b25419bb2764c1c0c9b",
-   "bytes": 87326
+   "sha256": "a5bde04e898a2f083a0b289f3df42d9bd66ac76efd2e5d12a0035fac99cba6ca",
+   "bytes": 87593
   },
   {
    "path": "data/neo4j_import/alias_map.csv",
@@ -278,8 +278,8 @@
   },
   {
    "path": "data/neo4j_import/no_documented_interaction_found.csv",
-   "sha256": "5897154290466e8beb0df74b257f373ec4da9df4051e0c13d8cbc114586d6ef1",
-   "bytes": 589617
+   "sha256": "332c08c89b84b5ac8fe8152e2d1117d53b7f7cee3b4a890c2dc47ff582bd4826",
+   "bytes": 589607
   },
   {
    "path": "data/neo4j_import/product_ingredient.csv",
@@ -507,6 +507,11 @@
    "bytes": 5091
   },
   {
+   "path": "scripts/graph_counts.py",
+   "sha256": "3f4bfb0bf5ea3c2d7034a32c7703f903c4eda951185f50c0249551800a27f749",
+   "bytes": 3399
+  },
+  {
    "path": "scripts/graph_digest.py",
    "sha256": "3795ae364e2846ad540f35eb5dfec757060859c73dcf7114e8339fc988858feb",
    "bytes": 2251
@@ -555,6 +560,11 @@
    "path": "scripts/search_keys.py",
    "sha256": "41e388e130b1167c6a97848e8114ccbaa134a695a9e692f6ac90017700a6f379",
    "bytes": 3235
+  },
+  {
+   "path": "scripts/sweep_data.py",
+   "sha256": "2b42c60beed0476f53717294e886a1d92dbe533f63a9eb67c0a0c3de0a39b3ce",
+   "bytes": 9664
   },
   {
    "path": "scripts/verify_release.py",

@@ -942,11 +942,13 @@ MATCH (a:Absence {absence_id: r.absence_id}), (s:Source {id: r.source_id})
 MERGE (a)-[:ABSENCE_EVIDENCE]->(s);
 
 // F2/R440. ABSENCE_FOR_PAIR: the absence records that name a combination, and only those.
-// 62 Absence nodes name composites that have no single ActiveIngredient node, so no ingredient query can ever
-// reach them. 18 of them are exactly two existing ingredient names joined by '+', all with the finding
-// no_documented_interaction_found; those 18 get an edge to BOTH members (36 edges). The other 44 stay unlinked on
+// 61 Absence nodes name composites that have no single ActiveIngredient node, so no ingredient query can ever
+// reach them. 20 of them are exactly two existing ingredient names joined by '+', all with the finding
+// no_documented_interaction_found; those 20 get an edge to BOTH members (40 edges). The other 41 stay unlinked on
 // purpose: they name lists or conditional groups ('zinc (other drugs)', 'melatonin (CYP3A substrates)'), and a
-// query cannot tell which members a reader means. A pair absence is surfaced only when BOTH members are present,
+// query cannot tell which members a reader means. R442 sweep: two records that named a pair in prose
+// ('paliperidone with lithium', 'haloperidol with warfarin') now carry the '+' form the loader reads, and
+// 'carbocisteine' now carries the vocabulary spelling 'carbocysteine', so all three reach their ingredient. A pair absence is surfaced only when BOTH members are present,
 // because a combination's absence says nothing about either drug alone.
 LOAD CSV WITH HEADERS FROM 'file:///no_documented_interaction_found.csv' AS r
 WITH r, split(r.ingredient, '+') AS parts
@@ -962,7 +964,7 @@ SET a.is_pair_absence = true, a.pair_members = [n1, n2];
 // V126. Absence nodes in the graph. This counts NODES, not records that reach an ingredient, and it used to carry the
 // V124 label as well, which made one number mean two things.
 // MATCH (a:Absence) RETURN count(a); // 1,095 absence nodes (R229s removed four self-contradictory records and kept five whose absence row is the evidence for their status; R229u split twelve rows that carried a semicolon list of source ids into one row each, which added 15)
-// MATCH (a:Absence) WHERE NOT (a)<-[:ABSENCE_RECORD]-(:ActiveIngredient) RETURN count(a); // 62 nodes carry no ingredient edge: they name composites such as clindamycin+erythromycin, which were never single ingredient nodes. 1,033 of the 1,095 are reachable from an ingredient.
+// MATCH (a:Absence) WHERE NOT (a)<-[:ABSENCE_RECORD]-(:ActiveIngredient) RETURN count(a); // 61 nodes carry no ingredient edge: they name composites such as clindamycin+erythromycin, which were never single ingredient nodes. 1,034 of the 1,095 are reachable from an ingredient.
 
 // V125. Absence nodes that cannot reach their Source in one hop (R229u). The earlier form of this check asked only
 // whether source_id was blank, so twelve rows carrying 'S161;S162' passed it while no join from Absence to Source

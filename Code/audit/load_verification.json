@@ -1,7 +1,7 @@
 {
  "counts": {
   "nodes": 44497,
-  "relationships": 104314,
+  "relationships": 104319,
   "interactions": 6854,
   "condition_rows": 3252,
   "sources": 2491,
@@ -12,8 +12,8 @@
  "relationship_types": {
   "ABOUT": 171,
   "ABSENCE_EVIDENCE": 1096,
-  "ABSENCE_FOR_PAIR": 36,
-  "ABSENCE_RECORD": 1034,
+  "ABSENCE_FOR_PAIR": 40,
+  "ABSENCE_RECORD": 1035,
   "ALIAS_OF": 355,
   "CAUTION_IN": 1631,
   "CITES_SOURCE": 15391,
@@ -45,7 +45,7 @@
   "Product": 25061,
   "Source": 2491
  },
- "loaded_at": "2026-12-17T15:56:34+02:00",
+ "loaded_at": "2026-12-17T16:55:10+02:00",
  "engine": "Neo4j 4.4.28 Community, native install, Java 11.0.30",
  "checks": {
   "V130_flag_mismatch": 0,

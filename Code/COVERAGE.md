@@ -12,8 +12,8 @@ be used to decide whether a medicine is safe for anyone.
 |---|---|
 | Active ingredient names (denominator) | 2,788 |
 | `coverage_status = covered` (a member of at least one interaction row) | 1,039 (37 per cent) |
-| `coverage_status = absence_only` (only the absence layer has a record) | 996 (36 per cent) |
-| `coverage_status = not_covered` (no statement either way) | 753 (27 per cent) |
+| `coverage_status = absence_only` (only the absence layer has a record) | 997 (36 per cent) |
+| `coverage_status = not_covered` (no statement either way) | 752 (27 per cent) |
 
 `coverage_status` has exactly three values and each one is a statement about this dataset, never about a
 medicine. `not_covered` means the graph holds no statement about the name: that is a gap, not a statement that
@@ -39,7 +39,7 @@ relying on it. The graph is a research artefact and a starting point for a pharm
 | Absence records | 1,096 |
 | - meaning "searched, nothing documented" | 475 |
 | - register-coverage statuses (not an absence at all) | 621 |
-| Absence records naming an exact two-ingredient combination | 18 of 52 two-part names are two real ingredient nodes; 36 edges |
+| Absence records naming an exact two-ingredient combination | 20 of 54 two-part names are two real ingredient nodes; 40 edges |
 
 A documented absence records that the cited sources were searched for that ingredient, or for that exact
 combination, and nothing was documented. It is not evidence that the combination is safe, and an absence about

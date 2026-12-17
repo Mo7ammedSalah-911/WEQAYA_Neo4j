@@ -1,6 +1,6 @@
 # Secret and personal-data scan
 
-Files scanned: 110
+Files scanned: 112
 
 No secrets, keys, tokens or personal email addresses found in the shipped text files.
 

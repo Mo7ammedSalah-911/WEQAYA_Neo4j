@@ -27,19 +27,19 @@ differs from the data, so a stale figure cannot survive a check run.
 | Sources | 2,491 |
 | Absence records | 1,096 |
 | Absence records that mean "nothing documented" | 475 of 1,096 |
-| Absence records naming an exact two-ingredient combination | 18 of 52 two-part names are two real ingredient nodes; 36 ABSENCE_FOR_PAIR edges in the graph |
+| Absence records naming an exact two-ingredient combination | 20 of 54 two-part names are two real ingredient nodes; 40 ABSENCE_FOR_PAIR edges in the graph |
 | Ingredient rows with an ATC code | 1,557 (1,173 high, 353 medium, 31 low confidence); 1,236 uncoded |
 | Pair keys carrying more than one row | 0 (0 with two rows, 0 with three) |
 | Alias edges | 355 from 1,267 map rows |
 | Active ingredient names (the coverage denominator) | 2,788 |
 | Names with coverage_status covered | 1,039 of 2,788 |
-| Names with coverage_status absence_only | 996 of 2,788 - absence records, no interaction row |
-| Names with coverage_status not_covered | 753 of 2,788 - no statement either way, not a statement of safety |
+| Names with coverage_status absence_only | 997 of 2,788 - absence records, no interaction row |
+| Names with coverage_status not_covered | 752 of 2,788 - no statement either way, not a statement of safety |
 | Search, the four bare fragments the Search section quotes | "paracet" 292, "augmentin" 12, "فيتامين" 176, "الباراسيتامول" 11 |
 | Search, what the consonant key answers | "paracetmol" 292, "banadol" 14, "panadl" 14 |
 | Product rows carrying a consonant search key | 25,060 of 25,061 |
 | Nodes in the loaded graph | 44,497 |
-| Relationships in the loaded graph | 104,314 |
+| Relationships in the loaded graph | 104,319 |
 <!-- END GENERATED STATE TABLE -->
 
 `COVERAGE.md` is generated from the same data and says what these numbers do and do not mean: how many names

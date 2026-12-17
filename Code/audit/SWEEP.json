@@ -1,0 +1,164 @@
+{
+ "checks": [
+  {
+   "check": "member rows pointing at an interaction id that is not in interactions.csv",
+   "count": 0,
+   "bucket": "fixable",
+   "detail": "the member row is the defect, not the interaction"
+  },
+  {
+   "check": "member rows naming an ingredient that is not in ingredients.csv and is not a food",
+   "count": 0,
+   "bucket": "fixable",
+   "detail": ""
+  },
+  {
+   "check": "interaction rows whose source_ids is empty or names a source that is not in sources.csv",
+   "count": 0,
+   "bucket": "fixable",
+   "detail": ""
+  },
+  {
+   "check": "condition rows whose source_ids is empty or names a missing source",
+   "count": 0,
+   "bucket": "fixable",
+   "detail": ""
+  },
+  {
+   "check": "product-ingredient rows pointing at a medicine_id that is not in products_full.csv",
+   "count": 0,
+   "bucket": "fixable",
+   "detail": ""
+  },
+  {
+   "check": "product-ingredient rows naming an ingredient that is not in ingredients.csv",
+   "count": 0,
+   "bucket": "fixable",
+   "detail": ""
+  },
+  {
+   "check": "class-rule requirements pointing at a rule or a class that does not exist",
+   "count": 0,
+   "bucket": "fixable",
+   "detail": ""
+  },
+  {
+   "check": "absence rows naming one ingredient under a qualifier the vocabulary does not carry",
+   "count": 5,
+   "bucket": "not_a_problem",
+   "detail": "acetylcysteine (injection), melatonin (CYP3A substrates), zinc (other drugs), zinc (other "
+  },
+  {
+   "check": "absence rows naming a combination or a class phrase rather than one ingredient",
+   "count": 61,
+   "bucket": "not_a_problem",
+   "detail": "a documented absence can be about a pair or a class, and those are recorded as the source phrased them"
+  },
+  {
+   "check": "interaction rows sharing a pair_key with another row (the loader merges on pair_key)",
+   "count": 0,
+   "bucket": "fixable",
+   "detail": ""
+  },
+  {
+   "check": "interaction rows with a severity outside the closed set",
+   "count": 0,
+   "bucket": "fixable",
+   "detail": ""
+  },
+  {
+   "check": "interaction rows with an empty evidence_level",
+   "count": 0,
+   "bucket": "source_lacks",
+   "detail": "the row was graded from a label that states no study type"
+  },
+  {
+   "check": "interaction rows with an empty quotation",
+   "count": 4522,
+   "bucket": "source_lacks",
+   "detail": "the fetched text is not in the archive, so a quotation cannot be recovered without re-fetching"
+  },
+  {
+   "check": "condition rows with a level outside the closed set",
+   "count": 0,
+   "bucket": "fixable",
+   "detail": ""
+  },
+  {
+   "check": "condition rows with an empty quotation",
+   "count": 1863,
+   "bucket": "source_lacks",
+   "detail": ""
+  },
+  {
+   "check": "rows with a route_scope that is empty or not a route list",
+   "count": 0,
+   "bucket": "fixable",
+   "detail": ""
+  },
+  {
+   "check": "interaction rows whose pair_key does not match their own members",
+   "count": 1,
+   "bucket": "not_a_problem",
+   "detail": "the row keys on the classes it was written about, not on the members: IX-07999 key='ace inhibitor|diuretic|nsaid' members=['furosemide', 'ibuprofen', 'ramipril']"
+  },
+  {
+   "check": "interaction rows whose arity does not match their member count",
+   "count": 0,
+   "bucket": "fixable",
+   "detail": ""
+  },
+  {
+   "check": "interaction rows whose two members are the same ingredient",
+   "count": 0,
+   "bucket": "fixable",
+   "detail": ""
+  },
+  {
+   "check": "product rows with no English name",
+   "count": 0,
+   "bucket": "source_lacks",
+   "detail": ""
+  },
+  {
+   "check": "product rows with no Arabic name",
+   "count": 0,
+   "bucket": "source_lacks",
+   "detail": ""
+  },
+  {
+   "check": "ingredient names that appear twice in ingredients.csv",
+   "count": 0,
+   "bucket": "fixable",
+   "detail": ""
+  },
+  {
+   "check": "ingredient rows with an ATC code that is not a level-5 code",
+   "count": 0,
+   "bucket": "fixable",
+   "detail": ""
+  },
+  {
+   "check": "ingredient rows with no ATC code",
+   "count": 1236,
+   "bucket": "source_lacks",
+   "detail": "WHO publishes no level-5 code for herbals, elements, excipients and non-substances"
+  },
+  {
+   "check": "source rows with no url or no section reference",
+   "count": 0,
+   "bucket": "source_lacks",
+   "detail": "a monograph with no numbered section is cited by its title"
+  }
+ ],
+ "rows": {
+  "interactions": 6854,
+  "members": 13723,
+  "conditions": 3252,
+  "sources": 2491,
+  "ingredients": 2793,
+  "products": 25061,
+  "product_ingredient": 53033,
+  "absences": 1096
+ }
+}
