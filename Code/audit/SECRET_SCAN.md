@@ -1,8 +1,12 @@
 # Secret and personal-data scan
 
-Files scanned: 112
+Files scanned: 110
+
+Not scanned (self-reference):
+- `audit/SECRET_SCAN.md`: the generated report can repeat matches from earlier runs.
+- `scripts/scan_secrets.py`: the scanner documents the patterns it detects.
 
 No secrets, keys, tokens or personal email addresses found in the shipped text files.
 
-Every script reads the password from NEO4J_PASSWORD. No script carries a default for it: the `${VAR:-literal}` pattern above is checked on every run so that one cannot come back.
-The compose file requires the variable and stops with a message when it is missing.
+Shell defaults for credential variables are checked for literal values.
+The compose file requires NEO4J_PASSWORD and stops with a message when it is missing.

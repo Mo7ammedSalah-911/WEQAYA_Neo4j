@@ -13,7 +13,8 @@ for an assignment, so the literal password in that default was never reported. T
 A local virtual environment is skipped, and the report says so. It is not a shipped file: git ignores it, `pip
 install -r requirements.txt` rebuilds it, and the packages inside it carry their authors' email addresses, so
 scanning it reported third-party contact details as findings and failed this check for every reader who followed
-the README's own setup step. Nothing else is skipped, so the files that ship are still scanned in full.
+the README's own setup step. The scanner's source and generated report are also skipped and listed separately,
+because they can contain examples or findings that would match the rules.
 """
 import os
 import re
@@ -40,13 +41,29 @@ PATTERNS = [
 # database bound to 127.0.0.1: it is reported below as a statement, not as a finding.
 ALLOWED = {('.env.example', 'neo4j password'),
            ('.env.example', 'shell fallback password')}
-# The scanner cannot scan its own signature: the pattern it looks for is written out in this file, and the report it
-# writes then carries the same string. Both are excluded by path rather than by pattern.
-SELF = {'scripts/scan_secrets.py', os.path.join('audit', 'SECRET_SCAN.md')}
+# Exclude these specific files, not every file with the same name. File identity avoids comparing Windows and
+# POSIX path spellings, and also recognises a second path to the same file.
+REPORT = os.path.join(ROOT, 'audit', 'SECRET_SCAN.md')
+SELF_REFERENCES = (
+    (os.path.abspath(__file__), 'the scanner documents the patterns it detects'),
+    (REPORT, 'the generated report can repeat matches from earlier runs'),
+)
+
+
+def self_reference(path):
+    for target, reason in SELF_REFERENCES:
+        try:
+            if os.path.samefile(path, target):
+                return reason
+        except FileNotFoundError:
+            # The generated report may not exist on the first run.
+            continue
+    return None
 
 
 def main():
     findings, allowed, scanned, skipped = [], [], 0, []
+    excluded = []
     for base, dirs, files in os.walk(ROOT):
         keep = []
         for d in dirs:
@@ -63,14 +80,16 @@ def main():
             ext = os.path.splitext(f)[1].lower()
             if ext not in TEXT_EXT and not f.endswith(('.gitignore', '.gitattributes')):
                 continue
+            rel = os.path.relpath(path, ROOT)
+            reason = self_reference(path)
+            if reason:
+                excluded.append((rel.replace(os.sep, '/'), reason))
+                continue
             try:
                 text = open(path, encoding='utf-8').read()
             except (UnicodeDecodeError, OSError):
                 continue
             scanned += 1
-            rel = os.path.relpath(path, ROOT)
-            if rel in SELF:
-                continue
             for name, rx in PATTERNS:
                 for m in rx.finditer(text):
                     snippet = m.group(0)[:80]
@@ -83,6 +102,13 @@ def main():
                         continue
                     findings.append((rel, name, snippet))
     lines = ['# Secret and personal-data scan', '', 'Files scanned: %d' % scanned, '']
+    if excluded:
+        lines += ['Not scanned (self-reference):']
+        lines += ['- `%s`: %s.' % (path, reason) for path, reason in sorted(excluded)]
+        lines.append('')
+    if skipped:
+        lines += ['Not scanned, because these local install directories are not shipped: %s.'
+                  % ', '.join('`%s`' % d for d in sorted(skipped)), '']
     if findings:
         lines.append('| file | kind | matched text |')
         lines.append('|---|---|---|')
@@ -96,13 +122,10 @@ def main():
             lines.append('- `%s` (%s): the documented local password for a database bound to 127.0.0.1. It is meant '
                          'to be there, it is not a credential to any hosted service, and .env.example is the only '
                          'file that carries it.' % (f_, k))
-    lines += ['', 'Every script reads the password from NEO4J_PASSWORD. No script carries a default for it: the '
-                  '`${VAR:-literal}` pattern above is checked on every run so that one cannot come back.',
-              'The compose file requires the variable and stops with a message when it is missing.']
-    if skipped:
-        lines += ['', 'Not scanned, because a local install directory is not a shipped file and `pip install -r '
-                      'requirements.txt` rebuilds it: %s.' % ', '.join('`%s`' % d for d in sorted(skipped))]
-    open(os.path.join(ROOT, 'audit', 'SECRET_SCAN.md'), 'w', encoding='utf-8').write('\n'.join(lines) + '\n')
+    lines += ['', 'Shell defaults for credential variables are checked for literal values.',
+              'The compose file requires NEO4J_PASSWORD and stops with a message when it is missing.']
+    with open(REPORT, 'w', encoding='utf-8') as report:
+        report.write('\n'.join(lines) + '\n')
     print('\n'.join(lines[:14]))
     return 1 if findings else 0
 

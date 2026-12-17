@@ -103,8 +103,8 @@
   },
   {
    "path": "audit/SECRET_SCAN.md",
-   "sha256": "e47b34f802eac5159ea4969a6ef65df9af68c8bc7d0864d4902841d6acba558b",
-   "bytes": 403
+   "sha256": "1fddc5738b69547f947cc7b581f548b0ea5d44c85d2c0eecc6e9f2cab613ad03",
+   "bytes": 490
   },
   {
    "path": "audit/SWEEP.json",
@@ -553,8 +553,8 @@
   },
   {
    "path": "scripts/scan_secrets.py",
-   "sha256": "2680d8c89759f8def7febec7bd5ac184e39ad683ce0201a31ac3149e767818d2",
-   "bytes": 6361
+   "sha256": "06894a450ed59803e25b0725271e3217ad85d3fc30583d0b10583f13d4e2a918",
+   "bytes": 6991
   },
   {
    "path": "scripts/search_keys.py",
