@@ -13670,3 +13670,53 @@ IX-05736,alcohol (drink),food
 IX-06923,alcohol (drink),food
 IX-08012,leflunomide,active_substance
 IX-08012,food (a meal),food
+IX-08244,sildenafil,member
+IX-08244,nitroglycerin,member
+IX-08245,tadalafil,member
+IX-08245,nitroglycerin,member
+IX-08246,vardenafil,member
+IX-08246,nitroglycerin,member
+IX-08247,sildenafil,member
+IX-08247,isosorbide mononitrate,member
+IX-08248,warfarin,member
+IX-08248,levofloxacin,member
+IX-08249,amitriptyline,member
+IX-08249,tranylcypromine,member
+IX-08250,domperidone,member
+IX-08250,clarithromycin,member
+IX-08251,methotrexate,member
+IX-08251,trimethoprim,member
+IX-08252,methotrexate,member
+IX-08252,sulfamethoxazole,member
+IX-08253,methotrexate,member
+IX-08253,aspirin,member
+IX-08254,valsartan,member
+IX-08254,spironolactone,member
+IX-08255,lithium,member
+IX-08255,ibuprofen,member
+IX-08256,lithium,member
+IX-08256,hydrochlorothiazide,member
+IX-08257,lithium,member
+IX-08257,indomethacin,member
+IX-08258,tranylcypromine,member
+IX-08258,pethidine,member
+IX-08259,ondansetron,member
+IX-08259,amiodarone,member
+IX-08260,hydroxychloroquine,member
+IX-08260,azithromycin,member
+IX-08261,methadone,member
+IX-08261,ondansetron,member
+IX-08262,methotrexate,member
+IX-08262,ibuprofen,member
+IX-08263,methotrexate,member
+IX-08263,ketoprofen,member
+IX-08264,ketorolac,member
+IX-08264,methotrexate,member
+IX-08265,losartan,member
+IX-08265,potassium chloride,member
+IX-08266,lithium,member
+IX-08266,ramipril,member
+IX-08267,digoxin,member
+IX-08267,furosemide,member
+IX-08268,ketorolac,member
+IX-08268,ibuprofen,member

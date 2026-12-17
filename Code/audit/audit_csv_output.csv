@@ -21,4 +21,4 @@ pair_key vs members,interactions.pair_key,PASS,0 disagree
 pair_key vs members,class-derived rows,INFO,1 rows state classes in pair_key and members in interaction_members
 claim-row agreement,all_claim_rows vs tables,PASS,0 disagree
 claim-row coverage,tables vs all_claim_rows,PASS,0 rows with no claim row
-counts,tables,INFO,interactions=6828 contraindications=3252 claim_rows=10080 members=13671 products=15116 product_ingredient=53033 ingredients=2789 sources=2485 conditions=956
+counts,tables,INFO,interactions=6853 contraindications=3252 claim_rows=10105 members=13721 products=15116 product_ingredient=53033 ingredients=2793 sources=2490 conditions=956

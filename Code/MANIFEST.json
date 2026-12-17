@@ -5,14 +5,14 @@
  "file_count": 105,
  "note": "This manifest describes exactly the files that ship inside Code/. It does not cover Documents/ or the landing README.md and GITHUB_READY.md that sit beside Code/ at the delivery root, and it does not list itself.",
  "counts": {
-  "claim_rows": 10080,
+  "claim_rows": 10105,
   "condition_rows": 3252,
-  "interactions": 6828,
+  "interactions": 6853,
   "products": 25061,
   "products_delivered": 15116,
-  "sources": 2485,
-  "nodes": 44461,
-  "relationships": 104210,
+  "sources": 2490,
+  "nodes": 44495,
+  "relationships": 104310,
   "counts_from_graph": "audit/load_verification.json"
  },
  "files": [
@@ -38,17 +38,17 @@
   },
   {
    "path": "COVERAGE.md",
-   "sha256": "9249ff6956e5295b17114ae4364e66fa02bbf07024e24741763de73923a49805",
+   "sha256": "b27eb721dc2e63fc350d67da913bf64b2d839e4fe2db5f93c7fefa277113c440",
    "bytes": 3841
   },
   {
    "path": "MANIFEST.counts",
-   "sha256": "94ad10d3639b444dd8d528020d906713b4229fa9d24217ded16b729de877c6a7",
+   "sha256": "da396da4e4af92a23a780dee21b214340f6f86618098c1b6ca08515fdeb4d6fd",
    "bytes": 301
   },
   {
    "path": "README.md",
-   "sha256": "5902157ac8ac02019dc13134f5fbdf16b4b23616ca08066e0be1674945d75444",
+   "sha256": "4445f9be83cf5b6fa7647d5d6d4c05e8eb099fa9c2e6714ba6311d4e80276cc7",
    "bytes": 18044
   },
   {
@@ -68,12 +68,12 @@
   },
   {
    "path": "VERSION.txt",
-   "sha256": "2b2e2cdeb9ffafb9ad4aa29f65457f681ddec76f301da4388079d421b728f486",
+   "sha256": "6256c101b89a93e34478318969cc95a2f2df0d77c7e0293f5a4968da88ea16ac",
    "bytes": 173
   },
   {
    "path": "audit/F1_ASSERTIONS.txt",
-   "sha256": "41a00d587adfaeeacd0884727e1398b1aded4d803e2a2fe789b3da4f416bfb40",
+   "sha256": "dd727b43fa0f7e3501cf1416c93d66d3459ce19c8faf8b03ba40ffc45f2c17a3",
    "bytes": 1012
   },
   {
@@ -83,7 +83,7 @@
   },
   {
    "path": "audit/F1_INVENTORY.md",
-   "sha256": "ca10bde1404c3c2019d01c29048bbed5a08d711752c13650015b4ef994443418",
+   "sha256": "fa869e0bb97d6a2709ef132364258ef60171ab20aed9fdc73edbfa3c43775792",
    "bytes": 1670
   },
   {
@@ -98,13 +98,13 @@
   },
   {
    "path": "audit/MUST_HAVE_COVERAGE.csv",
-   "sha256": "42228a849e72cc32af889d6bed5542edc9fe84c667ad5e668e1e9d70a60cc315",
+   "sha256": "d2408bac4b5e3cfb166fca7937795c6292e54c6b38fa43a648b0abfe20a3649e",
    "bytes": 3871
   },
   {
    "path": "audit/MUST_HAVE_COVERAGE.md",
-   "sha256": "7440c5dad20b8cb271cf2b0a08ff368c6a3dd2471f3a2768ec07762c46cdff73",
-   "bytes": 5592
+   "sha256": "8fea22fb57d4f44cc676da9999ba29d8eb603091c8a7b757c8adf8f3ab1539ee",
+   "bytes": 5566
   },
   {
    "path": "audit/SECRET_SCAN.md",
@@ -113,17 +113,17 @@
   },
   {
    "path": "audit/VERIFICATION_RECORD.json",
-   "sha256": "178487b1d7c0e00d966084f06a5d12bbcf974d430c05f8f42fe5f1f6f5f529dc",
+   "sha256": "82d14851d9318d5615a132b7b1db083ecf869d749371f7eac030c51ab8641baa",
    "bytes": 7994
   },
   {
    "path": "audit/VERIFICATION_RECORD.md",
-   "sha256": "e647fbe35cc29753c3da08639e322a18f4fd379c89fe7b7c9a26742222cbde84",
+   "sha256": "7749656ab96dee2228ab3cde8e8fb603b10ab54da4fe7e601b0e0ce298ab8a44",
    "bytes": 2064
   },
   {
    "path": "audit/audit_csv_output.csv",
-   "sha256": "ef1d7e6d86ee74f7c075edb9e8bbdb61018d23176602ad5744a26277e2925bcf",
+   "sha256": "715378a194a55b84e3213b63e7b6db62f5a08d534170d7dcb9bc8a52777815ab",
    "bytes": 1763
   },
   {
@@ -133,18 +133,18 @@
   },
   {
    "path": "audit/kg_check_tests.txt",
-   "sha256": "e713d33ac82a40f4bf9ca2d38d3a37e468426745aaeed82bbd02d33aed6a7e2e",
-   "bytes": 3604
+   "sha256": "ddcc36ed780d830a586ac9906b733d73cc68f8cea5e5d4cce35221eb371b0412",
+   "bytes": 4002
   },
   {
    "path": "audit/library_queries.txt",
-   "sha256": "ccea4635f4cb9612bdd5e7fe8d00d1733d863eb94b428c423a46c82b027ed410",
+   "sha256": "93d5c8256e77204760a1cfba4dbba78a3099d781b31668f95e5fdb080d67819e",
    "bytes": 960
   },
   {
    "path": "audit/load_verification.json",
-   "sha256": "0306cd9a19bff05e152fbf5ccd3da465d9e6c82fc4961a82ac9a54f0062c8e52",
-   "bytes": 1758
+   "sha256": "7d26adf5312c453d9de7d4f9863ec5462ca039c211873c7cd77b55437110a0bb",
+   "bytes": 1609
   },
   {
    "path": "audit/near_duplicate_check.txt",
@@ -178,8 +178,8 @@
   },
   {
    "path": "data/neo4j_import/all_claim_rows.csv",
-   "sha256": "750f823f7d4bcc9a98208d29c68156ff3079b74bb165a0030fe9c6ee00dc101d",
-   "bytes": 4279311
+   "sha256": "b0bd6dcc060b6e894a0c8827c7cbb86bad608dac0ca61eeeee89ed53ec080cee",
+   "bytes": 4286852
   },
   {
    "path": "data/neo4j_import/atc_groups.csv",
@@ -253,8 +253,8 @@
   },
   {
    "path": "data/neo4j_import/ingredients.csv",
-   "sha256": "8ba307b5ad96f8eb933b1c7e122d9e442b491bd5bd1e770661733ca592c28ebf",
-   "bytes": 181125
+   "sha256": "f91208fbfa7d4032ceefcc818ee638c3821ce30ce719ec920ac26bd38da4cf5f",
+   "bytes": 184089
   },
   {
    "path": "data/neo4j_import/interaction_escalations.csv",
@@ -263,13 +263,13 @@
   },
   {
    "path": "data/neo4j_import/interaction_members.csv",
-   "sha256": "5e82e03051e5b4bb8733ca5edfaa026a408481f0b57b7a403c1a1af979b1b3a9",
-   "bytes": 393812
+   "sha256": "675ccf3f7ab337b0fa9ea21afdf26e5565bfb0ef98d8eef326cd99b48b69bf22",
+   "bytes": 408947
   },
   {
    "path": "data/neo4j_import/interactions.csv",
-   "sha256": "67fbcf5eaa63e62d93096f183cf2311e6595c8f6cdce4d408748fc5c1e60ea95",
-   "bytes": 8321410
+   "sha256": "97ef51b085d844152f8fda6dc0af05675a9239b9215399974d7276b1e6d4a00f",
+   "bytes": 8338672
   },
   {
    "path": "data/neo4j_import/near_duplicate_decisions.csv",
@@ -308,8 +308,8 @@
   },
   {
    "path": "data/neo4j_import/sources.csv",
-   "sha256": "c71edeb3db202e5ab7bb55718c8127cac624eddd1a18f95ead99640c73f2c4de",
-   "bytes": 1315383
+   "sha256": "32ea07fc0c3b708d5aa85bcd1972f8e474be1ac8b3277f2fc992567a1e0f6d84",
+   "bytes": 1320256
   },
   {
    "path": "docker-compose.yml",
@@ -378,7 +378,7 @@
   },
   {
    "path": "queries/tests/expected_counts.json",
-   "sha256": "cd13c6e2c508a4d64d5c4708cb91dd2eb932bca369b96d641d74004e3d99d81a",
+   "sha256": "d03b8b8c05972f0cbc94ceb5e9c40fb302f1c3606c4934167afa215b294d06bb",
    "bytes": 1360
   },
   {
@@ -393,8 +393,8 @@
   },
   {
    "path": "queries/tests/test_kg_check.py",
-   "sha256": "a6a618121125303f8c87697232a28efc3a5529278753261e309eb3d38f88d5e6",
-   "bytes": 5503
+   "sha256": "472302692e9a67a980edd55981e0a33cd3d5c444d3487348c2a7d943f6810bf2",
+   "bytes": 5488
   },
   {
    "path": "queries/tests/test_library_queries.py",

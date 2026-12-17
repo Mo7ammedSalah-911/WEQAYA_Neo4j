@@ -6,32 +6,32 @@ a gap in the data, never a statement that the pair is safe.
 
 | category | pairs | found | none_recorded |
 |---|---|---|---|
-| anticoagulant | 13 | 12 | 1 |
+| anticoagulant | 13 | 13 | 0 |
 | clopidogrel_ppi | 2 | 2 | 0 |
-| digoxin | 4 | 3 | 1 |
+| digoxin | 4 | 4 | 0 |
 | ergot | 2 | 2 | 0 |
 | fluoroquinolone | 2 | 2 | 0 |
-| lithium | 4 | 0 | 4 |
-| maoi | 1 | 0 | 1 |
-| methotrexate | 5 | 0 | 5 |
-| nitrate_pde5 | 6 | 2 | 4 |
-| nsaid_ace | 4 | 2 | 2 |
-| potassium | 5 | 2 | 3 |
-| qt_prolongation | 8 | 4 | 4 |
-| serotonergic | 8 | 7 | 1 |
+| lithium | 4 | 4 | 0 |
+| maoi | 1 | 1 | 0 |
+| methotrexate | 5 | 5 | 0 |
+| nitrate_pde5 | 6 | 6 | 0 |
+| nsaid_ace | 4 | 4 | 0 |
+| potassium | 5 | 4 | 1 |
+| qt_prolongation | 8 | 8 | 0 |
+| serotonergic | 8 | 8 | 0 |
 | statin_cyp3a4 | 10 | 10 | 0 |
-| **all** | **74** | **48** | **26** |
+| **all** | **74** | **73** | **1** |
 
 Per pair:
 
 | category | pair | outcome | rows |
 |---|---|---|---|
 | nitrate_pde5 | sildenafil + isosorbide dinitrate | found | IX-06131 |
-| nitrate_pde5 | sildenafil + nitroglycerin | none_recorded | - |
-| nitrate_pde5 | sildenafil + isosorbide mononitrate | none_recorded | - |
-| nitrate_pde5 | tadalafil + nitroglycerin | none_recorded | - |
+| nitrate_pde5 | sildenafil + nitroglycerin | found | IX-08244 |
+| nitrate_pde5 | sildenafil + isosorbide mononitrate | found | IX-08247 |
+| nitrate_pde5 | tadalafil + nitroglycerin | found | IX-08245 |
 | nitrate_pde5 | tadalafil + isosorbide dinitrate | found | IX-06132 |
-| nitrate_pde5 | vardenafil + nitroglycerin | none_recorded | - |
+| nitrate_pde5 | vardenafil + nitroglycerin | found | IX-08246 |
 | anticoagulant | warfarin + ibuprofen | found | IX-00002 |
 | anticoagulant | warfarin + aspirin | found | IX-00008 |
 | anticoagulant | warfarin + apixaban | found | IX-01268 |
@@ -42,25 +42,25 @@ Per pair:
 | anticoagulant | warfarin + clarithromycin | found | IX-01189 |
 | anticoagulant | warfarin + rifampicin | found | IX-01225 |
 | anticoagulant | warfarin + paracetamol | found | IX-04792 |
-| anticoagulant | warfarin + levofloxacin | none_recorded | - |
+| anticoagulant | warfarin + levofloxacin | found | IX-08248 |
 | anticoagulant | warfarin + erythromycin | found | IX-01195 |
 | anticoagulant | warfarin + ketoconazole | found | IX-01204 |
 | serotonergic | tramadol + sertraline | found | IX-00770;IX-08000 |
 | serotonergic | tramadol + fluoxetine | found | IX-00766 |
 | serotonergic | linezolid + sertraline | found | IX-00694 |
 | serotonergic | linezolid + fluoxetine | found | IX-00692 |
-| serotonergic | amitriptyline + tranylcypromine | none_recorded | - |
+| serotonergic | amitriptyline + tranylcypromine | found | IX-08249 |
 | serotonergic | citalopram + tramadol | found | IX-00762 |
 | serotonergic | sumatriptan + sertraline | found | IX-00727 |
 | serotonergic | venlafaxine + tramadol | found | IX-00774;IX-08000 |
-| qt_prolongation | ondansetron + amiodarone | none_recorded | - |
+| qt_prolongation | ondansetron + amiodarone | found | IX-08259 |
 | qt_prolongation | citalopram + amiodarone | found | IX-00799 |
 | qt_prolongation | haloperidol + amiodarone | found | IX-05129 |
 | qt_prolongation | azithromycin + amiodarone | found | IX-08001 |
 | qt_prolongation | moxifloxacin + amiodarone | found | IX-08001 |
-| qt_prolongation | domperidone + clarithromycin | none_recorded | - |
-| qt_prolongation | hydroxychloroquine + azithromycin | none_recorded | - |
-| qt_prolongation | methadone + ondansetron | none_recorded | - |
+| qt_prolongation | domperidone + clarithromycin | found | IX-08250 |
+| qt_prolongation | hydroxychloroquine + azithromycin | found | IX-08260 |
+| qt_prolongation | methadone + ondansetron | found | IX-08261 |
 | statin_cyp3a4 | simvastatin + clarithromycin | found | IX-00037 |
 | statin_cyp3a4 | simvastatin + itraconazole | found | IX-00039 |
 | statin_cyp3a4 | simvastatin + ritonavir | found | IX-01980 |
@@ -71,25 +71,25 @@ Per pair:
 | statin_cyp3a4 | simvastatin + amiodarone | found | IX-01986 |
 | statin_cyp3a4 | simvastatin + diltiazem | found | IX-01984 |
 | statin_cyp3a4 | lovastatin + clarithromycin | found | IX-00047 |
-| methotrexate | methotrexate + trimethoprim | none_recorded | - |
-| methotrexate | methotrexate + sulfamethoxazole | none_recorded | - |
-| methotrexate | methotrexate + ibuprofen | none_recorded | - |
-| methotrexate | methotrexate + aspirin | none_recorded | - |
-| methotrexate | methotrexate + ketoprofen | none_recorded | - |
+| methotrexate | methotrexate + trimethoprim | found | IX-08251 |
+| methotrexate | methotrexate + sulfamethoxazole | found | IX-08252 |
+| methotrexate | methotrexate + ibuprofen | found | IX-08262 |
+| methotrexate | methotrexate + aspirin | found | IX-08253 |
+| methotrexate | methotrexate + ketoprofen | found | IX-08263 |
 | potassium | lisinopril + spironolactone | found | IX-00204;IX-08003 |
 | potassium | lisinopril + potassium chloride | found | IX-00208;IX-08003 |
-| potassium | valsartan + spironolactone | none_recorded | - |
+| potassium | valsartan + spironolactone | found | IX-08254 |
 | potassium | ramipril + trimethoprim | none_recorded | - |
-| potassium | losartan + potassium chloride | none_recorded | - |
-| lithium | lithium + ibuprofen | none_recorded | - |
-| lithium | lithium + hydrochlorothiazide | none_recorded | - |
-| lithium | lithium + ramipril | none_recorded | - |
-| lithium | lithium + indomethacin | none_recorded | - |
-| maoi | tranylcypromine + pethidine | none_recorded | - |
+| potassium | losartan + potassium chloride | found | IX-08265 |
+| lithium | lithium + ibuprofen | found | IX-08255 |
+| lithium | lithium + hydrochlorothiazide | found | IX-08256 |
+| lithium | lithium + ramipril | found | IX-08266 |
+| lithium | lithium + indomethacin | found | IX-08257 |
+| maoi | tranylcypromine + pethidine | found | IX-08258 |
 | digoxin | digoxin + amiodarone | found | IX-00780 |
 | digoxin | digoxin + verapamil | found | IX-00785;IX-05587 |
 | digoxin | digoxin + clarithromycin | found | IX-00781 |
-| digoxin | digoxin + furosemide | none_recorded | - |
+| digoxin | digoxin + furosemide | found | IX-08267 |
 | clopidogrel_ppi | clopidogrel + omeprazole | found | IX-03512 |
 | clopidogrel_ppi | clopidogrel + esomeprazole | found | IX-03543 |
 | fluoroquinolone | ciprofloxacin + tizanidine | found | IX-00676 |
@@ -98,5 +98,5 @@ Per pair:
 | ergot | ergotamine + ritonavir | found | IX-07973 |
 | nsaid_ace | ibuprofen + lisinopril | found | IX-00219 |
 | nsaid_ace | diclofenac + ramipril | found | IX-00062 |
-| nsaid_ace | ketorolac + ibuprofen | none_recorded | - |
-| nsaid_ace | ketorolac + methotrexate | none_recorded | - |
+| nsaid_ace | ketorolac + ibuprofen | found | IX-08268 |
+| nsaid_ace | ketorolac + methotrexate | found | IX-08264 |

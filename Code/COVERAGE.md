@@ -10,10 +10,10 @@ be used to decide whether a medicine is safe for anyone.
 
 | | |
 |---|---|
-| Active ingredient names (denominator) | 2,784 |
-| `coverage_status = covered` (a member of at least one interaction row) | 1,034 (37 per cent) |
+| Active ingredient names (denominator) | 2,788 |
+| `coverage_status = covered` (a member of at least one interaction row) | 1,039 (37 per cent) |
 | `coverage_status = absence_only` (only the absence layer has a record) | 996 (36 per cent) |
-| `coverage_status = not_covered` (no statement either way) | 754 (27 per cent) |
+| `coverage_status = not_covered` (no statement either way) | 753 (27 per cent) |
 
 `coverage_status` has exactly three values and each one is a statement about this dataset, never about a
 medicine. `not_covered` means the graph holds no statement about the name: that is a gap, not a statement that
@@ -23,8 +23,8 @@ the drug is safe.
 
 | | |
 |---|---|
-| Claim rows (interaction + condition) | 10,080 |
-| Claim rows that carry the quoted sentence they rest on | 3,695 |
+| Claim rows (interaction + condition) | 10,105 |
+| Claim rows that carry the quoted sentence they rest on | 3,720 |
 | Claim rows that do not | 6,385 |
 
 Every claim row stays in the graph whether or not it carries a sentence, and no query hides a row. The column

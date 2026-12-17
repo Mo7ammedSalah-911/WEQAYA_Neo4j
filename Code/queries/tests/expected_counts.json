@@ -9,7 +9,7 @@
    "params": {
     "drug": "warfarin"
    },
-   "rows": 198
+   "rows": 199
   },
   "03_q2_basket.cypher": {
    "params": {
@@ -34,7 +34,7 @@
   },
   "06_all_claim_rows.cypher": {
    "params": {},
-   "rows": 10080
+   "rows": 10105
   },
   "07_search_bare_fragment.cypher": {
    "params": {

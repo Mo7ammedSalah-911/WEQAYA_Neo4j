@@ -11,6 +11,6 @@ PASS ingredients.csv in_interaction_graph matches the rows          0
 PASS no review_code value carries a word this product must not show 0 
 PASS every interaction row carries a review_code the loader knows   0 
 PASS the caffeine rows that name caffeine as the drug are members, not food members 0 
-counts:  interactions=6828 members=13671 contraindications=3252 claim_rows=10080 sources=2485 ingredients=2789 alias_rows=391
+counts:  interactions=6853 members=13721 contraindications=3252 claim_rows=10105 sources=2490 ingredients=2793 alias_rows=391
 
 11 checks, 0 failed

@@ -8,11 +8,11 @@
    "exit_code": 0,
    "passed": true,
    "artifact": "audit/audit_csv_output.csv",
-   "started_at": "2026-12-17T14:35:35+02:00",
-   "finished_at": "2026-12-17T14:35:36+02:00",
+   "started_at": "2026-12-17T15:48:36+02:00",
+   "finished_at": "2026-12-17T15:48:36+02:00",
    "last_lines": [
     "PASS claim-row coverage           tables vs all_claim_rows 0 rows with no claim row",
-    "INFO counts                       tables                 interactions=6828 contraindications=3252 claim_rows=10080 members=13671 products=15116 product_ingredient=53033 ingredients=2789 sources=2485 conditions=956",
+    "INFO counts                       tables                 interactions=6853 contraindications=3252 claim_rows=10105 members=13721 products=15116 product_ingredient=53033 ingredients=2793 sources=2490 conditions=956",
     "wrote /tmp/r442/Code/audit/audit_csv_output.csv (23 checks, 0 failed)"
    ]
   },
@@ -22,8 +22,8 @@
    "exit_code": 0,
    "passed": true,
    "artifact": "README.md",
-   "started_at": "2026-12-17T14:35:36+02:00",
-   "finished_at": "2026-12-17T14:35:37+02:00",
+   "started_at": "2026-12-17T15:48:36+02:00",
+   "finished_at": "2026-12-17T15:48:37+02:00",
    "last_lines": [
     "README state table: 26 lines, 0 mismatches",
     "README file references: 14 checked, 0 missing",
@@ -36,8 +36,8 @@
    "exit_code": 0,
    "passed": true,
    "artifact": "audit/F1_INVENTORY.md",
-   "started_at": "2026-12-17T14:35:37+02:00",
-   "finished_at": "2026-12-17T14:35:37+02:00",
+   "started_at": "2026-12-17T15:48:37+02:00",
+   "finished_at": "2026-12-17T15:48:38+02:00",
    "last_lines": [
     "|---|---|---|",
     "| `products_full.csv` | 25061 | 19 |",
@@ -50,11 +50,11 @@
    "exit_code": 0,
    "passed": true,
    "artifact": "audit/F1_ASSERTIONS.txt",
-   "started_at": "2026-12-17T14:35:37+02:00",
-   "finished_at": "2026-12-17T14:35:37+02:00",
+   "started_at": "2026-12-17T15:48:38+02:00",
+   "finished_at": "2026-12-17T15:48:38+02:00",
    "last_lines": [
     "PASS the caffeine rows that name caffeine as the drug are members, not food members 0 ",
-    "counts:  interactions=6828 members=13671 contraindications=3252 claim_rows=10080 sources=2485 ingredients=2789 alias_rows=391",
+    "counts:  interactions=6853 members=13721 contraindications=3252 claim_rows=10105 sources=2490 ingredients=2793 alias_rows=391",
     "11 checks, 0 failed"
    ]
   },
@@ -64,8 +64,8 @@
    "exit_code": 0,
    "passed": true,
    "artifact": "audit/near_duplicate_check.txt",
-   "started_at": "2026-12-17T14:35:37+02:00",
-   "finished_at": "2026-12-17T14:35:38+02:00",
+   "started_at": "2026-12-17T15:48:38+02:00",
+   "finished_at": "2026-12-17T15:48:38+02:00",
    "last_lines": [
     "OK   omega 3 | omega-3                                          alias        interaction rows: none",
     "5 pairs differing only by punctuation or spacing, 0 unrecorded",
@@ -78,8 +78,8 @@
    "exit_code": 0,
    "passed": true,
    "artifact": "audit/superseded_fixture.txt",
-   "started_at": "2026-12-17T14:35:38+02:00",
-   "finished_at": "2026-12-17T14:35:42+02:00",
+   "started_at": "2026-12-17T15:48:38+02:00",
+   "finished_at": "2026-12-17T15:48:38+02:00",
    "last_lines": [
     "PASS include_superseded shows both rows (['TEST-F6-A', 'TEST-F6-B'])",
     "PASS the fixture is removed afterwards (0 nodes left)",
@@ -92,8 +92,8 @@
    "exit_code": 0,
    "passed": true,
    "artifact": "audit/F9_COMPOSE_REVIEW.md",
-   "started_at": "2026-12-17T14:35:42+02:00",
-   "finished_at": "2026-12-17T14:35:42+02:00",
+   "started_at": "2026-12-17T15:48:38+02:00",
+   "finished_at": "2026-12-17T15:48:39+02:00",
    "last_lines": [
     "9 checks, 0 failed",
     "NOT EXECUTED: docker is not installed on the build machine, so this is a static review. The container",
@@ -106,8 +106,8 @@
    "exit_code": 0,
    "passed": true,
    "artifact": "audit/SECRET_SCAN.md",
-   "started_at": "2026-12-17T14:35:42+02:00",
-   "finished_at": "2026-12-17T14:35:45+02:00",
+   "started_at": "2026-12-17T15:48:39+02:00",
+   "finished_at": "2026-12-17T15:48:41+02:00",
    "last_lines": [
     "No secrets, keys, tokens or personal email addresses found in the shipped text files.",
     "Every script reads the password from NEO4J_PASSWORD. No script carries a default for it: the `${VAR:-literal}` pattern above is checked on every run so that one cannot come back.",
@@ -120,8 +120,8 @@
    "exit_code": 0,
    "passed": true,
    "artifact": "queries/tests/expected_counts.json",
-   "started_at": "2026-12-17T14:35:45+02:00",
-   "finished_at": "2026-12-17T14:36:22+02:00",
+   "started_at": "2026-12-17T15:48:41+02:00",
+   "finished_at": "2026-12-17T15:49:10+02:00",
    "last_lines": [
     "11_unreachable_absences.cypher     rows=62     ok",
     "_disclaimer.cypher                 rows=1      ok",
@@ -134,8 +134,8 @@
    "exit_code": 0,
    "passed": true,
    "artifact": "audit/kg_check_tests.txt",
-   "started_at": "2026-12-17T14:36:22+02:00",
-   "finished_at": "2026-12-17T14:36:41+02:00",
+   "started_at": "2026-12-17T15:49:10+02:00",
+   "finished_at": "2026-12-17T15:49:23+02:00",
    "last_lines": [
     "PASS no internal label in the output of --a warfarin            clean",
     "PASS a basket returns one answer per pair and the combination lane ",
@@ -148,8 +148,8 @@
    "exit_code": 0,
    "passed": true,
    "artifact": "audit/search_safety_tests.txt",
-   "started_at": "2026-12-17T14:36:41+02:00",
-   "finished_at": "2026-12-17T14:37:09+02:00",
+   "started_at": "2026-12-17T15:49:23+02:00",
+   "finished_at": "2026-12-17T15:49:50+02:00",
    "last_lines": [
     "PASS Arabic lookup status says why there is no match ('no_arabic_ingredient_names_loaded')",
     "PASS Arabic message says nothing was transliterated and that this is not an absence",
@@ -162,8 +162,8 @@
    "exit_code": 0,
    "passed": true,
    "artifact": "audit/library_queries.txt",
-   "started_at": "2026-12-17T14:37:36+02:00",
-   "finished_at": "2026-12-17T14:38:05+02:00",
+   "started_at": "2026-12-17T15:49:50+02:00",
+   "finished_at": "2026-12-17T15:50:19+02:00",
    "last_lines": [
     "PASS 10_search_tolerant.cypher          rows=25    labelled spelling variants",
     "PASS 11_unreachable_absences.cypher     rows=62    the composite absence records",
@@ -176,8 +176,8 @@
    "exit_code": 0,
    "passed": true,
    "artifact": "audit/pdf_pages.txt",
-   "started_at": "2026-12-17T14:38:05+02:00",
-   "finished_at": "2026-12-17T14:38:05+02:00",
+   "started_at": "2026-12-17T15:50:19+02:00",
+   "finished_at": "2026-12-17T15:50:19+02:00",
    "last_lines": [
     "WEQAYA_07_Neo4j_Knowledge_Graph_Module_Design.pdf           26 pages  every page carries at least 200 characters",
     "WEQAYA_07_Neo4j_Knowledge_Graph_SRS.pdf                     14 pages  every page carries at least 200 characters",
@@ -190,17 +190,17 @@
    "exit_code": 0,
    "passed": true,
    "artifact": "audit/MUST_HAVE_COVERAGE.md",
-   "started_at": "2026-12-17T14:38:05+02:00",
-   "finished_at": "2026-12-17T14:38:05+02:00",
+   "started_at": "2026-12-17T15:50:19+02:00",
+   "finished_at": "2026-12-17T15:50:19+02:00",
    "last_lines": [
-    "  qt_prolongation          found  4  none_recorded  4",
-    "  serotonergic             found  7  none_recorded  1",
+    "  qt_prolongation          found  8  none_recorded  0",
+    "  serotonergic             found  8  none_recorded  0",
     "  statin_cyp3a4            found 10  none_recorded  0"
    ]
   }
  ],
- "finalised_at": "2026-12-17T14:38:05+02:00",
- "commit": "2f6702d",
+ "finalised_at": "2026-12-17T15:50:19+02:00",
+ "commit": "9d46e22",
  "summary": {
   "checks": 14,
   "passed": 14,

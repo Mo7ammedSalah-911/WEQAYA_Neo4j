@@ -1,4 +1,4 @@
-kg_check suite: 36 cases, 0 failed
+kg_check suite: 40 cases, 0 failed
 
 PASS warfarin + ibuprofen -> found                              POSITIVE: a direct row, reported with its severity, effect, management and source
 PASS warfarin + ibuprofen answer keys                           only the documented fields
@@ -12,10 +12,14 @@ PASS warfarin + clarithromycin -> found                         POSITIVE: a seco
 PASS warfarin + clarithromycin answer keys                      only the documented fields
 PASS warfarin + clarithromycin has a source                     every found answer names its source
 PASS warfarin + clarithromycin has an effect and management     the cited document supplies both
-PASS sildenafil + nitroglycerin -> none_recorded                NEGATIVE: no row covers this pair in this graph. It must read as a gap, never as an empty list and never as safety
+PASS sildenafil + nitroglycerin -> found                        POSITIVE: the must-have pair now carries a sourced row (nitroglycerin label, contraindications 4.1)
 PASS sildenafil + nitroglycerin answer keys                     only the documented fields
-PASS sildenafil + glyceryl trinitrate -> none_recorded          NEGATIVE: the same pair under the canonical name, which is what the alias map resolves to
+PASS sildenafil + nitroglycerin has a source                    every found answer names its source
+PASS sildenafil + nitroglycerin has an effect and management    the cited document supplies both
+PASS sildenafil + glyceryl trinitrate -> found                  POSITIVE: the same pair under the synonym the alias map resolves, so the row is reached through the alias
 PASS sildenafil + glyceryl trinitrate answer keys               only the documented fields
+PASS sildenafil + glyceryl trinitrate has a source              every found answer names its source
+PASS sildenafil + glyceryl trinitrate has an effect and management the cited document supplies both
 PASS levetiracetam + warfarin -> none_recorded                  NEGATIVE: an absence record exists for levetiracetam alone; it must not become a statement about the pair
 PASS levetiracetam + warfarin answer keys                       only the documented fields
 PASS warfarin + notadrug -> name_not_found                      NEGATIVE: one name is not in the graph

@@ -2788,3 +2788,7 @@ estramustine,0,True,true,,,low,True,False,
 pentobarbital,0,True,true,,,,True,False,named by a label the sweep read; the dataset has no product for it (R229d)
 methysergide,0,True,true,,,,True,False,named by a label the sweep read; the dataset has no product for it (R229d)
 tianeptine,0,True,true,N06AX14,tianeptine,high,True,False,
+isosorbide mononitrate,0,True,true,,,,True,False,
+pethidine,0,True,true,,,,True,False,
+hydroxychloroquine,0,True,true,,,,True,False,
+methadone,0,True,true,,,,True,False,

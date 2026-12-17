@@ -18,25 +18,25 @@ differs from the data, so a stale figure cannot survive a check run.
 | Product rows not confirmed as medicine | 9,960 (9,924 flagged no, 36 unclear) |
 | Product rows in the mapping file | 15,116 |
 | Product-ingredient rows | 53,033 |
-| Ingredient names | 2,789 (2,784 substances, 5 placeholders) |
-| Names the graph holds interaction or condition rows for | 1,639 |
-| Interaction rows | 6,828 |
-| Interaction members | 13,671 |
+| Ingredient names | 2,793 (2,788 substances, 5 placeholders) |
+| Names the graph holds interaction or condition rows for | 1,643 |
+| Interaction rows | 6,853 |
+| Interaction members | 13,721 |
 | Condition (contraindication and caution) rows | 3,252 |
 | Condition nodes | 956 |
-| Sources | 2,485 |
+| Sources | 2,490 |
 | Absence records | 1,096 |
 | Absence records that mean "nothing documented" | 475 of 1,096 |
 | Absence records naming an exact two-ingredient combination | 18 of 52 two-part names are two real ingredient nodes; 36 ABSENCE_FOR_PAIR edges in the graph |
-| Ingredient rows with an ATC code | 1,557 (1,173 high, 353 medium, 31 low confidence); 1,232 uncoded |
+| Ingredient rows with an ATC code | 1,557 (1,173 high, 353 medium, 31 low confidence); 1,236 uncoded |
 | Pair keys carrying more than one row | 0 (0 with two rows, 0 with three) |
 | Alias edges | 355 from 1,267 map rows |
-| Active ingredient names (the coverage denominator) | 2,784 |
-| Names with coverage_status covered | 1,034 of 2,784 |
-| Names with coverage_status absence_only | 996 of 2,784 - absence records, no interaction row |
-| Names with coverage_status not_covered | 754 of 2,784 - no statement either way, not a statement of safety |
-| Nodes in the loaded graph | 44,461 |
-| Relationships in the loaded graph | 104,210 |
+| Active ingredient names (the coverage denominator) | 2,788 |
+| Names with coverage_status covered | 1,039 of 2,788 |
+| Names with coverage_status absence_only | 996 of 2,788 - absence records, no interaction row |
+| Names with coverage_status not_covered | 753 of 2,788 - no statement either way, not a statement of safety |
+| Nodes in the loaded graph | 44,495 |
+| Relationships in the loaded graph | 104,310 |
 <!-- END GENERATED STATE TABLE -->
 
 `COVERAGE.md` is generated from the same data and says what these numbers do and do not mean: how many names
