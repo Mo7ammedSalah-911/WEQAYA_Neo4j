@@ -81,6 +81,7 @@ def counts():
     pair_abs = [r for r in two_part if all(n.strip() in ing_names for n in r['ingredient'].split('+'))]
     in_graph = sum(1 for r in ing if r['in_interaction_graph'] == 'True')
     c = coverage()
+    sc = search_counts()
     return [
         ('Product rows in the delivered file', f"{len(pf):,}", 'products_full.csv'),
         ('Product rows flagged as medicines', f"{med.get('yes', 0):,}", 'products_full.csv'),
@@ -120,11 +121,77 @@ def counts():
         ('Names with coverage_status not_covered',
          f"{c['uncovered']:,} of {c['denominator']:,} - no statement either way, not a statement of safety",
          'interactions.csv + interaction_members.csv'),
+        ('Search, the four bare fragments the Search section quotes',
+         ', '.join('"%s" %s' % (q, n) for q, n in sc['baselines']),
+         'products_full.csv, folded the way queries/07_search_bare_fragment.cypher folds'),
+        ('Search, what the consonant key answers',
+         ', '.join('"%s" %s' % (q, n) for q, n in sc['key_cases']),
+         'product_search_keys.csv: the folded fragment finds none of these three'),
+        ('Product rows carrying a consonant search key',
+         f"{sc['with_keys']:,} of {sc['products']:,}", 'product_search_keys.csv'),
         ('Nodes in the loaded graph', f"{gcounts.get('nodes'):,}" if gcounts.get('nodes') else 'not loaded',
          'audit/load_verification.json'),
         ('Relationships in the loaded graph', f"{gcounts.get('relationships'):,}" if gcounts.get('relationships') else 'not loaded',
          'audit/load_verification.json'),
     ]
+
+
+_FOLD = [('\u0623', '\u0627'), ('\u0625', '\u0627'), ('\u0622', '\u0627'), ('\u0649', '\u064a'),
+         ('\u0629', '\u0647'), ('\u0640', ''), ('\u064b', ''), ('\u064c', ''), ('\u064d', ''),
+         ('\u064e', ''), ('\u064f', ''), ('\u0650', ''), ('\u0651', '')]
+
+
+def fold(q):
+    """The folding queries/07_search_bare_fragment.cypher applies to the typed string, in Python.
+
+    A number in a document is a claim about the data, so the search counts below are computed here from the same
+    CSVs the graph was loaded from rather than typed from a run. The fold has to be the same fold, or the number
+    measures a different query: alef variants to a bare alef, alef maqsura to ya, ta marbuta to ha, tatweel and
+    the short vowels removed.
+    """
+    q = (q or '').strip().lower()
+    for a, b in _FOLD:
+        q = q.replace(a, b)
+    return q
+
+
+def search_counts():
+    """What the shipped search returns for a fixed set of typed strings.
+
+    Two tiers are measured because two of them can be measured from the files: the folded fragment match, which is
+    the shipped query, and the consonant key, which answers a spelling the file does not use. The one-edit tier is
+    not measured here: it depends on Lucene's own scoring, and a Python copy of it would be a second definition of
+    the same query rather than a check on it.
+    """
+    from search_keys import key_of
+    pf = rows('products_full.csv')
+    keys = {r['medicine_id']: (r.get('key_tokens') or '').split() for r in rows('product_search_keys.csv')}
+
+    def folded(q):
+        f = fold(q)
+        noal = f[2:] if f.startswith('\u0627\u0644') else f
+        n = 0
+        for r in pf:
+            if (f in (r['product_name_en'] or '').lower()
+                    or f in (r['product_name_ar'] or '').lower()
+                    or f in (r['ar_norm'] or '')
+                    or noal in (r['ar_norm_noal'] or '')
+                    or f in (r['active_ingredients'] or '').lower()):
+                n += 1
+        return n
+
+    def keyed(q):
+        k = key_of(q)
+        return sum(1 for r in pf if k in keys.get(r['medicine_id'], []))
+
+    with_keys = sum(1 for r in pf if keys.get(r['medicine_id']))
+    return {'folded': folded, 'keyed': keyed, 'products': len(pf), 'with_keys': with_keys,
+            'baselines': [('paracet', folded('paracet')), ('augmentin', folded('augmentin')),
+                          ('\u0641\u064a\u062a\u0627\u0645\u064a\u0646', folded('\u0641\u064a\u062a\u0627\u0645\u064a\u0646')),
+                          ('\u0627\u0644\u0628\u0627\u0631\u0627\u0633\u064a\u062a\u0627\u0645\u0648\u0644',
+                           folded('\u0627\u0644\u0628\u0627\u0631\u0627\u0633\u064a\u062a\u0627\u0645\u0648\u0644'))],
+            'key_cases': [('paracetmol', keyed('paracetmol')), ('banadol', keyed('banadol')),
+                          ('panadl', keyed('panadl'))]}
 
 
 def table():
@@ -173,6 +240,7 @@ def check_paths():
 
 def coverage_text():
     c = coverage()
+    sc = search_counts()
     _, grels = graph_counts()
     abs_rows = rows('no_documented_interaction_found.csv')
     ing_rows = rows('ingredients.csv')
@@ -261,6 +329,20 @@ A ClassRule is written about drug classes (for example a statin with systemic fu
 drugs, and it carries no pair. A class rule that applies to both sides of a question is a lead for a pharmacist
 about a class, not a finding about the two products in front of them.
 
+## What a search result covers, and what it does not
+
+| | |
+|---|---|
+| Product rows carrying a consonant search key | {withkeys:,} of {prods:,} |
+| The four bare fragments the README quotes, recomputed from the CSVs | {baselines} |
+| What the consonant key answers, recomputed from the CSVs | {keycases} |
+
+A search returns a product row and the flags that sit on it; it never returns a statement about the medicine. The
+tiers in README.md change which rows appear and label each one, and nothing else: a row from the consonant key is
+labelled, a row from the one-edit tier is labelled, and a search that matches nothing is a miss rather than
+evidence that the product is absent from the register. The two counts above are computed from the shipped CSVs
+with the same fold the query uses, so a reader can reproduce them without a database.
+
 ## What is not in this archive
 
 The build's coverage ledger, the cleaning summary and the build-time check scripts are not shipped here. The
@@ -272,7 +354,9 @@ replaced above by counts derived from the shipped CSVs, and the older claims wer
            claim=len(claim_rows), withquote=with_quote, without=len(claim_rows) - with_quote,
            absn=len(abs_rows), absdoc=len(documented), absgap=len(abs_rows) - len(documented),
            pairabs=pair_abs, twopart=two_part, pairedges=grels.get('ABSENCE_FOR_PAIR'),
-           ncombo=len(combos))
+           ncombo=len(combos), withkeys=sc['with_keys'], prods=sc['products'],
+           baselines=', '.join('"%s" %s' % (q, n) for q, n in sc['baselines']),
+           keycases=', '.join('"%s" %s' % (q, n) for q, n in sc['key_cases']))
     return text
 
 

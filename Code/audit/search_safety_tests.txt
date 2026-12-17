@@ -7,5 +7,12 @@ PASS every spelling_variant row carries the look-alike warning
 PASS Arabic ingredient query returns exactly one message row, not an empty list
 PASS Arabic lookup status says why there is no match ('no_arabic_ingredient_names_loaded')
 PASS Arabic message says nothing was transliterated and that this is not an absence
+PASS the shipped product search answers paracet from the exact tier alone (50 rows)
+PASS paracet still returns 292 products, the count the documents quote (292)
+PASS a misspelling is answered by the phonetic tier alone (50 rows)
+PASS the misspelt paracetmol reaches the same 292 products (292)
+PASS every phonetic row carries the read-every-name warning
+PASS a consonant-level misspelling falls through to the one-edit tier (14 rows)
+PASS the colloquial Arabic spelling answers 2 exactly and the consonant key reaches 14, so the gap is stated
 
-7 checks, 0 failed
+14 checks, 0 failed

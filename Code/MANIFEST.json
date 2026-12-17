@@ -2,7 +2,7 @@
  "archive": "WEQAYA Part 07 delivery folders",
  "revision": "R442",
  "generated": "2026-12-17",
- "file_count": 105,
+ "file_count": 110,
  "note": "This manifest describes exactly the files that ship inside Code/. It does not cover Documents/ or the landing README.md and GITHUB_READY.md that sit beside Code/ at the delivery root, and it does not list itself.",
  "counts": {
   "claim_rows": 10106,
@@ -38,8 +38,8 @@
   },
   {
    "path": "COVERAGE.md",
-   "sha256": "8b60e2bc8305ce88fc8303bdd6d1a04ca1f5765f221157253678166259fa8d15",
-   "bytes": 3841
+   "sha256": "3b832b9baae591f914451840ad2294390099d9994b160272d873860e4afedd7c",
+   "bytes": 4780
   },
   {
    "path": "MANIFEST.counts",
@@ -48,8 +48,8 @@
   },
   {
    "path": "README.md",
-   "sha256": "4e240f4ba49962848a3185a3511c213a967b09f2d4cf34b44cd81d5b2d164e55",
-   "bytes": 18044
+   "sha256": "997ebd02fcb85ecb8646fe8356b5f63ab4b653fef6b5d3cbfdb1d964914bcf52",
+   "bytes": 20595
   },
   {
    "path": "REMAINING_WORK.md",
@@ -83,8 +83,8 @@
   },
   {
    "path": "audit/F1_INVENTORY.md",
-   "sha256": "748e6f99d2e03f47515f16d1ec182a667814e39cb8dc4c6198ce1acdc118bc8d",
-   "bytes": 1670
+   "sha256": "d9fd52e39ddb420960be9a997ffc5c960ebe367de778435570a7235b913988ba",
+   "bytes": 1671
   },
   {
    "path": "audit/F9_COMPOSE_REVIEW.md",
@@ -108,17 +108,17 @@
   },
   {
    "path": "audit/SECRET_SCAN.md",
-   "sha256": "977bd53086e81d420b282f3cb9baa5b030dea5f910f1154002336ba323cbd032",
+   "sha256": "580b1d98d07146a5ccb0a1c6ce6496f1a43d7c010e0de54883b8463facf89fa9",
    "bytes": 403
   },
   {
    "path": "audit/VERIFICATION_RECORD.json",
-   "sha256": "7930f06087a59af4232d6d90ae5671c66ea93963141c28c61c4691972925b91b",
-   "bytes": 7994
+   "sha256": "7886c29d3edecbc4a6d49be60a5facfc1922cb6931cc236704b69030e6874f07",
+   "bytes": 8009
   },
   {
    "path": "audit/VERIFICATION_RECORD.md",
-   "sha256": "ca2f9c45788fb764ac881034b52266902766cb29ba8a1e34f1944bc78bab8901",
+   "sha256": "e2f6c62cb9c1a1d5491a1477990576feaae281dac2d16b8cdbfdf043bc1d86fc",
    "bytes": 2064
   },
   {
@@ -153,8 +153,8 @@
   },
   {
    "path": "audit/search_safety_tests.txt",
-   "sha256": "ee1a04e7ab8185339670dd89d9a4831f822862e36558b4f207224261def6f519",
-   "bytes": 584
+   "sha256": "cd621e736c36af7d29e37c1a321a9168d662c04937a1db73cebbe8c1b9fc5563",
+   "bytes": 1128
   },
   {
    "path": "audit/superseded_fixture.txt",
@@ -168,8 +168,8 @@
   },
   {
    "path": "cypher/neo4j_schema_and_load.cypher",
-   "sha256": "ad93bd887eb2e11af0db009d5ec326265e992cb3c629d2d43571fac8af591657",
-   "bytes": 86006
+   "sha256": "4a7f923e7ee3712b0c5d0ee887d771050040885548c29b25419bb2764c1c0c9b",
+   "bytes": 87326
   },
   {
    "path": "data/neo4j_import/alias_map.csv",
@@ -285,6 +285,11 @@
    "path": "data/neo4j_import/product_ingredient.csv",
    "sha256": "7bc9968a1d7361c971b48cfc0f7ed11413770f5f3ecd6aefd2a16a9c97db29a3",
    "bytes": 1977087
+  },
+  {
+   "path": "data/neo4j_import/product_search_keys.csv",
+   "sha256": "91e94e4a7023ade36b1db7497cb19dfe9ebab837bf2a513f7792156595f2a611",
+   "bytes": 2360499
   },
   {
    "path": "data/neo4j_import/products.csv",
@@ -403,8 +408,8 @@
   },
   {
    "path": "queries/tests/test_search_safety.py",
-   "sha256": "909fa37868278a4ef798afd5b15b4398bfdb5fa83ad087fe28046f16ca7cd3b9",
-   "bytes": 3648
+   "sha256": "4f246fbf2597069c0ecfa4128f4b0d35ed85be10ac247541da99c08fbef84035",
+   "bytes": 6441
   },
   {
    "path": "queries/tests/test_superseded_fixture.py",
@@ -433,8 +438,18 @@
   },
   {
    "path": "queries/user/product_check.cypher",
-   "sha256": "cda52cca2413dbeb14554820165816821100bd2db8f052ea927d8dfe64e1a7ba",
-   "bytes": 1716
+   "sha256": "23c0c1e87a0b540f943a84e4be2fa55c5c763848a50a8631cd437193f2c68ed0",
+   "bytes": 2887
+  },
+  {
+   "path": "queries/user/product_check_fuzzy.cypher",
+   "sha256": "b049767dfd2a28962ac8913fb230df4462f2bcf27159941e1b2e25e50c1f57b0",
+   "bytes": 1838
+  },
+  {
+   "path": "queries/user/product_check_phonetic.cypher",
+   "sha256": "671db36368d43d5d1c7808adbb2bae2f2d5a42631f54b0bd71e2b094c120d249",
+   "bytes": 1904
   },
   {
    "path": "queries/user/resolve_name.cypher",
@@ -498,18 +513,23 @@
   },
   {
    "path": "scripts/kg_check.py",
-   "sha256": "98bc2eda58d35ba936fc033af485c11b2a75cb5dbe8811922e805ea780f55024",
-   "bytes": 24377
+   "sha256": "6459c98d39d405273ed97b588e23cf95c480116f79626d9ca9000ead05bf466d",
+   "bytes": 26665
   },
   {
    "path": "scripts/make_docs.py",
-   "sha256": "5a3f2300ecb9b558829ed7820d7686ed368adb9af058a3eac2be36a1703ada32",
-   "bytes": 17696
+   "sha256": "f4a900314756707fb35f14bee05f10fc5fd5553547097ab78f3defed42f2c9d8",
+   "bytes": 22242
   },
   {
    "path": "scripts/make_manifest.py",
    "sha256": "6a5dea0ed51eac14108558443967be7d699a690c792e88ff02df3ab97e8a060a",
    "bytes": 5096
+  },
+  {
+   "path": "scripts/make_search_keys.py",
+   "sha256": "f3cedc8db639a7aaaa37157c7854149a519745320339056de48760f1bbec7ed4",
+   "bytes": 1760
   },
   {
    "path": "scripts/must_have_coverage.py",
@@ -530,6 +550,11 @@
    "path": "scripts/scan_secrets.py",
    "sha256": "fb7525a2fb1afea53227931a3b6691ad169eb679f076c984dd94ba96d2c3902e",
    "bytes": 4939
+  },
+  {
+   "path": "scripts/search_keys.py",
+   "sha256": "41e388e130b1167c6a97848e8114ccbaa134a695a9e692f6ac90017700a6f379",
+   "bytes": 3235
   },
   {
    "path": "scripts/verify_release.py",

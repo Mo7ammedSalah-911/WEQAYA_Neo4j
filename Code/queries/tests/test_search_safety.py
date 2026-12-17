@@ -64,6 +64,41 @@ def main():
         check('transliterat' in (row.get('message') or ''),
               'Arabic message says nothing was transliterated and that this is not an absence')
 
+    # the three tiers of the shipped product search, and the one property that makes them safe to ship together:
+    # a later tier never widens an earlier answer, so a count from the first tier cannot move because of them.
+    exact_products = kg_check.products_for('paracet', os.environ.get('NEO4J_URI', 'bolt://localhost:7687'),
+                                           os.environ.get('NEO4J_USER', 'neo4j'), os.environ['NEO4J_PASSWORD'])
+    check(bool(exact_products) and {r['match_tier'] for r in exact_products} == {'exact'},
+          'the shipped product search answers paracet from the exact tier alone (%d rows)' % len(exact_products))
+    check(exact_products and exact_products[0]['total_matches'] == 292,
+          'paracet still returns 292 products, the count the documents quote (%s)'
+          % (exact_products[0]['total_matches'] if exact_products else 'none'))
+
+    phonetic = kg_check.products_for('paracetmol', os.environ.get('NEO4J_URI', 'bolt://localhost:7687'),
+                                     os.environ.get('NEO4J_USER', 'neo4j'), os.environ['NEO4J_PASSWORD'])
+    check(bool(phonetic) and {r['match_tier'] for r in phonetic} == {'phonetic'},
+          'a misspelling is answered by the phonetic tier alone (%d rows)' % len(phonetic))
+    check(phonetic and phonetic[0]['total_matches'] == 292,
+          'the misspelt paracetmol reaches the same 292 products (%s)'
+          % (phonetic[0]['total_matches'] if phonetic else 'none'))
+    check(all((r.get('note') or '').startswith('Phonetic match') for r in phonetic),
+          'every phonetic row carries the read-every-name warning')
+
+    variant = kg_check.products_for('warparin', os.environ.get('NEO4J_URI', 'bolt://localhost:7687'),
+                                    os.environ.get('NEO4J_USER', 'neo4j'), os.environ['NEO4J_PASSWORD'])
+    check(bool(variant) and {r['match_tier'] for r in variant} == {'spelling_variant'},
+          'a consonant-level misspelling falls through to the one-edit tier (%d rows)' % len(variant))
+
+    colloquial = kg_check.products_for('\u0628\u0646\u0627\u062f\u0648\u0644',
+                                       os.environ.get('NEO4J_URI', 'bolt://localhost:7687'),
+                                       os.environ.get('NEO4J_USER', 'neo4j'), os.environ['NEO4J_PASSWORD'])
+    wider = kg_check.phonetic_total('\u0628\u0646\u0627\u062f\u0648\u0644',
+                                    os.environ.get('NEO4J_URI', 'bolt://localhost:7687'),
+                                    os.environ.get('NEO4J_USER', 'neo4j'), os.environ['NEO4J_PASSWORD'])
+    check(bool(colloquial) and colloquial[0]['total_matches'] == 2 and wider == 14,
+          'the colloquial Arabic spelling answers 2 exactly and the consonant key reaches %d, so the gap is stated'
+          % wider)
+
     out = os.path.join(ROOT, 'audit', 'search_safety_tests.txt')
     lines = ['F11 search-safety tests (Bolt, read-only)', '']
     lines += ['%s %s' % c for c in checks]

@@ -35,6 +35,9 @@ differs from the data, so a stale figure cannot survive a check run.
 | Names with coverage_status covered | 1,039 of 2,788 |
 | Names with coverage_status absence_only | 996 of 2,788 - absence records, no interaction row |
 | Names with coverage_status not_covered | 753 of 2,788 - no statement either way, not a statement of safety |
+| Search, the four bare fragments the Search section quotes | "paracet" 292, "augmentin" 12, "فيتامين" 176, "الباراسيتامول" 11 |
+| Search, what the consonant key answers | "paracetmol" 292, "banadol" 14, "panadl" 14 |
+| Product rows carrying a consonant search key | 25,060 of 25,061 |
 | Nodes in the loaded graph | 44,497 |
 | Relationships in the loaded graph | 104,314 |
 <!-- END GENERATED STATE TABLE -->
@@ -95,6 +98,33 @@ perform.
 `not_covered` is a gap in this dataset, not a statement of safety. `cannot_check` means the question cannot be
 settled here: a name is not in the graph, or the only documented signal about the two names is stored against a
 food or drink member, in which case that signal is returned in `food_signals` with its own scope and status.
+
+## Search
+
+A name typed into `--product` is answered in one of three tiers, and every row says which tier answered it:
+`exact`, `phonetic` or `spelling_variant`.
+
+- `exact` is the shipped search. The typed string is folded the way the stored Arabic name is folded - alef
+  variants to a bare alef, alef maqsura to ya, ta marbuta to ha, tatweel and the short vowels removed, a leading
+  article dropped for the second form - and matched as a substring, with no wildcard, against the English name, the
+  Arabic name, both normalised Arabic forms and the active-ingredient text. This is the tier the counts in the state
+  table come from: "paracet" returns 292 products, "augmentin" 12, "فيتامين" 176 and "الباراسيتامول" 11.
+- `phonetic` runs only when `exact` finds nothing, and answers a spelling the file does not use. It reduces the
+  name to its consonants in either script (`scripts/search_keys.py`), and matches that key against one key per word
+  of each product's names, precomputed by `scripts/make_search_keys.py` into `data/neo4j_import/product_search_keys.csv` and loaded as
+  `p.key_tokens`. A misspelt "paracetmol" reaches the same 292 products, and a Latin "banadol" reaches 14 products:
+  13 Panadol and one Bienadol, whose Arabic names carry the same consonants. The second tier never widens the
+  first, so a count from the first cannot move because of it: typing بنادول returns the 2 products the register
+  spells that way, and the command states that the consonant key reaches 14 and how to read those rows
+  (`--phonetic`).
+- `spelling_variant` runs only when neither of the other two found anything: terms within one edit of the typed
+  string, through the full-text index. "warparin" returns the 14 warfarin products, every row labelled, because one
+  edit cannot separate two real drugs one letter apart.
+
+The limits are stated rather than hidden. The consonant key is a whole-word skeleton, not a fragment matcher, and
+two names that share a skeleton cannot be told apart: a misspelt "infulin" keys the same way as Uniphyllin and
+returns its 2 products instead of insulin. Every row the second and third tiers produce carries that warning, and
+neither tier runs when the first found something.
 
 ## How to load it
 

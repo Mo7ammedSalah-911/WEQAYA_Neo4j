@@ -320,8 +320,11 @@ CREATE INDEX product_ar_norm IF NOT EXISTS FOR (p:Product) ON (p.ar_norm);
 CREATE INDEX product_ar_norm_noal IF NOT EXISTS FOR (p:Product) ON (p.ar_norm_noal);
 CREATE INDEX product_is_medicine IF NOT EXISTS FOR (p:Product) ON (p.is_medicine);
 // A search that matches part of a name, not only the whole string, over the three fields a reader would type into.
+// R443: key_tokens carries one consonant key per word of the name, so a short query key (BNDL) matches a long
+// Arabic name (بنادول اكسترا ...). A fulltext index cannot be altered in 4.4, so it is dropped and rebuilt.
+DROP INDEX product_search IF EXISTS;
 CREATE FULLTEXT INDEX product_search IF NOT EXISTS
-FOR (p:Product) ON EACH [p.name_en, p.product_name_en, p.name_ar, p.product_name_ar, p.active_ingredients];
+FOR (p:Product) ON EACH [p.name_en, p.product_name_en, p.name_ar, p.product_name_ar, p.active_ingredients, p.key_tokens];
 
 // ---- 9. CONTAINS (24,062)
 LOAD CSV WITH HEADERS FROM 'file:///product_ingredient.csv' AS r
@@ -1166,3 +1169,19 @@ SET a.in_interaction_graph = true, b.in_interaction_graph = true;
 // V131 MATCH (a:ActiveIngredient)-[:ALIAS_OF]->(c:ActiveIngredient) WITH a, count(DISTINCT c) AS n WHERE n > 1 RETURN count(a);  // 0 [measured on the R442 load]
 
 // V130 LOAD CSV WITH HEADERS FROM 'file:///ingredients.csv' AS r MATCH (i:ActiveIngredient {name: r.name}) WHERE i.in_interaction_graph <> toBoolean(r.in_interaction_graph) RETURN count(i);  // 0 [measured on the R442 load]
+
+// ---- 12. search keys: one phonetic key per product name, both scripts (R443)
+// Built in Python (scripts/make_search_keys.py) because the folding table is easier to read and to test there than
+// in Cypher, and because the same function has to run on the query side. The key is the consonant skeleton: vowels
+// carry the spelling, consonants carry the name. The Arabic key is the transliteration of the Arabic name into the
+// same alphabet, which is what lets a Latin typing reach an Arabic-only product (banadol -> بنادول).
+LOAD CSV WITH HEADERS FROM 'file:///product_search_keys.csv' AS r
+CALL {
+  WITH r
+  MATCH (p:Product {medicine_id: r.medicine_id})
+  SET p.key_en = r.key_en, p.key_ar = r.key_ar, p.key_actives = r.key_actives, p.key_tokens = r.key_tokens
+} IN TRANSACTIONS OF 5000 ROWS;
+
+CREATE INDEX product_key_en IF NOT EXISTS FOR (p:Product) ON (p.key_en);
+CREATE INDEX product_key_ar IF NOT EXISTS FOR (p:Product) ON (p.key_ar);
+CREATE INDEX product_key_actives IF NOT EXISTS FOR (p:Product) ON (p.key_actives);

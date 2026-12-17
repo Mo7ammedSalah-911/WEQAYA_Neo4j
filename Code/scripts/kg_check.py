@@ -114,13 +114,38 @@ def coverage(names, uri, user, password):
     return [{k: jsonable(v) for k, v in r.items()} for r in rows]
 
 
-def products_for(fragment, uri, user, password):
+def products_for(fragment, uri, user, password, force_phonetic=False):
+    """Exact first; the phonetic tier only when nothing matched exactly (or when the reader asks for it); the
+    one-edit tier only when neither found anything. An exact answer is never widened, so its count cannot move."""
     driver, sess = session(uri, user, password)
+    from search_keys import key_of
     try:
-        rows = sess.execute_read(lambda tx: list(tx.run(load_query('product_check.cypher'), fragment=fragment)))
+        rows = []
+        if not force_phonetic:
+            rows = sess.execute_read(lambda tx: list(tx.run(load_query('product_check.cypher'),
+                                                            fragment=fragment)))
+        if force_phonetic or not rows:
+            rows = sess.execute_read(lambda tx: list(tx.run(load_query('product_check_phonetic.cypher'),
+                                                            key=key_of(fragment))))
+        if not rows and not force_phonetic:
+            rows = sess.execute_read(lambda tx: list(tx.run(load_query('product_check_fuzzy.cypher'),
+                                                            fragment=fragment)))
     finally:
         driver.close()
     return [{k: jsonable(v) for k, v in r.items()} for r in rows]
+
+
+def phonetic_total(fragment, uri, user, password):
+    """How many products the consonant key of this fragment reaches. Read only, and never part of an answer: it tells
+    the reader that a spelling the file does not use is still one consonant key away, so nothing is hidden from them."""
+    from search_keys import key_of
+    driver, sess = session(uri, user, password)
+    try:
+        rows = sess.execute_read(lambda tx: list(tx.run(load_query('product_check_phonetic.cypher'),
+                                                        key=key_of(fragment))))
+    finally:
+        driver.close()
+    return int(rows[0]['total_matches']) if rows else 0
 
 
 def resolve_products(inputs, uri, user, password):
@@ -284,6 +309,8 @@ def main():
     ap.add_argument('--list', nargs='+', help='a whole medication list: pairs, named combinations and cumulative class rules')
     ap.add_argument('--coverage', nargs='+', help='what the graph records about one or more names')
     ap.add_argument('--product', help='products matching a name fragment, with availability and mapping flags')
+    ap.add_argument('--phonetic', action='store_true',
+                    help='with --product: read the name by its consonant key instead of exactly, for a spelling the file does not use')
     ap.add_argument('--products', nargs='+', help='medicine ids or names; each is resolved, then every ingredient pair is checked')
     ap.add_argument('--current', nargs='+', help='the medicines already in use; with --add, compares before and after')
     ap.add_argument('--add', help='the medicine to add to the current list')
@@ -309,16 +336,26 @@ def main():
         return 0
 
     if args.product:
-        rows = products_for(args.product, args.uri, args.user, password)
+        rows = products_for(args.product, args.uri, args.user, password, force_phonetic=args.phonetic)
         if args.json:
             print(json.dumps(rows, indent=1, ensure_ascii=False))
             return 0
         for r in rows:
-            print('%-12s %-40s %-13s avail=%-15s actives mapped %s/%s' % (
-                r['medicine_id'], (r['name'] or '')[:40], r['result_status'], r['availability_flag'],
-                r['mapped_ingredients'], r['listed_ingredients']))
+            print('%-12s %-40s %-16s %-13s avail=%-15s actives mapped %s/%s' % (
+                r['medicine_id'], (r['name'] or '')[:40], r['match_tier'], r['result_status'],
+                r['availability_flag'], r['mapped_ingredients'], r['listed_ingredients']))
             if r.get('note'):
                 print('    ' + r['note'])
+        if rows:
+            total = rows[0]['total_matches']
+            print('%s match: %s product(s).' % (rows[0]['match_tier'], total))
+            if not args.phonetic:
+                wider = phonetic_total(args.product, args.uri, args.user, password)
+                if wider > total:
+                    print('The consonant key of this name also reaches %s product(s); add --phonetic to read those rows.'
+                          % wider)
+        else:
+            print('No product in this graph matches %r.' % args.product)
         print('not_declared means the delivered file does not declare the actives, so there is nothing to check.')
         return 0
 

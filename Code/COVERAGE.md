@@ -64,6 +64,20 @@ A ClassRule is written about drug classes (for example a statin with systemic fu
 drugs, and it carries no pair. A class rule that applies to both sides of a question is a lead for a pharmacist
 about a class, not a finding about the two products in front of them.
 
+## What a search result covers, and what it does not
+
+| | |
+|---|---|
+| Product rows carrying a consonant search key | 25,060 of 25,061 |
+| The four bare fragments the README quotes, recomputed from the CSVs | "paracet" 292, "augmentin" 12, "فيتامين" 176, "الباراسيتامول" 11 |
+| What the consonant key answers, recomputed from the CSVs | "paracetmol" 292, "banadol" 14, "panadl" 14 |
+
+A search returns a product row and the flags that sit on it; it never returns a statement about the medicine. The
+tiers in README.md change which rows appear and label each one, and nothing else: a row from the consonant key is
+labelled, a row from the one-edit tier is labelled, and a search that matches nothing is a miss rather than
+evidence that the product is absent from the register. The two counts above are computed from the shipped CSVs
+with the same fold the query uses, so a reader can reproduce them without a database.
+
 ## What is not in this archive
 
 The build's coverage ledger, the cleaning summary and the build-time check scripts are not shipped here. The
