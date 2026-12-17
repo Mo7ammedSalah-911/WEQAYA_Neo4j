@@ -68,7 +68,7 @@ def main():
         for name, _, artifact in CHECKS:
             hit = next((c for c in rec['checks'] if c['check'] == name), None)
             state = ('PASS' if hit['passed'] else 'FAIL (exit %s)' % hit['exit_code']) if hit else 'not run'
-            print('%-34s %-14s %s' % (name, state, hit['finished_at'] if hit else ''))
+            print('%-34s %-14s %s' % (name, state, (hit.get('finished_at') or '') if hit else ''))
         print('\n%d of %d recorded' % (len(done), len(CHECKS)))
         return 0
     if a.next:

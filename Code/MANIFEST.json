@@ -83,7 +83,7 @@
   },
   {
    "path": "audit/F1_INVENTORY.md",
-   "sha256": "e0dcc031ce2a6ad1a9983629d9922e53b31b25cf4c64fb9ba1895f559e3fd599",
+   "sha256": "aad1e9a00504d75efffd3c1b81e5e87627f64853640ab96f3de7f76e06371658",
    "bytes": 1670
   },
   {
@@ -108,13 +108,13 @@
   },
   {
    "path": "audit/VERIFICATION_RECORD.json",
-   "sha256": "71d157ac193d977d64b3dd0213e2dd2a24166304f6cea722682789a4daf40509",
-   "bytes": 6162
+   "sha256": "48b00cc39d6d2b6ef975a5f80af34fafb926a5bf9141bfab376b16124269f54d",
+   "bytes": 7405
   },
   {
    "path": "audit/VERIFICATION_RECORD.md",
-   "sha256": "3f0b3aa8badce86cc291a82a897b6835811916e0e67d89a73c16638143fbb099",
-   "bytes": 1414
+   "sha256": "f75ae0f190e18e33a46de20776792d3e37f7ce87c38a2cc20bfe51770bd94476",
+   "bytes": 1964
   },
   {
    "path": "audit/audit_csv_output.csv",
@@ -523,8 +523,8 @@
   },
   {
    "path": "scripts/verify_stage.py",
-   "sha256": "405f57dfd746d8c1fb4a28ba954a65a8dd8bbab016ad6da6fecfffe23fe72dab",
-   "bytes": 6227
+   "sha256": "138950dc9bd3e1c731e1aa6312849afad763c3d0fe81ccfdeef41928ca327e48",
+   "bytes": 6239
   }
  ]
 }
