@@ -22,7 +22,7 @@ disclaimer at the end.
 | `MANIFEST.json` describes what ships | PASS, with its scope stated | 102 entries, one per file under `Code/`, each with sha256 and size; `MANIFEST.counts` beside it. It covers `Code/` only: `Documents/`, `media/`, the landing `README.md` and this file sit outside it and are not hashed there |
 | Shipped audit artifacts are reproducible | **known limit, stated** | `audit/F1_INVENTORY.md`, `audit/VERIFICATION_RECORD.md` and `audit/VERIFICATION_RECORD.json` are rewritten inside the shipped tree by the checks that produce them, and `F1_INVENTORY.md` embeds its generation date, so a later run cannot reproduce the shipped bytes. The manifest hashes them as they stand after the last run. The graph evidence is reproducible; these files are records of a run, not inputs |
 | Independent frozen-copy verification | **not done** | a verifier that did not write the fixes must run it; not this build's to claim |
-| Real Docker run on an empty database | **not executed** | Docker is not installed on the build machine; only the static compose review exists |
+| Real Docker run on an empty database | **executed once, not on the build machine** | the project owner ran `docker compose up -d` on Windows 10/11 with Docker Desktop and Compose v2 on 17 December 2026, from a checkout with CRLF line endings: the database came up healthy and the loader printed PASS with all seven counts matching `MANIFEST.counts` (README, "Run the whole thing on Docker"). The build machine still has no Docker, so no check in this repository reproduces that run |
 | Phase 3 clinical backlog visible | PASS | `Code/REMAINING_WORK.md` leads with it, and `Documents/VERIFICATION_REPORT.md` names every open item |
 
 ## What must happen before this is pushed anywhere
@@ -30,7 +30,8 @@ disclaimer at the end.
 1. Run the clean-room test and fix the README where it fails. Done for the CLI path: the repo contents alone, in an
    empty folder, answer a query with its source.
 3. Decide the licence with the author; add no licence file until then.
-4. Run the independent verification on a frozen copy, and the Docker run on a machine that has Docker.
+4. Run the independent verification on a frozen copy. The Docker run on a machine that has Docker was made once, on
+   Windows, on 17 December 2026; a run on Linux or macOS is still open.
 
 This archive is experimental research output. It is not a medical device, it is not clinically validated, and it
 must not be used to decide whether a medicine is safe for anyone.

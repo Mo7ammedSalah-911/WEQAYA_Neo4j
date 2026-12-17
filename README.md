@@ -95,9 +95,13 @@ this repository. `neo4j` serves the database; `loader` waits until the database 
 `Code/MANIFEST.counts`. `docker compose up -d` is the whole procedure. Nothing is copied or loaded by hand, and there
 is no separate schema, constraint or index step, because the load file creates them itself.
 
-This section is written from the compose file, the loader script, the load file and the manifest. The compose file
-has been reviewed statically (`Code/audit/F9_COMPOSE_REVIEW.md`, 9 checks, 9 pass) and has never been run on a machine
-with Docker, so nothing here is a report of a run.
+This section is written from the compose file, the loader script, the load file and the manifest, and the compose file
+is still reviewed statically (`Code/audit/F9_COMPOSE_REVIEW.md`, 9 checks, 9 pass). The stack has now been run once,
+though not on the machine that wrote this section: on Windows 10/11 with Docker Desktop and Compose v2, from a checkout
+that carried CRLF line endings. It came up, the loader printed `[loader] PASS: ...`, and all seven counts matched
+`MANIFEST.counts`: nodes 44,497, relationships 104,319, interactions 6,854, condition_rows 3,252, sources 2,491,
+products 25,061, claim_rows 10,106. That is one run, on one machine, by one person. It is not a claim that the stack
+works on every platform, and "What this section could not verify" below still holds.
 
 ### What the compose file expects
 
@@ -255,6 +259,21 @@ The checker takes the password from the environment only, with no `--password` f
 list or the shell history. It reads `NEO4J_URI` (default `bolt://localhost:7687`, the published port) and `NEO4J_USER`
 (default `neo4j`).
 
+On Windows the interpreter is `python`, not `python3`, and the virtual environment activates from
+`.venv\Scripts\activate`:
+
+```powershell
+python -m venv .venv
+.venv\Scripts\activate
+pip install -r requirements.txt
+$env:NEO4J_PASSWORD = "WEQAYA26"
+python scripts/kg_check.py --a warfarin --b ibuprofen
+```
+
+Every `python3` in this section is `python` on Windows. The two test commands below set the variable with a shell
+prefix, which PowerShell does not accept: run them as written in Git Bash or WSL, or set `$env:NEO4J_PASSWORD` and call
+`python queries/tests/run_query_tests.py` directly.
+
 Without Python, the query library is already mounted inside the database container:
 
 ```bash
@@ -273,7 +292,8 @@ NEO4J_PASSWORD=WEQAYA26 python3 scripts/verify_release.py          # the shipped
 
 `verify_release.py` also needs a `cypher-shell` on `PATH`: the document-drift check rebuilds the state table from the
 loaded graph through it, and `CYPHER_SHELL` points it at a binary somewhere else. Docker is not installed on the
-machine the checks were recorded on, so it reports the compose run as NOT EXECUTED rather than as a pass.
+machine the checks were recorded on, so it reports the compose run as NOT EXECUTED rather than as a pass. The run
+recorded above was made by hand, and this check cannot see it.
 
 ### 5. What healthy looks like
 
@@ -319,21 +339,32 @@ docker compose run --rm loader
 | every name comes back `name_not_found` | the checker is talking to a database that has nothing in it, or to another server | check `MATCH (n) RETURN count(n)` against 44,497, and check `NEO4J_URI` |
 | the database container restarts at start-up | the password is shorter than the 8 characters Neo4j 4.4 requires at first start | `docker compose logs neo4j`, then set a longer `NEO4J_PASSWORD` in `.env` and `docker compose down -v` before starting again |
 
+### What has been exercised
+
+The stack was run once, end to end, on Windows 10/11 with Docker Desktop and Compose v2, from a checkout that carried
+CRLF line endings. The database came up healthy, the loader printed `[loader] PASS: ...`, and all seven counts matched
+`MANIFEST.counts`. That run is the evidence for three things this section used to list as assumed:
+
+- `neo4j:4.4.28` carries `/bin/bash`, `cypher-shell` and `tr` on `PATH`, which the loader entrypoint and the healthcheck
+  assume. All three come from the image, not from this repository.
+- The CRLF strip in the entrypoint runs inside the container and produces a script bash accepts. The checkout it ran
+  from still had CRLF line endings, so the strip is the layer that made that load work.
+- The compose file as committed resolves and starts: the `NEO4J_PASSWORD` interpolation, the relative mounts, the
+  healthcheck condition and the loopback port bindings all worked on that machine.
+
+One run, on one machine, by one person, on one platform. It clears nothing below.
+
 ### What this section could not verify
 
-- That the `neo4j:4.4.28` image carries `/bin/bash`, `cypher-shell` and `tr` on `PATH`, which the loader entrypoint and
-  the healthcheck assume. All three come from the image, not from this repository. `bash` and `tr` are in the base
-  image together, and the previous entrypoint already required `bash`.
-- That the CRLF strip runs inside the container. The exact command body was taken out of the compose file, resolved
-  the way compose resolves it, and run outside Docker against a CRLF copy of `cypher/` with a stand-in `cypher-shell`;
-  it produced the same `PASS` line as an LF copy. What is untested is only the container it runs in.
-- How long a full load takes on a given machine. The database has 44,497 nodes and 104,319 relationships to build from
-  the CSVs, and the loader waits as long as the `cypher-shell -f` run takes.
+- How long a full load takes on a given machine. The run above completed, but no duration was recorded, and the load
+  is the same 44,497 nodes and 104,319 relationships built from the CSVs wherever it runs.
 - That `docker compose run --rm loader` behaves exactly like the first load on an already loaded volume. The load's
   idempotency was proved against a native Neo4j 4.4.28, not through compose.
 - That the fulltext index `product_search` is ONLINE when the loader prints PASS. The load creates it and the count
   checks do not query it, so a product search run immediately after a load can return fewer rows than the search
   counts in this README until the index finishes populating.
+- That this works on Linux, on macOS, or with another Compose version. One Windows machine with Docker Desktop has run
+  it, and nothing else.
 
 ## Manual load (without Docker)
 
@@ -433,9 +464,10 @@ member of the list that satisfied each class, so a reader can see why it fired.
   (OI-001) and lithium (OI-002). Together they account for 48 of the 74 pairs the specification names.
 - **6,387 claim rows carry no quoted sentence.** They name the document, and they are returned, but the sentence was
   not readable when the row was built.
-- **Docker was not executed** on the build machine; only the static compose review exists. The manual load path in
-  this README is the one that was run and measured, and the compose sequence under "Run the whole thing on Docker" is
-  read from the compose file and the loader script, not from a run.
+- **Docker was run once, on one Windows machine, not on the machine that wrote this.** The build machine has no Docker,
+  so the compose review here is static; the stack was then run by the project owner on 17 December 2026 and printed
+  PASS with all seven counts matching `MANIFEST.counts`. The manual load path is still the one that was measured in
+  detail.
 - **Not validated clinically, by anyone.** No pharmacist or physician reviewed the output.
 
 ## Repository layout

@@ -31,11 +31,18 @@ Those rows stay in the graph, are returned by every query, and are described in 
 the sentence has to open the cited document. Closing it means reading those rows against their documents, one at a
 time, and recording the sentence where it exists.
 
-## OI-005: the container path has never been executed
+## OI-005: the container path has been executed once, on Windows only
 
-Docker is not installed on the build machine. The loader ran natively on Neo4j 4.4.28 with Java 11; the compose file
-is reviewed statically in `Code/audit/F9_COMPOSE_REVIEW.md`. The delivery password is eight characters, the minimum Neo4j 4.4.28 accepts at first start, so no server
-setting is needed for it and none is shipped.
+The compose stack was run on 17 December 2026 by the project owner, on Windows 10/11 with Docker Desktop and Compose v2,
+from a checkout that carried CRLF line endings. The database came up healthy, the loader printed PASS and all seven
+counts matched `MANIFEST.counts`. That run also found and fixed a Windows line-ending fault, described in the README
+under "Windows: line endings".
+
+What is still open: no run on Linux or macOS, and no run by anyone other than the project owner. The build machine has
+no Docker, so `Code/audit/F9_COMPOSE_REVIEW.md` and the NOT EXECUTED row in `Code/audit/VERIFICATION_RECORD.md` stay as
+static records of the earlier revision. The loader also ran natively on Neo4j 4.4.28 with Java 11, which is the path
+under "Manual load". The delivery password is eight characters, the minimum Neo4j 4.4.28 accepts at first start, so no
+server setting is needed for it and none is shipped.
 
 ## OI-006: the module documents have not been re-exported for this revision
 
