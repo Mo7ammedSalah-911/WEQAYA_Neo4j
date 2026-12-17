@@ -39,8 +39,8 @@ CSV headers and bodies, not typed.
 | `Code/queries` | 12 | 14,833 |
 | `Code/queries/user` | 8 | 18,575 |
 | `Code/queries/tests` | 7 | 24,316 |
-| `Code/scripts` | 16 | 121,822 |
-| `Code/audit` | 17 | 33,669 |
+| `Code/scripts` | 17 | 125,050 |
+| `Code/audit` | 17 | 33,741 |
 
 Loaded graph: 44,461 nodes, 104,210 relationships, loaded 2026-12-17T13:30:46+02:00.
 

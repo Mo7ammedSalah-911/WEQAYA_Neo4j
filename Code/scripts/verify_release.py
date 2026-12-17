@@ -30,6 +30,7 @@ CHECKS = [
     ('F10/F11 CLI and search tests', [sys.executable, 'queries/tests/test_kg_check.py'], 'audit/kg_check_tests.txt'),
     ('F11 search safety', [sys.executable, 'queries/tests/test_search_safety.py'], 'audit/search_safety_tests.txt'),
     ('Phase 4 library queries', [sys.executable, 'queries/tests/test_library_queries.py'], 'audit/library_queries.txt'),
+    ('F3 delivered PDFs have no empty page', [sys.executable, 'scripts/check_pdf_pages.py'], 'audit/pdf_pages.txt'),
     ('Phase 3(c) coverage measurement', [sys.executable, 'scripts/must_have_coverage.py'], 'audit/MUST_HAVE_COVERAGE.md'),
 ]
 

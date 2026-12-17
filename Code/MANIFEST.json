@@ -2,7 +2,7 @@
  "archive": "WEQAYA Part 07 delivery folders",
  "revision": "R442",
  "generated": "2026-12-17",
- "file_count": 102,
+ "file_count": 103,
  "note": "This manifest describes exactly the files that ship inside Code/. It does not cover Documents/ or the landing README.md and GITHUB_READY.md that sit beside Code/ at the delivery root, and it does not list itself.",
  "counts": {
   "claim_rows": 10080,
@@ -83,7 +83,7 @@
   },
   {
    "path": "audit/F1_INVENTORY.md",
-   "sha256": "aad1e9a00504d75efffd3c1b81e5e87627f64853640ab96f3de7f76e06371658",
+   "sha256": "be6ca973755fd6fb70b2a9a75ac624e1874218730cd43c11fe2ae06e6677bc5e",
    "bytes": 1670
   },
   {
@@ -103,18 +103,18 @@
   },
   {
    "path": "audit/SECRET_SCAN.md",
-   "sha256": "89c8f371bfd11e0de2116459c41bba9d435f95194fed9b05d0f6393e17e9972e",
+   "sha256": "1b4444fc2ebae61ec9418c87fe3fab0a8ec03450aa74896dbdfcbb2950ad22d7",
    "bytes": 403
   },
   {
    "path": "audit/VERIFICATION_RECORD.json",
-   "sha256": "48b00cc39d6d2b6ef975a5f80af34fafb926a5bf9141bfab376b16124269f54d",
-   "bytes": 7405
+   "sha256": "3c26d235ac2089090ae62de1ed4c76b33f34e171d04bb6cd0f0fc93ff35e5590",
+   "bytes": 7994
   },
   {
    "path": "audit/VERIFICATION_RECORD.md",
-   "sha256": "f75ae0f190e18e33a46de20776792d3e37f7ce87c38a2cc20bfe51770bd94476",
-   "bytes": 1964
+   "sha256": "f73bb3e065affae536c926689b80a258d4dfc727ec9bf2027a07dcda6ce7e64e",
+   "bytes": 2064
   },
   {
    "path": "audit/audit_csv_output.csv",
@@ -462,6 +462,11 @@
    "bytes": 2665
   },
   {
+   "path": "scripts/check_pdf_pages.py",
+   "sha256": "c569698008183e411d7733f3521dc6fe1ab5b97f77add5f72242e425fa181c92",
+   "bytes": 3111
+  },
+  {
    "path": "scripts/f1_assertions.py",
    "sha256": "43500ff221c1619ecddbfca4860b04b81764afa11c8b4b92db0f83126e18852e",
    "bytes": 7184
@@ -518,8 +523,8 @@
   },
   {
    "path": "scripts/verify_release.py",
-   "sha256": "f85ca5ee531602637bb90af71be9d431e9c37eba6b8459cfe7278556b584b513",
-   "bytes": 5890
+   "sha256": "65b1a9d26c74a8ed252ca6de7fe69f45e4e9171ba40476f5c77bfea24a196268",
+   "bytes": 6007
   },
   {
    "path": "scripts/verify_stage.py",
