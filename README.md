@@ -113,24 +113,27 @@ frames are the terminal output of the shipped code.
 
 ## Quick start on Docker
 
-> **New Browser test branch (`neo4j-2026`).** Docker uses Neo4j Community 2026.11.0 and serves the redesigned Browser. Main still uses 4.4.28. The two versions do not share a database volume. The CSV files and expected graph counts are unchanged.
+### Upgrading an existing 4.4 checkout
 
-### Already running the 4.4 stack?
+The 2026.11.0 image serves the redesigned Browser. The graph is rebuilt from the committed CSVs into a separate volume. Edits made directly to an old database are not copied over.
 
-From the existing checkout’s `Code/` directory, stop 4.4 and keep its volume. Then switch branches and build into a separate volume:
+From your existing checkout’s `Code/` directory on `main`, check that the current Compose file still lists `neo4j:4.4.28`:
 
 ```powershell
-docker compose down
-git fetch origin
-git switch --track origin/neo4j-2026
+docker compose config --images
+```
+
+If it does, the following stops and deletes the old 4.4 database, updates the checkout, pulls the new image and reloads the graph. **Use `down -v` only if you do not need anything in the old database.** To keep it, use `docker compose down` without `-v` instead. If the checkout already shows `neo4j:2026.11.0`, skip `down -v` and start from `docker compose pull`.
+
+```powershell
+docker compose down -v
+git pull --ff-only origin main
 docker compose pull
 docker compose up -d
 docker compose logs -f loader
 ```
 
-If the branch is already local, use `git switch neo4j-2026` instead. The loader rebuilds the graph from the CSVs; it does not migrate edits made in the old database. In the logs, wait for `[loader] PASS` and then open <http://localhost:7474/browser/>. Connect to `bolt://localhost:7687` as `neo4j` with your local password.
-
-Do not attach the 4.4 volume to 2026.11.0 or delete it to try the new Browser. `docker compose down -v` is only for deliberately deleting the current branch’s database after backing up anything you need. To return to 4.4, run `docker compose down`, `git switch main`, then `docker compose up -d`.
+Wait for `[loader] PASS` before using the graph. Open <http://localhost:7474/browser/> and connect to `bolt://localhost:7687` as `neo4j`, using your existing `Code/.env` password. A fresh install of 2026.11.0 cannot use the 4.4 volume as-is. If you need to retain that store, see Neo4j’s [migration guide](https://neo4j.com/docs/upgrade-migration-guide/current/version-2025-2026/) instead of deleting it.
 
 `Code/docker-compose.yml` starts the project: two containers on the same `neo4j:2026.11.0` image, and no Dockerfile in
 this repository. `neo4j` serves the database; `loader` waits until the database reports healthy, then runs
@@ -189,7 +192,7 @@ value this build was tested with, and `Code/.gitignore` excludes `.env`, so the 
 ### 1. Get the code and set the password
 
 ```bash
-git clone --branch neo4j-2026 https://github.com/Mo7ammedSalah-911/WEQAYA_Neo4j.git
+git clone https://github.com/Mo7ammedSalah-911/WEQAYA_Neo4j.git
 cd WEQAYA_Neo4j/Code
 cp .env.example .env
 ```

@@ -1,6 +1,6 @@
 # Egyptian Drug Interaction Knowledge Graph
 
-> On the `neo4j-2026` test branch, use Neo4j Community 2026.11.0 and a separate store. See the [root setup guide](../README.md#already-running-the-44-stack) before switching from 4.4. The old evidence in `audit/` still describes the engine on which it was collected.
+> The Compose project uses Neo4j Community 2026.11.0 and a fresh store. See the [root setup guide](../README.md#upgrading-an-existing-44-checkout) before switching from 4.4. The old evidence in `audit/` still describes the engine on which it was collected.
 
 A knowledge graph of drug interactions and contraindications for 25,061 Egyptian product rows, of which
 15,116 carry an ingredient mapping and 15,101 are flagged as medicines. Built from national
