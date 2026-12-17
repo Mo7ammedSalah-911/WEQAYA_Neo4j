@@ -24,8 +24,8 @@ the drug is safe.
 | | |
 |---|---|
 | Claim rows (interaction + condition) | 10,080 |
-| Claim rows that carry the quoted sentence they rest on | 3,693 |
-| Claim rows that do not | 6,387 |
+| Claim rows that carry the quoted sentence they rest on | 3,695 |
+| Claim rows that do not | 6,385 |
 
 Every claim row stays in the graph whether or not it carries a sentence, and no query hides a row. The column
 above is how a reader sees how much of the graph is anchored to a quotable sentence rather than to a summary of
