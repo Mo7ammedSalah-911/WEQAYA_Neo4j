@@ -22,6 +22,11 @@ on the build machine, so the compose path is a static review only.
 | `scripts/must_have_coverage.py` | 74 must-have pairs: 48 have a row, 26 do not (`Code/audit/MUST_HAVE_COVERAGE.md`) |
 | `scripts/scan_secrets.py` | no secret in the shipped text; the one documented local password in `.env.example` is reported and accepted |
 
+The counts above are what that run measured, on the revision this report was written for. Later revisions added rows,
+so the current figures are the ones in `Code/MANIFEST.counts`: 44,497 nodes, 104,319 relationships, 6,854 interaction
+rows, 3,252 condition rows, 2,491 sources, 25,061 products and 10,106 claim rows. The table is left as the record of
+the run it describes rather than rewritten.
+
 ## What did not run, and why
 
 | not run | why |

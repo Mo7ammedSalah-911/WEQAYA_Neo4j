@@ -121,6 +121,12 @@ Both published ports are bound to loopback, so the database is not reachable fro
 for HTTP and Neo4j Browser, `127.0.0.1:7687` for Bolt. The containers are named `weqaya_neo4j_r442` and
 `weqaya_loader_r442`.
 
+Every command in this section is given for bash and for PowerShell. Blocks that use only `git` and `docker compose` are
+identical in both, so they are given once: `cd` accepts forward slashes, and `cp` is a built-in alias for `Copy-Item`.
+Blocks that set an environment variable or call `python3` differ, and both forms are given. The PowerShell forms were
+written from the same scripts; they were not run on a Windows machine, so treat them as the translated equivalent of a
+command that was.
+
 ### Prerequisites
 
 - Docker Engine or Docker Desktop with **Compose v2**, the `docker compose` command. The file has no `version:` key and
@@ -243,7 +249,8 @@ section 7.
 
 ### 4. Ask the graph something
 
-From the host, with the shipped checker. It is the end-user path and it reads the graph over Bolt:
+From the host, with the shipped checker. It is the end-user path and it reads the graph over Bolt. On Linux, on macOS,
+or in Git Bash and WSL:
 
 ```bash
 python3 -m venv .venv
@@ -255,24 +262,26 @@ python3 scripts/kg_check.py --list lisinopril hydrochlorothiazide ibuprofen
 python3 scripts/kg_check.py --coverage warfarin
 ```
 
-The checker takes the password from the environment only, with no `--password` flag, so it never reaches the process
-list or the shell history. It reads `NEO4J_URI` (default `bolt://localhost:7687`, the published port) and `NEO4J_USER`
-(default `neo4j`).
-
-On Windows the interpreter is `python`, not `python3`, and the virtual environment activates from
-`.venv\Scripts\activate`:
+The same thing in PowerShell, where the interpreter is `python` rather than `python3`, the virtual environment
+activates from `.venv\Scripts\Activate.ps1`, and an environment variable is set with `$env:NAME="value"` instead of
+`export NAME=value`:
 
 ```powershell
 python -m venv .venv
-.venv\Scripts\activate
+.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
 $env:NEO4J_PASSWORD = "WEQAYA26"
 python scripts/kg_check.py --a warfarin --b ibuprofen
+python scripts/kg_check.py --list lisinopril hydrochlorothiazide ibuprofen
+python scripts/kg_check.py --coverage warfarin
 ```
 
-Every `python3` in this section is `python` on Windows. The two test commands below set the variable with a shell
-prefix, which PowerShell does not accept: run them as written in Git Bash or WSL, or set `$env:NEO4J_PASSWORD` and call
-`python queries/tests/run_query_tests.py` directly.
+If PowerShell refuses `Activate.ps1` with an execution-policy error, run
+`Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass` in that window first; it applies to that window only.
+
+The checker takes the password from the environment only, with no `--password` flag, so it never reaches the process
+list or the shell history. It reads `NEO4J_URI` (default `bolt://localhost:7687`, the published port) and `NEO4J_USER`
+(default `neo4j`).
 
 Without Python, the query library is already mounted inside the database container:
 
@@ -280,8 +289,16 @@ Without Python, the query library is already mounted inside the database contain
 docker compose exec neo4j bash -lc 'cypher-shell -u neo4j -p "${NEO4J_AUTH#neo4j/}" -f /queries/01_counts.cypher'
 ```
 
-The password stays off the command line: the container was started with `NEO4J_AUTH`, and the healthcheck in the
-compose file reads it the same way.
+In PowerShell, single quotes pass the whole bash command through untouched, so the expansion happens inside the
+container. It is left unquoted there, which is safe for a password with no spaces or shell metacharacters, and
+`WEQAYA26` has none; a password that has them needs Git Bash or WSL for this one command:
+
+```powershell
+docker compose exec neo4j bash -lc 'cypher-shell -u neo4j -p ${NEO4J_AUTH#neo4j/} -f /queries/01_counts.cypher'
+```
+
+The password stays off the command line in both forms: the container was started with `NEO4J_AUTH`, and the healthcheck
+in the compose file reads it the same way.
 
 The shipped tests run from the host against the same running database:
 
@@ -290,10 +307,21 @@ NEO4J_PASSWORD=WEQAYA26 bash queries/tests/run_query_tests.sh      # every libra
 NEO4J_PASSWORD=WEQAYA26 python3 scripts/verify_release.py          # the shipped checks, one command
 ```
 
+In PowerShell, set the variable on its own line and call the Python entry point that the `.sh` runner wraps:
+
+```powershell
+$env:NEO4J_PASSWORD = "WEQAYA26"
+python queries/tests/run_query_tests.py
+python scripts/verify_release.py
+```
+
+`run_query_tests.sh` only calls `run_query_tests.py` beside it with the same arguments, so the two are the same test.
+
 `verify_release.py` also needs a `cypher-shell` on `PATH`: the document-drift check rebuilds the state table from the
 loaded graph through it, and `CYPHER_SHELL` points it at a binary somewhere else. Docker is not installed on the
 machine the checks were recorded on, so it reports the compose run as NOT EXECUTED rather than as a pass. The run
-recorded above was made by hand, and this check cannot see it.
+recorded above was made by hand, and this check cannot see it. On Windows with no native `cypher-shell` on `PATH`,
+the same check reports NOT EXECUTED for the same reason.
 
 ### 5. What healthy looks like
 
@@ -394,6 +422,30 @@ python3 scripts/kg_check.py --coverage warfarin
 python3 scripts/kg_check.py --json --list ondansetron amiodarone sotalol
 ```
 
+In PowerShell the same three steps, without `load-and-verify.sh`, which is a bash script:
+
+```powershell
+cd Code
+$env:NEO4J_PASSWORD = "WEQAYA26"
+$env:NEO4J_URI = "bolt://127.0.0.1:7687"
+
+# step 2: the load file on its own, in one pass
+cypher-shell -a $env:NEO4J_URI -u neo4j -p $env:NEO4J_PASSWORD -f cypher\neo4j_schema_and_load.cypher
+
+# then the seven counts in MANIFEST.counts, one query each, for example
+cypher-shell -a $env:NEO4J_URI -u neo4j -p $env:NEO4J_PASSWORD "MATCH (n) RETURN count(n)"
+
+# step 3
+python scripts/kg_check.py --a warfarin --b ibuprofen
+python scripts/kg_check.py --list lisinopril hydrochlorothiazide ibuprofen
+python scripts/kg_check.py --current lisinopril hydrochlorothiazide --add ibuprofen
+python scripts/kg_check.py --coverage warfarin
+python scripts/kg_check.py --json --list ondansetron amiodarone sotalol
+```
+
+`cypher-shell` comes with the native Neo4j install and has to be on `PATH`, which is the same requirement the bash
+block meets with `which cypher-shell`.
+
 The password is never accepted as a command line flag: it is read from `NEO4J_PASSWORD` only, so it does not end up
 in shell history or in a process list. `Code/.env.example` carries the value the archive is tested with.
 
@@ -431,10 +483,10 @@ sources.csv ─┘      └──────────────┘        
 
 | | |
 | --- | --- |
-| Source documents | 2,485, each with a tier, a URL and the section a row was read from |
-| Claim rows | 10,080 (6,828 interaction rows and 3,252 condition rows) |
-| Rows carrying the quoted sentence | 3,693 |
-| Rows naming their document without the sentence | 6,387 |
+| Source documents | 2,491, each with a tier, a URL and the section a row was read from |
+| Claim rows | 10,106 (6,854 interaction rows and 3,252 condition rows) |
+| Rows carrying the quoted sentence | 3,721 |
+| Rows naming their document without the sentence | 6,385 |
 | Documented absences | 1,096 searches recorded with their result |
 | Class rules | 228, every one with a source: 4 Contraindicated, 75 Major, 138 Moderate, 11 Minor |
 | Ingredient classifications | 912, each tied to the rule that derived it |
@@ -458,11 +510,11 @@ member of the list that satisfied each class, so a reader can see why it fired.
 
 ## Limits, stated plainly
 
-- **The graph is not complete.** 1,034 of 2,784 ingredient names have a covered interaction or condition record; 996
-  have only absence records; 754 have nothing either way. Nothing was invented to improve that number.
-- **Two documented gaps stay open**, with their real figures, in `Code/OPEN_ISSUES.md`: sildenafil with nitroglycerin
+- **The graph is not complete.** 1,039 of 2,788 ingredient names have a covered interaction or condition record; 997
+  have only absence records; 752 have nothing either way. Nothing was invented to improve that number.
+- **Two documented gaps stay open**, with their real figures, in `Documents/OPEN_ISSUES.md`: sildenafil with nitroglycerin
   (OI-001) and lithium (OI-002). Together they account for 48 of the 74 pairs the specification names.
-- **6,387 claim rows carry no quoted sentence.** They name the document, and they are returned, but the sentence was
+- **6,385 claim rows carry no quoted sentence.** They name the document, and they are returned, but the sentence was
   not readable when the row was built.
 - **Docker was run once, on one Windows machine, not on the machine that wrote this.** The build machine has no Docker,
   so the compose review here is static; the stack was then run by the project owner on 17 December 2026 and printed
@@ -484,8 +536,8 @@ Code/
   MANIFEST.json/.counts    every shipped file with its hash, and every expected count
   README.md                the technical README for the code folder
   COVERAGE.md              what the coverage numbers mean
-  OPEN_ISSUES.md           the gaps that are still open, with figures
 Documents/                 SRS, design document, verification report, query pack
+  OPEN_ISSUES.md           the gaps that are still open, with figures
 media/                     the three recordings used above
 ```
 
@@ -498,6 +550,17 @@ python3 scripts/verify_release.py            # 13 checks: data, documents, queri
 python3 scripts/verify_stage.py --status     # what has been recorded in this run
 python3 queries/tests/test_kg_check.py       # the end-user layer, one test per behaviour
 python3 queries/tests/test_library_queries.py
+```
+
+In PowerShell, the `export` line becomes an assignment and `python3` becomes `python`; nothing else changes:
+
+```powershell
+cd Code
+$env:NEO4J_PASSWORD = "WEQAYA26"
+python scripts/verify_release.py            # 13 checks: data, documents, queries, CLI, secrets
+python scripts/verify_stage.py --status     # what has been recorded in this run
+python queries/tests/test_kg_check.py       # the end-user layer, one test per behaviour
+python queries/tests/test_library_queries.py
 ```
 
 ## Authorship and licence

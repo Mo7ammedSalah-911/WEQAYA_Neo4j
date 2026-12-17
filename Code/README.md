@@ -52,7 +52,6 @@ than a reassurance.
 |---|---|
 | `cypher/neo4j_schema_and_load.cypher` | schema, constraints, the full load, the validation queries and the query library |
 | `data/neo4j_import/` | the CSVs the load reads |
-| `data_cleaning/` | the cleaning pass from the delivered file to the graph inputs |
 | `audit/` | one file per batch decision, the ledger and the generated counters |
 | `README.md`, `COVERAGE.md`, `VERSION.txt` | generated documents (`scripts/make_docs.py`) |
 

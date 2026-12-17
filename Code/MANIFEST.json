@@ -22,11 +22,6 @@
    "bytes": 684
   },
   {
-   "path": ".gitattributes",
-   "sha256": "3ec3655435dbe63b8ba8622ab61bd3baaa079638f32630bbea8861813c4d4ddd",
-   "bytes": 453
-  },
-  {
    "path": ".gitignore",
    "sha256": "44098b5594c9058d8cabb1286e658d644a382d8fffa7fb57033e1b8b8596c92d",
    "bytes": 311
@@ -38,8 +33,8 @@
   },
   {
    "path": "COVERAGE.md",
-   "sha256": "6f340840deb8a3fa103783a5323c0377a9d72ed491d24335960f1160a0906eed",
-   "bytes": 4782
+   "sha256": "59408623640f98eacb64763249f656dbbf00488bb4e45215d56f5200a623f890",
+   "bytes": 4780
   },
   {
    "path": "MANIFEST.counts",
@@ -48,8 +43,8 @@
   },
   {
    "path": "README.md",
-   "sha256": "a4408a84cc570f26255462d7ab913d4ba4d43d0af2cd31d4f55684544f5c86e6",
-   "bytes": 20598
+   "sha256": "9b548cc6d181f1dd44d733ff75a6f813eb8cc2b37fdbebd95c9c48bfd1b82013",
+   "bytes": 21083
   },
   {
    "path": "REMAINING_WORK.md",
@@ -83,7 +78,7 @@
   },
   {
    "path": "audit/F1_INVENTORY.md",
-   "sha256": "d9fd52e39ddb420960be9a997ffc5c960ebe367de778435570a7235b913988ba",
+   "sha256": "bf95d40224b8e9b6cfb83cb22cb07c3f813814ce324346e371fee4e0313355d2",
    "bytes": 1671
   },
   {
@@ -108,23 +103,28 @@
   },
   {
    "path": "audit/SECRET_SCAN.md",
-   "sha256": "580b1d98d07146a5ccb0a1c6ce6496f1a43d7c010e0de54883b8463facf89fa9",
+   "sha256": "e47b34f802eac5159ea4969a6ef65df9af68c8bc7d0864d4902841d6acba558b",
    "bytes": 403
   },
   {
+   "path": "audit/SWEEP.json",
+   "sha256": "24a911cb306d7817d217c5c76d587a081eb76fd56f274c468ec5aa73d9939dda",
+   "bytes": 4474
+  },
+  {
    "path": "audit/VERIFICATION_RECORD.json",
-   "sha256": "7886c29d3edecbc4a6d49be60a5facfc1922cb6931cc236704b69030e6874f07",
+   "sha256": "a67fdfc49a13bec82cef2148bd6aee5209db79d41e3ebe4d96dc5919bb891582",
    "bytes": 8009
   },
   {
    "path": "audit/VERIFICATION_RECORD.md",
-   "sha256": "e2f6c62cb9c1a1d5491a1477990576feaae281dac2d16b8cdbfdf043bc1d86fc",
+   "sha256": "5f60a8e16d5679fa8e38c2c09f316b7995af5806a159dc1101f3b9187106db59",
    "bytes": 2064
   },
   {
    "path": "audit/audit_csv_output.csv",
-   "sha256": "346897af62b5ffdad1a3b075969f46f47bfe05b5f28dfae8a8cfd7919f09458e",
-   "bytes": 1763
+   "sha256": "e0abd9c07a13f0776f60b270a99fcc6a59ce775e3dc49aeee198c0812e2aefaa",
+   "bytes": 1739
   },
   {
    "path": "audit/idempotency_proof.json",
@@ -138,7 +138,7 @@
   },
   {
    "path": "audit/library_queries.txt",
-   "sha256": "63a6816def5e36ad95bc56d6bb1d7f07a8d825205b5be5303a45aa093f5b9697",
+   "sha256": "b8a6f676aee7ddbc5866b377745fa513881faa152abd0c907295baad5ab9664d",
    "bytes": 960
   },
   {
@@ -178,8 +178,8 @@
   },
   {
    "path": "data/neo4j_import/all_claim_rows.csv",
-   "sha256": "47087ce0d146470c3eea1d03342f8980b81a06fec5a4dcb987ed6cc3681847e6",
-   "bytes": 4287271
+   "sha256": "058598c9306f75c2803bc392a7a018a04594973e8216eaeba4fccf7630b79302",
+   "bytes": 4277164
   },
   {
    "path": "data/neo4j_import/atc_groups.csv",
@@ -253,8 +253,8 @@
   },
   {
    "path": "data/neo4j_import/ingredients.csv",
-   "sha256": "f91208fbfa7d4032ceefcc818ee638c3821ce30ce719ec920ac26bd38da4cf5f",
-   "bytes": 184089
+   "sha256": "b76e32a6dcce8abbc0e087d35d1b8e71b11a4b56bdec94c84048c128e11c32f6",
+   "bytes": 181295
   },
   {
    "path": "data/neo4j_import/interaction_escalations.csv",
@@ -263,13 +263,13 @@
   },
   {
    "path": "data/neo4j_import/interaction_members.csv",
-   "sha256": "6fed6b1564d96f1b4c8c2618bbcd7c57eba0081c3e97f9592d7ba9555b10a9e8",
-   "bytes": 409003
+   "sha256": "ed8641a9cb99f454a51db58d8f8cc4e4de8289a414d83be5ab13a322236fcd64",
+   "bytes": 395279
   },
   {
    "path": "data/neo4j_import/interactions.csv",
-   "sha256": "7949f6140396e3403baa3cd90cb01af8d366b20c9d1525d5d7c759c9ba4024ce",
-   "bytes": 8339507
+   "sha256": "a6addf8870faeaa5abbf2a3931fc08e6105847d0d8e041473526e7208debc583",
+   "bytes": 8332652
   },
   {
    "path": "data/neo4j_import/near_duplicate_decisions.csv",
@@ -288,8 +288,8 @@
   },
   {
    "path": "data/neo4j_import/product_search_keys.csv",
-   "sha256": "91e94e4a7023ade36b1db7497cb19dfe9ebab837bf2a513f7792156595f2a611",
-   "bytes": 2360499
+   "sha256": "063349d1fc67f9f35f9ac871c12db678fa03059496e41a7061bd2f7fd9318233",
+   "bytes": 2335437
   },
   {
    "path": "data/neo4j_import/products.csv",
@@ -308,18 +308,18 @@
   },
   {
    "path": "data/neo4j_import/publishable_interactions.csv",
-   "sha256": "9c585f57a87fa7cef1e7ce9715f542e33eb5b23d247825ceb17c32c6544178f9",
-   "bytes": 237595
+   "sha256": "443cd54268b17ec116c6edb880b5f9f3cb7fc7667432f0642d1c5a78b80ac77b",
+   "bytes": 237466
   },
   {
    "path": "data/neo4j_import/sources.csv",
-   "sha256": "275f517572753220c5b495b16b37be1f2d3f713ae45ddf93ca5c133970f808e2",
-   "bytes": 1320700
+   "sha256": "39fec5f7403b78dfbb34e2c9167c2742b524bd6d04c97d9b212973bc7d3707ed",
+   "bytes": 1318208
   },
   {
    "path": "docker-compose.yml",
-   "sha256": "53295a46c04e6cd7469e4d7ea543413391ae7b4b11404e6c0dc656ef5536a34c",
-   "bytes": 3380
+   "sha256": "1a1f5ba0924cb8e1982b7eff9adad2930c6128547164c9cdf64e22161a791550",
+   "bytes": 4482
   },
   {
    "path": "queries/01_counts.cypher",
@@ -383,7 +383,7 @@
   },
   {
    "path": "queries/tests/expected_counts.json",
-   "sha256": "cd85a834c403b43532c0d97b6f6bb14bd2242df848f75a14705fbd7766153758",
+   "sha256": "2762e0df6d9c1dad03462be27a133bb609dc67f69e07ad9c7400eda56e0f8767",
    "bytes": 1360
   },
   {
@@ -563,8 +563,8 @@
   },
   {
    "path": "scripts/sweep_data.py",
-   "sha256": "2b42c60beed0476f53717294e886a1d92dbe533f63a9eb67c0a0c3de0a39b3ce",
-   "bytes": 9664
+   "sha256": "74dac2052d02e7d0722f204799f0f4d51240752cdfe12944a1311fa926d8a2f2",
+   "bytes": 10147
   },
   {
    "path": "scripts/verify_release.py",

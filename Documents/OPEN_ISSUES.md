@@ -25,11 +25,15 @@ What would close it: rows for those pairs, from the labels that state them.
 `Code/scripts/must_have_pairs.csv` is the list the specification names; `Code/audit/MUST_HAVE_COVERAGE.md` shows which
 pairs have a row and which do not. This is a data gap, not a defect in the loader: nothing was invented to fill it.
 
-## OI-004: 6,387 claim rows do not carry the sentence they rest on
+## OI-004: 6,385 claim rows do not carry the sentence they rest on
 
 Those rows stay in the graph, are returned by every query, and are described in `Code/COVERAGE.md`. A reader who needs
 the sentence has to open the cited document. Closing it means reading those rows against their documents, one at a
 time, and recording the sentence where it exists.
+
+The figure in the heading is the current one, from `Code/COVERAGE.md`. `Code/audit/GAP_FILL_STATE.md` and
+`Documents/VERIFICATION_REPORT.md` still carry the earlier 6,387 of 10,080 because they record the pass and the run
+that measured it; they are left as records, not rewritten.
 
 ## OI-005: the container path has been executed once, on Windows only
 
