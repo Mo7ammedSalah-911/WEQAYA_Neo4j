@@ -33,14 +33,14 @@ CSV headers and bodies, not typed.
 
 | folder | files | bytes |
 |---|---|---|
-| `Code/.` | 14 | 77,170 |
-| `Code/data/neo4j_import` | 29 | 36,136,988 |
-| `Code/cypher` | 2 | 91,482 |
-| `Code/queries` | 12 | 14,833 |
+| `Code/.` | 14 | 79,345 |
+| `Code/data/neo4j_import` | 29 | 36,075,825 |
+| `Code/cypher` | 2 | 91,499 |
+| `Code/queries` | 12 | 14,920 |
 | `Code/queries/user` | 10 | 23,488 |
-| `Code/queries/tests` | 7 | 27,094 |
-| `Code/scripts` | 21 | 149,942 |
-| `Code/audit` | 18 | 39,048 |
+| `Code/queries/tests` | 7 | 27,104 |
+| `Code/scripts` | 21 | 154,184 |
+| `Code/audit` | 19 | 50,613 |
 
 Loaded graph: 44,497 nodes, 104,319 relationships, loaded 2026-12-17T16:55:10+02:00.
 
