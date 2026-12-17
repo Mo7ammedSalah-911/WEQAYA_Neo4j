@@ -285,8 +285,7 @@ CREATE INDEX ingredient_ar_norm_noal IF NOT EXISTS FOR (i:ActiveIngredient) ON (
 
 // ---- 8. Products (15,116). In Neo4j Browser prefix with :auto ; in cypher-shell run as is.
 LOAD CSV WITH HEADERS FROM 'file:///products.csv' AS r
-CALL {
-  WITH r
+CALL (r) {
   MERGE (p:Product {medicine_id: r.medicine_id})
   SET p.name_en = r.name_en, p.name_ar = r.name_ar, p.manufacturer = r.manufacturer,
       p.dosage_form = r.dosage_form, p.route = r.route,
@@ -300,8 +299,7 @@ CALL {
 // every column under its source name, with the non-medicine rows flagged rather than dropped. MERGE on medicine_id
 // means the 15,116 keep their identity and their properties and gain these; the other 9,945 arrive new.
 LOAD CSV WITH HEADERS FROM 'file:///products_full.csv' AS r
-CALL {
-  WITH r
+CALL (r) {
   MERGE (p:Product {medicine_id: r.medicine_id})
   SET p.product_name_en = r.product_name_en, p.product_name_ar = r.product_name_ar,
       p.active_ingredients = r.active_ingredients, p.ingredients_count = r.ingredients_count,
@@ -328,8 +326,7 @@ FOR (p:Product) ON EACH [p.name_en, p.product_name_en, p.name_ar, p.product_name
 
 // ---- 9. CONTAINS (24,062)
 LOAD CSV WITH HEADERS FROM 'file:///product_ingredient.csv' AS r
-CALL {
-  WITH r
+CALL (r) {
   MATCH (p:Product {medicine_id: r.medicine_id})
   MATCH (i:ActiveIngredient {name: r.ingredient})
   MERGE (p)-[c:CONTAINS]->(i)
@@ -338,8 +335,7 @@ CALL {
 
 // ---- 9b. CONTAINS for the placeholder names (R220): 20 edges, so no product loses the row its label gave
 LOAD CSV WITH HEADERS FROM 'file:///product_ingredient.csv' AS r
-CALL {
-  WITH r
+CALL (r) {
   MATCH (p:Product {medicine_id: r.medicine_id})
   MATCH (n:Placeholder {name: r.ingredient})
   MERGE (p)-[c:CONTAINS]->(n)
@@ -1178,8 +1174,7 @@ SET a.in_interaction_graph = true, b.in_interaction_graph = true;
 // carry the spelling, consonants carry the name. The Arabic key is the transliteration of the Arabic name into the
 // same alphabet, which is what lets a Latin typing reach an Arabic-only product (banadol -> بنادول).
 LOAD CSV WITH HEADERS FROM 'file:///product_search_keys.csv' AS r
-CALL {
-  WITH r
+CALL (r) {
   MATCH (p:Product {medicine_id: r.medicine_id})
   SET p.key_en = r.key_en, p.key_ar = r.key_ar, p.key_actives = r.key_actives, p.key_tokens = r.key_tokens
 } IN TRANSACTIONS OF 5000 ROWS;

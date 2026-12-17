@@ -208,7 +208,7 @@ def main():
             buf.append(s)
     if buf:
         chunks.append(buf)
-    # A statement that calls CALL { ... } IN TRANSACTIONS cannot run inside an explicit transaction, and the HTTP
+    # A statement that uses CALL (variables) { ... } IN TRANSACTIONS cannot run inside an explicit transaction, and the HTTP
     # commit endpoint is one. Those statements run through cypher-shell instead, and the proof records that they
     # did, so the counters are read as "everything the endpoint could run" plus "the rest ran in their own
     # implicit transactions".

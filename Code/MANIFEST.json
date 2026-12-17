@@ -168,8 +168,8 @@
   },
   {
    "path": "cypher/neo4j_schema_and_load.cypher",
-   "sha256": "a5bde04e898a2f083a0b289f3df42d9bd66ac76efd2e5d12a0035fac99cba6ca",
-   "bytes": 87593
+   "sha256": "1dc6bc32f83da27db437e8a3fb09fd43ef94b4f817ae0beb7cc2572c349166be",
+   "bytes": 87568
   },
   {
    "path": "data/neo4j_import/alias_map.csv",
@@ -368,8 +368,8 @@
   },
   {
    "path": "queries/10_search_tolerant.cypher",
-   "sha256": "3e1cdec51ab2d314d90b245e1c71a55ccc413350f3ebb022f6c713e4b511b22b",
-   "bytes": 3251
+   "sha256": "0966ae0cec2796c8677a01f6e217e5b15ae4de3b5321d6c183463f15bbcd246a",
+   "bytes": 3236
   },
   {
    "path": "queries/11_unreachable_absences.cypher",
@@ -548,8 +548,8 @@
   },
   {
    "path": "scripts/prove_idempotent.py",
-   "sha256": "a021123c2931b8343a25debac1033a4d9c9719ae468dcd126db0a454e37f4759",
-   "bytes": 16039
+   "sha256": "74abc3e4d92324f834e34b1c0b02464d905af0cb6d51d285a769b3ab830c8af6",
+   "bytes": 16050
   },
   {
    "path": "scripts/scan_secrets.py",

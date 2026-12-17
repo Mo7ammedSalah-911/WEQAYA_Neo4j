@@ -18,8 +18,7 @@ WITH replace(replace(replace(replace(replace(replace(q1, 'ى', 'ي'), 'ً', ''),
 WITH replace(replace(replace(q2, 'ّ', ''), 'ْ', ''), 'ـ', '') AS qn
 WITH qn, CASE WHEN qn STARTS WITH 'ال' AND size(qn) > 3 THEN substring(qn, 2) ELSE qn END AS qn_noal
 WHERE size(qn) > 0
-CALL {
-  WITH qn, qn_noal
+CALL (qn, qn_noal) {
   MATCH (p:Product)
   WHERE toLower(coalesce(p.product_name_en, '')) CONTAINS qn
      OR coalesce(p.product_name_ar, '') CONTAINS qn
@@ -28,7 +27,6 @@ CALL {
      OR toLower(coalesce(p.active_ingredients, '')) CONTAINS qn
   RETURN p, 'exact' AS match_kind, 0.0 AS score, qn AS matched_on
   UNION
-  WITH qn
   // Check for exact results once per input, before expanding the fulltext candidates.
   WITH qn
   WHERE NOT EXISTS {
