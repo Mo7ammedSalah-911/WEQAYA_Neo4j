@@ -7,18 +7,6 @@
 WEQAYA answers one question from a graph of Egyptian medicine labels, summaries of product characteristics and public
 monographs: **what does the record say about these medicines together?**
 
-It answers in three lanes, because three different things can be true of one list of medicines:
-
-| Lane | What it reads | Answers the question |
-| --- | --- | --- |
-| Conflicting pairs | `INTERACTS_WITH` rows between the ingredients of the list | does this pair have a documented interaction? |
-| Named combinations | interaction rows that name three or more ingredients, all of them present | does a document state something about this exact set? |
-| Cumulative class rules | `Code/data/neo4j_import/class_rules.csv`: 228 rules, each with its required drug classes, a minimum count and its own source | do these medicines add up to a risk that no single pair shows? |
-
-The third lane is the one that matters for a real prescription. Two QT-prolonging drugs can be documented as
-acceptable together, while three of them are a risk no pair will ever reveal. The archive holds that knowledge in
-`Code/data/neo4j_import/class_rules.csv` (for example `R18: Multiple QT-prolonging agents (class-based, any 3)`), and the evaluation reads it.
-
 > ## Read this before you read any answer
 >
 > **`none_recorded` means the data has no row for this. It does not mean the medicines are safe.**
@@ -29,18 +17,43 @@ acceptable together, while three of them are a risk no pair will ever reveal. Th
 > This is not a medical device. It is not clinically validated. It is a university research artefact and it must not
 > be used to decide whether a medicine is safe for anyone.
 
-## See it run
+## Contents
 
-These are real recordings of the commands below, run against the loaded graph. Nothing in them is drawn by hand: the
-frames are the terminal output of the shipped code.
-
-| | |
+| Section | What is in it |
 | --- | --- |
-| ![a list evaluated and a cumulative rule appears](media/gif-01-list.gif) | A list of three is evaluated. The pair lane finds two rows, the named-combination lane finds none, and the cumulative lane returns `R08 Triple whammy` with all three classes satisfied and its sources. |
-| ![a new medicine is added and marked NEW](media/gif-02-candidate.gif) | A fourth medicine is proposed. The rules that appear only because of it are marked `NEW`. |
-| ![the graph and its coverage](media/gif-03-graph.gif) | The shape of the loaded graph and how much of the ingredient vocabulary it covers. |
+| [What it answers](#what-it-answers) | the three lanes, one real answer, and the only three outcomes |
+| [See it run](#see-it-run) | three recordings of the shipped code |
+| [Quick start on Docker](#quick-start-on-docker) | clone, configure, bring it up, confirm the load |
+| [Querying the graph](#querying-the-graph) | Neo4j Browser first, then the checker, then `cypher-shell` |
+| [Windows notes](#windows-notes) | line endings, and which commands differ in PowerShell |
+| [Shut down, restart, reset](#shut-down-restart-reset) | the four `docker compose` commands, and what each keeps |
+| [When it does not work](#when-it-does-not-work) | the failures you can hit, what each means, and the fix |
+| [What is in the repository](#what-is-in-the-repository) | layout, and the numbers behind the rows |
+| [How the graph is built](#how-the-graph-is-built) | one Cypher file, one manifest |
+| [Adding a class rule](#adding-a-class-rule) | the cumulative lane is data, not code |
+| [What has been run, and what has not](#what-has-been-run-and-what-has-not) | the one real run, and what it does not clear |
+| [Known gaps and limits](#known-gaps-and-limits) | coverage, open issues, and the absence of clinical review |
+| [Manual load without Docker](#manual-load-without-docker) | the path that was measured in detail |
+| [Running the checks](#running-the-checks) | every shipped check in one command |
+| [Authorship and licence](#authorship-and-licence) | |
 
-## What an answer looks like
+## What it answers
+
+A list of medicines is not a set of pairs, so the graph is asked in three lanes, because three different things can
+be true of one list:
+
+| Lane | What it reads | Answers the question |
+| --- | --- | --- |
+| Conflicting pairs | `INTERACTS_WITH` rows between the ingredients of the list | does this pair have a documented interaction? |
+| Named combinations | interaction rows that name three or more ingredients, all of them present | does a document state something about this exact set? |
+| Cumulative class rules | `Code/data/neo4j_import/class_rules.csv`: 228 rules, each with its required drug classes, a minimum count and its own source | do these medicines add up to a risk that no single pair shows? |
+
+The third lane is the one that matters for a real prescription. Two QT-prolonging drugs can be documented as
+acceptable together, while three of them are a risk no pair will ever reveal. The archive holds that knowledge in
+`Code/data/neo4j_import/class_rules.csv` (for example `R18: Multiple QT-prolonging agents (class-based, any 3)`), and
+the evaluation reads it.
+
+### What one answer looks like
 
 `python3 Code/scripts/kg_check.py --list lisinopril hydrochlorothiazide ibuprofen`
 
@@ -70,13 +83,13 @@ list of 3: 3 pairs checked
       source: https://www.pharmacytimes.com/view/diuretics-aceis-arbs-and-nsaids-a-nephrotoxic-combination
 ```
 
-Note what happened: each pair is a moderate, well-documented interaction, and the list as a whole is a named renal
-risk that none of those pairs states. That is the difference between checking pairs and evaluating a list.
+Each pair above is a moderate, well-documented interaction, and the list as a whole is a named renal risk that none of
+those pairs states. That is the difference between checking pairs and evaluating a list.
 
 Every answer carries the same fields: the names as typed and as resolved, the severity, the effect, the management,
 the source with its section, and one line saying what the tool is.
 
-### The three outcomes
+### The three outcomes, and no others
 
 | Outcome | Meaning |
 | --- | --- |
@@ -84,10 +97,21 @@ the source with its section, and one line saying what the tool is.
 | `none_recorded` | no row in the graph covers this. A gap in the dataset, **never a statement of safety** |
 | `name_not_found` | a name is not in the graph. Up to three close names are offered as suggestions, never as a match |
 
-There are no other states. A row that carries no quoted sentence is still returned, and the answer names the document
-it came from so a reader can open it.
+A row that carries no quoted sentence is still returned, and the answer names the document it came from so a reader can
+open it.
 
-## Run the whole thing on Docker
+## See it run
+
+These are real recordings of the commands below, run against the loaded graph. Nothing in them is drawn by hand: the
+frames are the terminal output of the shipped code.
+
+| | |
+| --- | --- |
+| ![a list evaluated and a cumulative rule appears](media/gif-01-list.gif) | A list of three is evaluated. The pair lane finds two rows, the named-combination lane finds none, and the cumulative lane returns `R08 Triple whammy` with all three classes satisfied and its sources. |
+| ![a new medicine is added and marked NEW](media/gif-02-candidate.gif) | A fourth medicine is proposed. The rules that appear only because of it are marked `NEW`. |
+| ![the graph and its coverage](media/gif-03-graph.gif) | The shape of the loaded graph and how much of the ingredient vocabulary it covers. |
+
+## Quick start on Docker
 
 `Code/docker-compose.yml` starts the project: two containers on the same `neo4j:4.4.28` image, and no Dockerfile in
 this repository. `neo4j` serves the database; `loader` waits until the database reports healthy, then runs
@@ -95,15 +119,13 @@ this repository. `neo4j` serves the database; `loader` waits until the database 
 `Code/MANIFEST.counts`. `docker compose up -d` is the whole procedure. Nothing is copied or loaded by hand, and there
 is no separate schema, constraint or index step, because the load file creates them itself.
 
-This section is written from the compose file, the loader script, the load file and the manifest, and the compose file
-is still reviewed statically (`Code/audit/F9_COMPOSE_REVIEW.md`, 9 checks, 9 pass). The stack has now been run once,
-though not on the machine that wrote this section: on Windows 10/11 with Docker Desktop and Compose v2, from a checkout
-that carried CRLF line endings. It came up, the loader printed `[loader] PASS: ...`, and all seven counts matched
-`MANIFEST.counts`: nodes 44,497, relationships 104,319, interactions 6,854, condition_rows 3,252, sources 2,491,
-products 25,061, claim_rows 10,106. That is one run, on one machine, by one person. It is not a claim that the stack
-works on every platform, and "What this section could not verify" below still holds.
+The compose file is still reviewed statically (`Code/audit/F9_COMPOSE_REVIEW.md`, 9 checks, 0 failed). The stack has
+been run once, though not on the machine that wrote this section: on Windows 10/11 with Docker Desktop and Compose v2,
+from a checkout that carried CRLF line endings. It came up, the loader printed `[loader] PASS: ...`, and all seven
+counts matched `MANIFEST.counts`. That is one run, on one machine, by one person. It is not a claim that the stack
+works on every platform, and [What has been run, and what has not](#what-has-been-run-and-what-has-not) still holds.
 
-### What the compose file expects
+### What the compose file does
 
 The compose file sits in `Code/`, so every command below is run from `Code/`, and every path in it is relative to that
 directory:
@@ -121,13 +143,7 @@ Both published ports are bound to loopback, so the database is not reachable fro
 for HTTP and Neo4j Browser, `127.0.0.1:7687` for Bolt. The containers are named `weqaya_neo4j_r442` and
 `weqaya_loader_r442`.
 
-Every command in this section is given for bash and for PowerShell. Blocks that use only `git` and `docker compose` are
-identical in both, so they are given once: `cd` accepts forward slashes, and `cp` is a built-in alias for `Copy-Item`.
-Blocks that set an environment variable or call `python3` differ, and both forms are given. The PowerShell forms were
-written from the same scripts; they were not run on a Windows machine, so treat them as the translated equivalent of a
-command that was.
-
-### Prerequisites
+### What you need
 
 - Docker Engine or Docker Desktop with **Compose v2**, the `docker compose` command. The file has no `version:` key and
   uses `depends_on: condition: service_healthy` and `mem_limit`, so the old `docker-compose` v1 binary will not run it.
@@ -156,7 +172,7 @@ into both services, so compose stops with that message instead of starting a dat
 in the file; `load-and-verify.sh` stops on the same condition. `Code/.env.example` ships `WEQAYA26`, the eight-character
 value this build was tested with, and `Code/.gitignore` excludes `.env`, so the value does not reach the repository.
 
-### 1. Get the code and configure it
+### 1. Get the code and set the password
 
 ```bash
 git clone https://github.com/Mo7ammedSalah-911/WEQAYA_Neo4j.git
@@ -168,32 +184,6 @@ cp .env.example .env
 the build was tested with; the database listens on loopback only, so that is a local research password rather than a
 deployed one.
 
-#### Windows: line endings
-
-The loader runs inside a Linux container, and bash rejects a script whose lines end in CRLF: it reads `set -u` as
-`set -u\r` and stops at line 11 with `set: -: invalid option`, before any line of the script has run. Git for Windows
-sets `core.autocrlf=true` by default, which rewrites text files to CRLF on checkout, so a Windows clone is the usual
-way this happens. The same conversion reached `MANIFEST.counts`, where every expected value would have carried a
-trailing CR and every comparison would have read `MISMATCH` on a correct load.
-
-`.gitattributes` at the root of this repository states `eol=lf` for every text file, so a fresh clone on Windows has LF
-already and needs no git configuration. If you cloned before that file existed, or your global git config still
-rewrites the files, there are two ways out and the first one asks nothing of you:
-
-- Do nothing. The loader entrypoint strips the CRs itself (step 3 above), so `docker compose up -d --force-recreate`
-  loads from a CRLF checkout as it is.
-- Or restore the working copy to LF and keep it there. This discards uncommitted changes, so commit anything you want
-  to keep first:
-
-```bash
-git config core.autocrlf false
-git rm --cached -r .
-git reset --hard HEAD
-```
-
-To check a file instead of guessing, in Git Bash: `grep -c $'\r' Code/cypher/load-and-verify.sh` prints `0` for a
-clean file and a line count for a converted one.
-
 ### 2. Bring the stack up
 
 ```bash
@@ -203,11 +193,12 @@ docker compose up -d
 
 What happens in that order:
 
-1. Compose pulls `neo4j:4.4.28` and starts the `neo4j` service with the import directory, the heap and the page cache set.
+1. Compose pulls `neo4j:4.4.28` and starts the `neo4j` service with the import directory, the heap and the page cache
+   set.
 2. Its healthcheck runs `cypher-shell ... 'RETURN 1'` every 10 seconds, up to 30 times, after a 20 second start period.
 3. The `loader` container starts once that healthcheck passes (`condition: service_healthy`). Its entrypoint copies
-   `/cypher/*` and `/MANIFEST.counts` into `/tmp` with any carriage returns removed, and runs the copy. "Windows: line
-   endings" below says why.
+   `/cypher/*` and `/MANIFEST.counts` into `/tmp` with any carriage returns removed, and runs the copy. The
+   [Windows notes](#windows-notes) say why.
 4. The copy waits up to 60 attempts of 3 seconds for Bolt to answer, and prints `[loader] Neo4j answered after N
    attempts`.
 5. It runs `cypher/neo4j_schema_and_load.cypher` in one `cypher-shell -f` pass. Section 0 of that file creates seven
@@ -244,12 +235,12 @@ Each count above it reads like `[loader] nodes=44497 (manifest states 44497)`. T
 | `products` | 25,061 |
 | `claim_rows` | 10,106 |
 
-A `MISMATCH` line or a non-zero exit means the database does not hold what this manifest describes; the fix is in
-section 7.
+A `MISMATCH` line or a non-zero exit means the database does not hold what this manifest describes. The fix is in
+[When it does not work](#when-it-does-not-work).
 
-### 4. Ask the graph something
+## Querying the graph
 
-#### In Neo4j Browser, which is the shortest route
+### In Neo4j Browser, which is the shortest route
 
 The database is already serving Neo4j Browser on <http://localhost:7474>. Open it and connect:
 
@@ -267,7 +258,7 @@ the top of them work in the browser as they are.
 The browser and the scripts below talk to the same database over the same port. The command line is the second route,
 for when a query has to run without a person at a screen.
 
-#### From the host, with the shipped checker
+### From the host, with the shipped checker
 
 The shipped checker is the end-user path and it reads the graph over Bolt. On Linux, on macOS, or in Git Bash and WSL:
 
@@ -302,6 +293,8 @@ The checker takes the password from the environment only, with no `--password` f
 list or the shell history. It reads `NEO4J_URI` (default `bolt://localhost:7687`, the published port) and `NEO4J_USER`
 (default `neo4j`).
 
+### With `cypher-shell` inside the database container
+
 Without Python, the query library is already mounted inside the database container. The shell and the binary are both
 named by absolute path, so nothing here depends on what `PATH` happens to hold:
 
@@ -328,30 +321,7 @@ where the image puts `cypher-shell`, is gone by the time the command runs, and i
 Dockerfile, which a non-login shell inherits and a login shell does not. The absolute path above is not affected
 either way.
 
-The shipped tests run from the host against the same running database:
-
-```bash
-NEO4J_PASSWORD=WEQAYA26 bash queries/tests/run_query_tests.sh      # every library query against its recorded count
-NEO4J_PASSWORD=WEQAYA26 python3 scripts/verify_release.py          # the shipped checks, one command
-```
-
-In PowerShell, set the variable on its own line and call the Python entry point that the `.sh` runner wraps:
-
-```powershell
-$env:NEO4J_PASSWORD = "WEQAYA26"
-python queries/tests/run_query_tests.py
-python scripts/verify_release.py
-```
-
-`run_query_tests.sh` only calls `run_query_tests.py` beside it with the same arguments, so the two are the same test.
-
-`verify_release.py` also needs a `cypher-shell` on `PATH`: the document-drift check rebuilds the state table from the
-loaded graph through it, and `CYPHER_SHELL` points it at a binary somewhere else. Docker is not installed on the
-machine the checks were recorded on, so it reports the compose run as NOT EXECUTED rather than as a pass. The run
-recorded above was made by hand, and this check cannot see it. On Windows with no native `cypher-shell` on `PATH`,
-the same check reports NOT EXECUTED for the same reason.
-
-### 5. What healthy looks like
+### What healthy looks like
 
 - Neo4j Browser at <http://localhost:7474>, connect to `bolt://localhost:7687` with user `neo4j` and the password from
   `Code/.env`.
@@ -361,7 +331,44 @@ the same check reports NOT EXECUTED for the same reason.
   source, not `name_not_found`.
 - `docker compose ps` shows the database healthy and the loader exited 0.
 
-### 6. Shut down, restart, reset
+## Windows notes
+
+### Line endings
+
+The loader runs inside a Linux container, and bash rejects a script whose lines end in CRLF: it reads `set -u` as
+`set -u\r` and stops at line 11 with `set: -: invalid option`, before any line of the script has run. Git for Windows
+sets `core.autocrlf=true` by default, which rewrites text files to CRLF on checkout, so a Windows clone is the usual
+way this happens. The same conversion reached `MANIFEST.counts`, where every expected value would have carried a
+trailing CR and every comparison would have read `MISMATCH` on a correct load.
+
+`.gitattributes` at the root of this repository states `eol=lf` for every text file, so a fresh clone on Windows has LF
+already and needs no git configuration. If you cloned before that file existed, or your global git config still
+rewrites the files, there are two ways out and the first one asks nothing of you:
+
+- Do nothing. The loader entrypoint strips the CRs itself (step 3 of [Bring the stack up](#2-bring-the-stack-up)), so
+  `docker compose up -d --force-recreate` loads from a CRLF checkout as it is.
+- Or restore the working copy to LF and keep it there. This discards uncommitted changes, so commit anything you want
+  to keep first:
+
+```bash
+git config core.autocrlf false
+git rm --cached -r .
+git reset --hard HEAD
+```
+
+To check a file instead of guessing, in Git Bash: `grep -c $'\r' Code/cypher/load-and-verify.sh` prints `0` for a
+clean file and a line count for a converted one.
+
+### Which commands differ in PowerShell
+
+Every command in this README is given for bash and for PowerShell. Blocks that use only `git` and `docker compose` are
+identical in both, so they are given once: `cd` accepts forward slashes, and `cp` is a built-in alias for `Copy-Item`.
+Blocks that set an environment variable or call `python3` differ, and both forms are given. The PowerShell forms of the
+virtual-environment setup, the `$env:` assignment and the `python <script>` commands were run on Windows 10/11 on
+17 December 2026, by the project owner, against the loaded graph. The PowerShell form of the `docker compose exec` line
+above has not been run as written.
+
+## Shut down, restart, reset
 
 ```bash
 docker compose stop        # stop both containers, keep the graph
@@ -379,7 +386,7 @@ docker compose run --rm loader
 
 `down -v` is the only command that gives you a graph built from scratch; the next `up -d` loads from the CSVs again.
 
-### 7. When it does not work
+## When it does not work
 
 | What you see | What it means | Fix |
 | --- | --- | --- |
@@ -389,32 +396,116 @@ docker compose run --rm loader
 | `MISMATCH nodes: expected 44497, got N`, or a load that stopped halfway | the volume holds a database from an earlier release, or a load that did not finish | `docker compose down -v` then `docker compose up -d` |
 | `up` stops with a bind error naming 7474 or 7687 | another Neo4j, or a second copy of this stack, holds the port | stop the other one, or change only the host side of the mapping in `docker-compose.yml` (for example `"127.0.0.1:7475:7474"`) and open 7475 |
 | `[loader] ... set: -: invalid option`, `$'\r': command not found`, `syntax error near unexpected token` | the script reached the container with CRLF line endings, so bash read `set -u` as `set -u\r` | the loader entrypoint strips the CRs, so this should not happen now; if it does, the checkout is older than `.gitattributes`: from the repository root run `git config core.autocrlf false`, `git rm --cached -r .`, `git reset --hard HEAD`, then `docker compose up -d --force-recreate` |
-| `bash: line 1: cypher-shell: command not found` from a `docker compose exec` line | the shell inside the container was started as a login shell (`bash -lc`), which sources `/etc/profile`; Debian's profile resets and exports `PATH`, so `/var/lib/neo4j/bin` is no longer on it | use the command in section 4, which calls `/var/lib/neo4j/bin/cypher-shell` by absolute path. Dropping `-l` also works, but the absolute path does not depend on `PATH` at all |
+| `bash: line 1: cypher-shell: command not found` from a `docker compose exec` line | the shell inside the container was started as a login shell (`bash -lc`), which sources `/etc/profile`; Debian's profile resets and exports `PATH`, so `/var/lib/neo4j/bin` is no longer on it | use the command in [With `cypher-shell`](#with-cypher-shell-inside-the-database-container), which calls `/var/lib/neo4j/bin/cypher-shell` by absolute path. Dropping `-l` also works, but the absolute path does not depend on `PATH` at all |
 | `docker compose` not found, or the file is rejected as having no `version` | Compose v1 | install Compose v2 and use `docker compose` |
 | `NEO4J_PASSWORD is not set. Set it in the environment; it is not accepted as a flag.` from the checker | the variable is exported in a shell that does not have it | `export NEO4J_PASSWORD=...` in the shell that runs the command; `.env` is compose's file, not the shell's |
 | `ModuleNotFoundError: No module named 'neo4j'` | the driver is not installed in the active interpreter | `pip install -r requirements.txt` in the active virtual environment |
 | every name comes back `name_not_found` | the checker is talking to a database that has nothing in it, or to another server | check `MATCH (n) RETURN count(n)` against 44,497, and check `NEO4J_URI` |
 | the database container restarts at start-up | the password is shorter than the 8 characters Neo4j 4.4 requires at first start | `docker compose logs neo4j`, then set a longer `NEO4J_PASSWORD` in `.env` and `docker compose down -v` before starting again |
 
+## What is in the repository
+
+```
+README.md                  this file
+GITHUB_READY.md            what is verified and what is not, item by item
+Code/
+  cypher/                  the schema and load script, the load runner, docker-compose
+  data/neo4j_import/       every CSV the loader reads
+  queries/                 the query library, the end-user queries, and their tests
+  scripts/                 kg_check.py, the checks, the manifest and document generators
+  audit/                   load verification, idempotency proof, verification record
+  MANIFEST.json/.counts    every shipped file with its hash, and every expected count
+  README.md                the technical README for the code folder
+  COVERAGE.md              what the coverage numbers mean
+Documents/                 SRS, design document, verification report, query pack
+  OPEN_ISSUES.md           the gaps that are still open, with figures
+media/                     the three recordings used above
+```
+
+The full state table, with every figure counted from the files and the loaded graph, lives in
+[`Code/README.md`](Code/README.md). It is written by `Code/scripts/make_docs.py`, so no number in it is typed by hand,
+and `Code/COVERAGE.md` explains what each coverage value means. `Documents/README_AR.md` is an Arabic summary of the
+project.
+
+### The numbers behind the rows
+
+| | |
+| --- | --- |
+| Source documents | 2,491, each with a tier, a URL and the section a row was read from |
+| Claim rows | 10,106 (6,854 interaction rows and 3,252 condition rows) |
+| Rows carrying the quoted sentence | 3,721 |
+| Rows naming their document without the sentence | 6,385 |
+| Absence records | 1,096, of which 475 mean "searched, nothing documented" |
+| Class rules | 228, every one with a source: 4 Contraindicated, 75 Major, 138 Moderate, 11 Minor |
+| Ingredient classifications | 912, each tied to the rule that derived it |
+| Products | 25,061 rows, of which 15,116 carry an ingredient mapping |
+| Ingredient names | 2,793 (2,788 substances, 5 placeholders) |
+| Query library | 12 files in `Code/queries/`, and 10 end-user queries in `Code/queries/user/` |
+
+Every row stays in the graph whether or not it carries a quotable sentence, and no query hides a row.
+`Code/COVERAGE.md` says how many rows carry the sentence they rest on, and what each coverage value means.
+
+## How the graph is built
+
+```
+products.csv ─┐
+ingredients.csv ─┤
+interactions.csv ─┤      ┌──────────────┐      ┌───────────────┐
+contraindications.csv ─┼────> │  load_kg      │ ───> │  Neo4j 4.4    │ ───> kg_check.py
+class_rules.csv ─┤      │  (one Cypher  │      │  property     │      queries/user/*.cypher
+class_rule_requirements.csv ─┤      │   file, MERGE │      │  graph        │
+ingredient_class.csv ─┤      │   throughout) │      └───────────────┘
+sources.csv ─┘      └──────────────┘              ^
+                                                   |
+                                    MANIFEST.counts (every expected count)
+```
+
+- One Cypher file (`Code/cypher/neo4j_schema_and_load.cypher`) creates the schema, loads every file and then runs the
+  validation queries, top to bottom. It is idempotent: every statement merges, so a second run leaves the same graph.
+- Every expected count lives in `Code/MANIFEST.counts`, generated from the CSVs and from the last measured load, so a
+  wrong load shows up as a number rather than as a surprise in a query.
+- `Code/audit/` holds the load verification, the idempotency proof and the record of the last full check run.
+
+## Adding a class rule
+
+The cumulative lane is data, not code. To add a rule:
+
+1. Add the row to `Code/data/neo4j_import/class_rules.csv`: `id`, `name`, `rule_type`, `severity`, `mechanism`,
+   `clinical_effect`, `management`, `evidence_level`, `source_ids`. **`source_ids` is not optional**: a rule with no
+   document is not loaded as a rule.
+2. Add one row per required class to `Code/data/neo4j_import/class_rule_requirements.csv`: `rule_id`, `class_id`,
+   `min_count`. `min_count` is how many members of that class the list must contain. `R18` is one class with
+   `min_count = 3`.
+3. Make sure the ingredients are classified in `Code/data/neo4j_import/ingredient_class.csv`: `ingredient`, `class_id`,
+   `derived_from`, where `derived_from` names the rule or source the classification came from.
+4. Reload. The validation queries at the end of the loader fail loudly if a class rule has no source, or if a
+   requirement points at a class that does not exist.
+
+A rule is reported only when **every** class it requires is present at or above its minimum, and the answer names the
+member of the list that satisfied each class, so a reader can see why it fired.
+
+## What has been run, and what has not
+
 ### What has been exercised
 
 The stack was run once, end to end, on Windows 10/11 with Docker Desktop and Compose v2, from a checkout that carried
 CRLF line endings. The database came up healthy, the loader printed `[loader] PASS: ...`, and all seven counts matched
-`MANIFEST.counts`. That run is the evidence for three things this section used to list as assumed:
+`MANIFEST.counts`. On the same machine and day, the query library was run from the host against that loaded graph:
+12 query files, 0 failed. That run is the evidence for three things this section used to list as assumed:
 
 - `neo4j:4.4.28` carries `/bin/bash`, `cypher-shell` and `tr` on `PATH`, which the loader entrypoint and the healthcheck
   assume. All three come from the image, not from this repository. The loader runs `/bin/bash -c` and the healthcheck
   runs `/bin/sh -c`, neither of them a login shell, so the image's `PATH` reaches them and both worked in that run. A
-  login shell does not keep that `PATH` (section 4 says why), so every command in this README that starts a shell
-  inside the container names the binary by absolute path.
+  login shell does not keep that `PATH` ([With `cypher-shell`](#with-cypher-shell-inside-the-database-container) says
+  why), so every command in this README that starts a shell inside the container names the binary by absolute path.
 - The CRLF strip in the entrypoint runs inside the container and produces a script bash accepts. The checkout it ran
   from still had CRLF line endings, so the strip is the layer that made that load work.
 - The compose file as committed resolves and starts: the `NEO4J_PASSWORD` interpolation, the relative mounts, the
   healthcheck condition and the loopback port bindings all worked on that machine.
 
-One run, on one machine, by one person, on one platform. It clears nothing below.
+The manual load below was run and measured earlier, on a native Neo4j 4.4.28 Community with Java 11.
 
-### What this section could not verify
+### What has not been verified
 
 - How long a full load takes on a given machine. The run above completed, but no duration was recorded, and the load
   is the same 44,497 nodes and 104,319 relationships built from the CSVs wherever it runs.
@@ -422,15 +513,36 @@ One run, on one machine, by one person, on one platform. It clears nothing below
   idempotency was proved against a native Neo4j 4.4.28, not through compose.
 - That the fulltext index `product_search` is ONLINE when the loader prints PASS. The load creates it and the count
   checks do not query it, so a product search run immediately after a load can return fewer rows than the search
-  counts in this README until the index finishes populating.
-- That the `docker compose exec` command in section 4 runs as written. The earlier `bash -lc` form was run on that
-  Windows machine and failed with `cypher-shell: command not found`; the corrected form is read from the image's own
-  Dockerfile (the tarball is extracted to `/var/lib/neo4j`, and an `ENV PATH` line puts `/var/lib/neo4j/bin` on it) and
-  from the login-shell behaviour that failure showed, not from a run of that exact line.
+  counts in `Code/README.md` until the index finishes populating.
+- That the `docker compose exec` command runs as written. The earlier `bash -lc` form was run on that Windows machine
+  and failed with `cypher-shell: command not found`; the corrected form is read from the image's own Dockerfile (the
+  tarball is extracted to `/var/lib/neo4j`, and an `ENV PATH` line puts `/var/lib/neo4j/bin` on it) and from the
+  login-shell behaviour that failure showed, not from a run of that exact line.
 - That this works on Linux, on macOS, or with another Compose version. One Windows machine with Docker Desktop has run
   it, and nothing else.
 
-## Manual load (without Docker)
+## Known gaps and limits
+
+- **The graph is not complete.** 1,039 of 2,788 active ingredient names are `covered` (a member of at least one
+  interaction row); 997 are `absence_only` (only the absence layer has a record); 752 are `not_covered` (no statement
+  either way). `not_covered` is a gap, not a statement that the drug is safe. Nothing was invented to improve those
+  numbers.
+- **26 of the 74 pairs the specification names have no row** (OI-003 in `Documents/OPEN_ISSUES.md`). Two of the gaps
+  behind that figure are named there: sildenafil with nitroglycerin (OI-001) and most lithium pairs (OI-002). This is
+  a data gap, not a defect in the loader.
+- **6,385 claim rows carry no quoted sentence.** They name the document, and they are returned, but the sentence was
+  not readable when the row was built.
+- **Docker has run once, on one Windows machine, not on the machine that wrote this README.** The build machine has no
+  Docker, so the compose review here is static; the stack was then run by the project owner on 17 December 2026 and
+  printed PASS with all seven counts matching `MANIFEST.counts`. The manual load path is still the one that was
+  measured in detail.
+- **The delivered SRS and design document have not been re-exported for this revision** (OI-006): they still
+  describe the previous revision's row label. The code, the data and the READMEs do not depend on them.
+- **The clean-room test is not done** (OI-007): nobody has yet copied only the shipped files into an empty folder and
+  followed this README from the top.
+- **Not validated clinically, by anyone.** No pharmacist or physician reviewed the output.
+
+## Manual load without Docker
 
 This is the path that was run and measured on a native Neo4j 4.4.28 Community with Java 11.
 
@@ -439,7 +551,7 @@ Requirements: Python 3.10 or newer (`requirements.txt` pins the driver at `neo4j
 
 ```bash
 # 1. start Neo4j 4.4 on 127.0.0.1:7474 and 127.0.0.1:7687, and set the password this archive expects
-#    ("Run the whole thing on Docker" above is the same load, with the database in a container)
+#    (Quick start above is the same load, with the database in a container)
 export NEO4J_PASSWORD=WEQAYA26
 export NEO4J_URI=bolt://127.0.0.1:7687
 
@@ -485,104 +597,17 @@ block meets with `which cypher-shell`.
 The password is never accepted as a command line flag: it is read from `NEO4J_PASSWORD` only, so it does not end up
 in shell history or in a process list. `Code/.env.example` carries the value the archive is tested with.
 
-## What is in it
-
-The full state table, with every figure counted from the files and the loaded graph, lives in
-[`Code/README.md`](Code/README.md). It is written by `Code/scripts/make_docs.py`, so no number in it is typed by hand,
-and `Code/COVERAGE.md` explains what each coverage value means.
-
-Every row stays in the graph whether or not it carries a quotable sentence, and no query hides a row. `Code/COVERAGE.md`
-says how many rows carry the sentence they rest on, and what each coverage value means.
-
-## How the graph is built
-
-```
-products.csv ─┐
-ingredients.csv ─┤
-interactions.csv ─┤      ┌──────────────┐      ┌───────────────┐
-contraindications.csv ─┼────> │  load_kg      │ ───> │  Neo4j 4.4    │ ───> kg_check.py
-class_rules.csv ─┤      │  (one Cypher  │      │  property     │      queries/user/*.cypher
-class_rule_requirements.csv ─┤      │   file, MERGE │      │  graph        │
-ingredient_class.csv ─┤      │   throughout) │      └───────────────┘
-sources.csv ─┘      └──────────────┘              ^
-                                                   |
-                                    MANIFEST.counts (every expected count)
-```
-
-- One Cypher file (`Code/cypher/neo4j_schema_and_load.cypher`) creates the schema, loads every file and then runs the
-  validation queries, top to bottom. It is idempotent: every statement merges, so a second run leaves the same graph.
-- Every expected count lives in `Code/MANIFEST.counts`, generated from the CSVs and from the last measured load, so a
-  wrong load shows up as a number rather than as a surprise in a query.
-- `Code/audit/` holds the load verification, the idempotency proof and the record of the last full check run.
-
-### The data behind the rows
-
-| | |
-| --- | --- |
-| Source documents | 2,491, each with a tier, a URL and the section a row was read from |
-| Claim rows | 10,106 (6,854 interaction rows and 3,252 condition rows) |
-| Rows carrying the quoted sentence | 3,721 |
-| Rows naming their document without the sentence | 6,385 |
-| Documented absences | 1,096 searches recorded with their result |
-| Class rules | 228, every one with a source: 4 Contraindicated, 75 Major, 138 Moderate, 11 Minor |
-| Ingredient classifications | 912, each tied to the rule that derived it |
-
-## Adding a class rule
-
-The cumulative lane is data, not code. To add a rule:
-
-1. Add the row to `Code/data/neo4j_import/class_rules.csv`: `id`, `name`, `rule_type`, `severity`, `mechanism`,
-   `clinical_effect`, `management`, `evidence_level`, `source_ids`. **`source_ids` is not optional**: a rule with no
-   document is not loaded as a rule.
-2. Add one row per required class to `Code/data/neo4j_import/class_rule_requirements.csv`: `rule_id`, `class_id`, `min_count`. `min_count`
-   is how many members of that class the list must contain. `R18` is one class with `min_count = 3`.
-3. Make sure the ingredients are classified in `Code/data/neo4j_import/ingredient_class.csv`: `ingredient`, `class_id`, `derived_from`, where
-   `derived_from` names the rule or source the classification came from.
-4. Reload. The validation queries at the end of the loader fail loudly if a class rule has no source, or if a
-   requirement points at a class that does not exist.
-
-A rule is reported only when **every** class it requires is present at or above its minimum, and the answer names the
-member of the list that satisfied each class, so a reader can see why it fired.
-
-## Limits, stated plainly
-
-- **The graph is not complete.** 1,039 of 2,788 ingredient names have a covered interaction or condition record; 997
-  have only absence records; 752 have nothing either way. Nothing was invented to improve that number.
-- **Two documented gaps stay open**, with their real figures, in `Documents/OPEN_ISSUES.md`: sildenafil with nitroglycerin
-  (OI-001) and lithium (OI-002). Together they account for 48 of the 74 pairs the specification names.
-- **6,385 claim rows carry no quoted sentence.** They name the document, and they are returned, but the sentence was
-  not readable when the row was built.
-- **Docker was run once, on one Windows machine, not on the machine that wrote this.** The build machine has no Docker,
-  so the compose review here is static; the stack was then run by the project owner on 17 December 2026 and printed
-  PASS with all seven counts matching `MANIFEST.counts`. The manual load path is still the one that was measured in
-  detail.
-- **Not validated clinically, by anyone.** No pharmacist or physician reviewed the output.
-
-## Repository layout
-
-```
-README.md                  this file
-GITHUB_READY.md            what is verified and what is not, item by item
-Code/
-  cypher/                  the schema and load script, the load runner, docker-compose
-  data/neo4j_import/       every CSV the loader reads
-  queries/                 the query library, the end-user queries, and their tests
-  scripts/                 kg_check.py, the checks, the manifest and document generators
-  audit/                   load verification, idempotency proof, verification record
-  MANIFEST.json/.counts    every shipped file with its hash, and every expected count
-  README.md                the technical README for the code folder
-  COVERAGE.md              what the coverage numbers mean
-Documents/                 SRS, design document, verification report, query pack
-  OPEN_ISSUES.md           the gaps that are still open, with figures
-media/                     the three recordings used above
-```
-
 ## Running the checks
+
+`scripts/verify_release.py` runs 14 checks in one command: the data audit, the document drift gate, the inventories and
+assertions, the near-duplicate and superseded-row checks, the static compose review, the secret scan, the query library
+counts, the CLI and search tests, the search-safety tests, the library-query tests, the PDF page check and the
+must-have coverage measurement.
 
 ```bash
 cd Code
 export NEO4J_PASSWORD=WEQAYA26
-python3 scripts/verify_release.py            # 13 checks: data, documents, queries, CLI, secrets
+python3 scripts/verify_release.py            # 14 checks: data, documents, queries, CLI, secrets
 python3 scripts/verify_stage.py --status     # what has been recorded in this run
 python3 queries/tests/test_kg_check.py       # the end-user layer, one test per behaviour
 python3 queries/tests/test_library_queries.py
@@ -593,11 +618,19 @@ In PowerShell, the `export` line becomes an assignment and `python3` becomes `py
 ```powershell
 cd Code
 $env:NEO4J_PASSWORD = "WEQAYA26"
-python scripts/verify_release.py            # 13 checks: data, documents, queries, CLI, secrets
+python scripts/verify_release.py            # 14 checks: data, documents, queries, CLI, secrets
 python scripts/verify_stage.py --status     # what has been recorded in this run
 python queries/tests/test_kg_check.py       # the end-user layer, one test per behaviour
 python queries/tests/test_library_queries.py
 ```
+
+Five of the fourteen checks read the running graph over Bolt (the query library counts, the CLI tests, the search-safety
+tests, the library-query tests and the superseded-row fixture), so run this with the stack up and the driver installed.
+The others read the files alone. None of the fourteen needs `cypher-shell`; only `--with-proof`, which replays the
+loader twice, does. The compose run itself is recorded as NOT EXECUTED rather than as a pass, because the machine the
+checks were recorded on has no Docker.
+
+Every check is also runnable on its own, and each one writes the artifact it is named for.
 
 ## Authorship and licence
 
