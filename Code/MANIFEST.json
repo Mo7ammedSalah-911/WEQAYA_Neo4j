@@ -163,8 +163,8 @@
   },
   {
    "path": "cypher/load-and-verify.sh",
-   "sha256": "e2340b232c7445190a012731a92cd1861d70d8570a7283ac3c00ee1f27be3306",
-   "bytes": 3889
+   "sha256": "da8e1aeaa1a4fadddfe2aeb50a646ad62cea676433b9f54b43dbce8f1d87adcf",
+   "bytes": 3931
   },
   {
    "path": "cypher/neo4j_schema_and_load.cypher",
@@ -553,8 +553,8 @@
   },
   {
    "path": "scripts/scan_secrets.py",
-   "sha256": "fb7525a2fb1afea53227931a3b6691ad169eb679f076c984dd94ba96d2c3902e",
-   "bytes": 4939
+   "sha256": "2680d8c89759f8def7febec7bd5ac184e39ad683ce0201a31ac3149e767818d2",
+   "bytes": 6361
   },
   {
    "path": "scripts/search_keys.py",
@@ -568,8 +568,8 @@
   },
   {
    "path": "scripts/verify_release.py",
-   "sha256": "65b1a9d26c74a8ed252ca6de7fe69f45e4e9171ba40476f5c77bfea24a196268",
-   "bytes": 6007
+   "sha256": "f0a3dcf711831600a24de4e9a8792d23b9e2d9f0931508b1275c4e1e97c5e8e3",
+   "bytes": 6443
   },
   {
    "path": "scripts/verify_stage.py",

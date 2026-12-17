@@ -9,6 +9,11 @@ The fallback pattern is here because of a real defect: cypher/load-and-verify.sh
 `PASS="${NEO4J_PASSWORD:-<literal>}"` through several revisions, and every earlier version of this scan looked only
 for an assignment, so the literal password in that default was never reported. The pattern now catches
 `${VAR:-literal}` and `${VAR:=literal}` for any variable whose name looks like a password or a secret.
+
+A local virtual environment is skipped, and the report says so. It is not a shipped file: git ignores it, `pip
+install -r requirements.txt` rebuilds it, and the packages inside it carry their authors' email addresses, so
+scanning it reported third-party contact details as findings and failed this check for every reader who followed
+the README's own setup step. Nothing else is skipped, so the files that ship are still scanned in full.
 """
 import os
 import re
@@ -16,6 +21,11 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SKIP_DIRS = {'.git', '__pycache__', 'neo4j-community-4.4.28'}
+# A virtual environment is skipped by name, and by the `pyvenv.cfg` marker that every one of them carries, which
+# catches an environment created under a name not listed here. Both are local install directories, not files that
+# ship, and the report names the ones it left out so the exclusion is visible rather than silent.
+VENV_DIRS = {'.venv', 'venv', 'env', '.tox', 'node_modules'}
+VENV_MARKER = 'pyvenv.cfg'
 TEXT_EXT = {'.py', '.cypher', '.md', '.csv', '.json', '.yml', '.yaml', '.sh', '.txt', '.example', '.gitignore', '.gitattributes'}
 PATTERNS = [
     ('neo4j password', re.compile(r'NEO4J_(?:AUTH|PASSWORD)\s*[:=]\s*["\']?neo4j/(?!\$\{|<|change-me)([^\s"\']{6,})')),
@@ -36,9 +46,18 @@ SELF = {'scripts/scan_secrets.py', os.path.join('audit', 'SECRET_SCAN.md')}
 
 
 def main():
-    findings, allowed, scanned = [], [], 0
+    findings, allowed, scanned, skipped = [], [], 0, []
     for base, dirs, files in os.walk(ROOT):
-        dirs[:] = [d for d in dirs if d not in SKIP_DIRS]
+        keep = []
+        for d in dirs:
+            full = os.path.join(base, d)
+            if d in SKIP_DIRS:
+                continue
+            if d in VENV_DIRS or os.path.exists(os.path.join(full, VENV_MARKER)):
+                skipped.append(os.path.relpath(full, ROOT).replace(os.sep, '/'))
+                continue
+            keep.append(d)
+        dirs[:] = keep
         for f in files:
             path = os.path.join(base, f)
             ext = os.path.splitext(f)[1].lower()
@@ -80,6 +99,9 @@ def main():
     lines += ['', 'Every script reads the password from NEO4J_PASSWORD. No script carries a default for it: the '
                   '`${VAR:-literal}` pattern above is checked on every run so that one cannot come back.',
               'The compose file requires the variable and stops with a message when it is missing.']
+    if skipped:
+        lines += ['', 'Not scanned, because a local install directory is not a shipped file and `pip install -r '
+                      'requirements.txt` rebuilds it: %s.' % ', '.join('`%s`' % d for d in sorted(skipped))]
     open(os.path.join(ROOT, 'audit', 'SECRET_SCAN.md'), 'w', encoding='utf-8').write('\n'.join(lines) + '\n')
     print('\n'.join(lines[:14]))
     return 1 if findings else 0

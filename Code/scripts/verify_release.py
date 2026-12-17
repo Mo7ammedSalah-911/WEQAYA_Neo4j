@@ -26,7 +26,11 @@ CHECKS = [
     ('F6 superseded fixture', [sys.executable, 'queries/tests/test_superseded_fixture.py'], 'audit/superseded_fixture.txt'),
     ('F9 static compose review', [sys.executable, 'scripts/check_compose.py'], 'audit/F9_COMPOSE_REVIEW.md'),
     ('Phase 6 secret scan', [sys.executable, 'scripts/scan_secrets.py'], 'audit/SECRET_SCAN.md'),
-    ('Phase 4 query library counts', ['bash', 'queries/tests/run_query_tests.sh'], 'queries/tests/expected_counts.json'),
+    # Called through this interpreter, not through the .sh wrapper beside it: that wrapper only execs this .py with
+    # the same arguments, and going through `bash` made the check depend on a bash and a `python3` that a Windows
+    # machine need not have - it stops there before the script is reached, and reports a query failure that is not
+    # one. Same script, same assertions, one thing less that has to exist on PATH.
+    ('Phase 4 query library counts', [sys.executable, 'queries/tests/run_query_tests.py'], 'queries/tests/expected_counts.json'),
     ('F10/F11 CLI and search tests', [sys.executable, 'queries/tests/test_kg_check.py'], 'audit/kg_check_tests.txt'),
     ('F11 search safety', [sys.executable, 'queries/tests/test_search_safety.py'], 'audit/search_safety_tests.txt'),
     ('Phase 4 library queries', [sys.executable, 'queries/tests/test_library_queries.py'], 'audit/library_queries.txt'),
