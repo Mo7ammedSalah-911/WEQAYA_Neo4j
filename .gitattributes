@@ -1,0 +1,35 @@
+# Line endings.
+#
+# Everything in this repository either runs inside a Linux container, is read by bash, cypher-shell or awk, or is
+# compared byte for byte by the loader. All of it has to reach that point with LF endings, whatever machine the clone
+# was made on. Git for Windows sets core.autocrlf=true by default, and with only `text=auto` that rewrites every text
+# file to CRLF in the working copy: bash then fails on the first `set` in cypher/load-and-verify.sh, because it reads
+# `set -u` as `set -u\r` ("set: -: invalid option"). The same conversion reached MANIFEST.counts, where each expected
+# value would have carried a trailing CR and every comparison would have reported MISMATCH on a correct load.
+#
+# Stating eol=lf here makes the checkout LF on every platform, so a fresh clone needs no git configuration afterwards.
+#
+# This replaces the file that used to sit at Code/.gitattributes. It keeps that file's rules for the CSVs and the
+# binaries and adds the shell scripts, the compose file, the manifest and the env sample, which it left to `text=auto`.
+* text=auto eol=lf
+
+# Run inside a container, or read by bash / cypher-shell / awk on the host.
+*.sh         text eol=lf
+*.cypher     text eol=lf
+*.yml        text eol=lf
+*.yaml       text eol=lf
+*.py         text eol=lf
+*.csv        text eol=lf
+*.json       text eol=lf
+*.md         text eol=lf
+*.txt        text eol=lf
+*.counts     text eol=lf
+.env.example text eol=lf
+Dockerfile   text eol=lf
+
+# Delivered binaries: git must not touch a single byte of these.
+*.ttf  binary
+*.pdf  binary
+*.docx binary
+*.gif  binary
+*.png  binary

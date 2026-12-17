@@ -59,7 +59,23 @@ services:
       - ./cypher:/cypher:ro
       - ./MANIFEST.json:/MANIFEST.json:ro
       - ./MANIFEST.counts:/MANIFEST.counts:ro
-    entrypoint: ["/bin/bash", "/cypher/load-and-verify.sh"]
+    # The script cannot repair itself: bash stops on the first `set` at line 11, before any line of the script has run,
+    # so a CRLF copy never reaches the code that could strip its own CRs. /cypher is mounted read-only, so the CRs are
+    # removed here, in the compose command, into a writable copy under /tmp, and the copy is what runs. A checkout that
+    # already carries CRLF - a clone made before .gitattributes, or any machine whose git config rewrote the files -
+    # then loads without anyone re-cloning or changing their git settings. .gitattributes keeps a fresh clone at LF;
+    # this covers everything else. `$$` is a literal `$` for compose; the container sees `$f`.
+    entrypoint:
+      - /bin/bash
+      - -c
+      - |
+        set -e
+        mkdir -p /tmp/cypher
+        for f in /cypher/*; do tr -d '\r' < "$$f" > "/tmp/cypher/$${f##*/}"; done
+        tr -d '\r' < /MANIFEST.counts > /tmp/MANIFEST.counts
+        test -s /tmp/MANIFEST.counts || { echo '[loader] FAIL: /MANIFEST.counts is missing or empty'; exit 1; }
+        export KG_BASE=/tmp/cypher KG_COUNTS=/tmp/MANIFEST.counts
+        exec /bin/bash /tmp/cypher/load-and-verify.sh
     restart: "no"
 
 volumes:

@@ -107,7 +107,7 @@ directory:
 | Mount in the compose file | Container path | Who reads it |
 | --- | --- | --- |
 | `./data/neo4j_import` | `/import`, read-only | the database, through the `LOAD CSV ... 'file:///...'` statements |
-| `./cypher` | `/cypher`, read-only | the loader service, which runs `/cypher/load-and-verify.sh` |
+| `./cypher` | `/cypher`, read-only | the loader service, which copies it to `/tmp/cypher` with the carriage returns removed and runs the copy |
 | `./queries` | `/queries`, read-only | you, through `cypher-shell -f` |
 | `./MANIFEST.counts` | `/MANIFEST.counts`, read-only | the loader, which reads the expected counts |
 | `./MANIFEST.json` | `/MANIFEST.json`, read-only | mounted; the loader script reads the counts file only |
@@ -158,6 +158,32 @@ cp .env.example .env
 the build was tested with; the database listens on loopback only, so that is a local research password rather than a
 deployed one.
 
+#### Windows: line endings
+
+The loader runs inside a Linux container, and bash rejects a script whose lines end in CRLF: it reads `set -u` as
+`set -u\r` and stops at line 11 with `set: -: invalid option`, before any line of the script has run. Git for Windows
+sets `core.autocrlf=true` by default, which rewrites text files to CRLF on checkout, so a Windows clone is the usual
+way this happens. The same conversion reached `MANIFEST.counts`, where every expected value would have carried a
+trailing CR and every comparison would have read `MISMATCH` on a correct load.
+
+`.gitattributes` at the root of this repository states `eol=lf` for every text file, so a fresh clone on Windows has LF
+already and needs no git configuration. If you cloned before that file existed, or your global git config still
+rewrites the files, there are two ways out and the first one asks nothing of you:
+
+- Do nothing. The loader entrypoint strips the CRs itself (step 3 above), so `docker compose up -d --force-recreate`
+  loads from a CRLF checkout as it is.
+- Or restore the working copy to LF and keep it there. This discards uncommitted changes, so commit anything you want
+  to keep first:
+
+```bash
+git config core.autocrlf false
+git rm --cached -r .
+git reset --hard HEAD
+```
+
+To check a file instead of guessing, in Git Bash: `grep -c $'\r' Code/cypher/load-and-verify.sh` prints `0` for a
+clean file and a line count for a converted one.
+
 ### 2. Bring the stack up
 
 ```bash
@@ -169,12 +195,15 @@ What happens in that order:
 
 1. Compose pulls `neo4j:4.4.28` and starts the `neo4j` service with the import directory, the heap and the page cache set.
 2. Its healthcheck runs `cypher-shell ... 'RETURN 1'` every 10 seconds, up to 30 times, after a 20 second start period.
-3. The `loader` service waits for that healthcheck (`condition: service_healthy`), then waits up to 60 attempts of 3
-   seconds for Bolt to answer, and prints `[loader] Neo4j answered after N attempts`.
-4. The loader runs `cypher/neo4j_schema_and_load.cypher` in one `cypher-shell -f` pass. Section 0 of that file creates
-   seven uniqueness constraints and the property indexes; the product load in section 8b drops and rebuilds the
-   fulltext index `product_search`; the CSV loads follow, and the validation queries close the file.
-5. It then measures seven counts in the running database and compares each with `MANIFEST.counts`.
+3. The `loader` container starts once that healthcheck passes (`condition: service_healthy`). Its entrypoint copies
+   `/cypher/*` and `/MANIFEST.counts` into `/tmp` with any carriage returns removed, and runs the copy. "Windows: line
+   endings" below says why.
+4. The copy waits up to 60 attempts of 3 seconds for Bolt to answer, and prints `[loader] Neo4j answered after N
+   attempts`.
+5. It runs `cypher/neo4j_schema_and_load.cypher` in one `cypher-shell -f` pass. Section 0 of that file creates seven
+   uniqueness constraints and the property indexes; the product load in section 8b drops and rebuilds the fulltext
+   index `product_search`; the CSV loads follow, and the validation queries close the file.
+6. It then measures seven counts in the running database and compares each with `MANIFEST.counts`.
 
 The loader is a one-shot container (`restart: "no"`). When it finishes, the database keeps running.
 
@@ -283,6 +312,7 @@ docker compose run --rm loader
 | `[loader] FAIL: Neo4j never answered` | Bolt did not answer within 60 attempts of 3 seconds | `docker compose logs neo4j`; on a small or slow machine raise `mem_limit` and `NEO4J_dbms_memory_heap_max__size`, then `docker compose up -d` again |
 | `MISMATCH nodes: expected 44497, got N`, or a load that stopped halfway | the volume holds a database from an earlier release, or a load that did not finish | `docker compose down -v` then `docker compose up -d` |
 | `up` stops with a bind error naming 7474 or 7687 | another Neo4j, or a second copy of this stack, holds the port | stop the other one, or change only the host side of the mapping in `docker-compose.yml` (for example `"127.0.0.1:7475:7474"`) and open 7475 |
+| `[loader] ... set: -: invalid option`, `$'\r': command not found`, `syntax error near unexpected token` | the script reached the container with CRLF line endings, so bash read `set -u` as `set -u\r` | the loader entrypoint strips the CRs, so this should not happen now; if it does, the checkout is older than `.gitattributes`: from the repository root run `git config core.autocrlf false`, `git rm --cached -r .`, `git reset --hard HEAD`, then `docker compose up -d --force-recreate` |
 | `docker compose` not found, or the file is rejected as having no `version` | Compose v1 | install Compose v2 and use `docker compose` |
 | `NEO4J_PASSWORD is not set. Set it in the environment; it is not accepted as a flag.` from the checker | the variable is exported in a shell that does not have it | `export NEO4J_PASSWORD=...` in the shell that runs the command; `.env` is compose's file, not the shell's |
 | `ModuleNotFoundError: No module named 'neo4j'` | the driver is not installed in the active interpreter | `pip install -r requirements.txt` in the active virtual environment |
@@ -291,8 +321,12 @@ docker compose run --rm loader
 
 ### What this section could not verify
 
-- That the `neo4j:4.4.28` image carries `/bin/bash` and `cypher-shell` on `PATH`, which the loader entrypoint and the
-  healthcheck assume. Both come from the image, not from this repository.
+- That the `neo4j:4.4.28` image carries `/bin/bash`, `cypher-shell` and `tr` on `PATH`, which the loader entrypoint and
+  the healthcheck assume. All three come from the image, not from this repository. `bash` and `tr` are in the base
+  image together, and the previous entrypoint already required `bash`.
+- That the CRLF strip runs inside the container. The exact command body was taken out of the compose file, resolved
+  the way compose resolves it, and run outside Docker against a CRLF copy of `cypher/` with a stand-in `cypher-shell`;
+  it produced the same `PASS` line as an LF copy. What is untested is only the container it runs in.
 - How long a full load takes on a given machine. The database has 44,497 nodes and 104,319 relationships to build from
   the CSVs, and the loader waits as long as the `cypher-shell -f` run takes.
 - That `docker compose run --rm loader` behaves exactly like the first load on an already loaded volume. The load's
