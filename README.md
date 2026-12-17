@@ -87,13 +87,230 @@ the source with its section, and one line saying what the tool is.
 There are no other states. A row that carries no quoted sentence is still returned, and the answer names the document
 it came from so a reader can open it.
 
-## Quick start
+## Run the whole thing on Docker
 
-Requirements: Python 3.8 or newer, Neo4j 4.4 (Community is enough), and the CSVs in this folder.
+`Code/docker-compose.yml` starts the project: two containers on the same `neo4j:4.4.28` image, and no Dockerfile in
+this repository. `neo4j` serves the database; `loader` waits until the database reports healthy, then runs
+`Code/cypher/load-and-verify.sh`, which creates the schema, loads every CSV and checks seven counts against
+`Code/MANIFEST.counts`. `docker compose up -d` is the whole procedure. Nothing is copied or loaded by hand, and there
+is no separate schema, constraint or index step, because the load file creates them itself.
+
+This section is written from the compose file, the loader script, the load file and the manifest. The compose file
+has been reviewed statically (`Code/audit/F9_COMPOSE_REVIEW.md`, 9 checks, 9 pass) and has never been run on a machine
+with Docker, so nothing here is a report of a run.
+
+### What the compose file expects
+
+The compose file sits in `Code/`, so every command below is run from `Code/`, and every path in it is relative to that
+directory:
+
+| Mount in the compose file | Container path | Who reads it |
+| --- | --- | --- |
+| `./data/neo4j_import` | `/import`, read-only | the database, through the `LOAD CSV ... 'file:///...'` statements |
+| `./cypher` | `/cypher`, read-only | the loader service, which runs `/cypher/load-and-verify.sh` |
+| `./queries` | `/queries`, read-only | you, through `cypher-shell -f` |
+| `./MANIFEST.counts` | `/MANIFEST.counts`, read-only | the loader, which reads the expected counts |
+| `./MANIFEST.json` | `/MANIFEST.json`, read-only | mounted; the loader script reads the counts file only |
+| volume `kgdata` | `/data` | the database's own store |
+
+Both published ports are bound to loopback, so the database is not reachable from another machine: `127.0.0.1:7474`
+for HTTP and Neo4j Browser, `127.0.0.1:7687` for Bolt. The containers are named `weqaya_neo4j_r442` and
+`weqaya_loader_r442`.
+
+### Prerequisites
+
+- Docker Engine or Docker Desktop with **Compose v2**, the `docker compose` command. The file has no `version:` key and
+  uses `depends_on: condition: service_healthy` and `mem_limit`, so the old `docker-compose` v1 binary will not run it.
+- 2 GB of memory free for the database container. The compose file states the ceilings rather than leaving them to the
+  defaults: `mem_limit: 2g`, a 1 GB heap ceiling and a 512 MB page cache.
+- Ports 7474 and 7687 free on 127.0.0.1.
+- Python 3.10 or newer with pip, for the command-line checker only. `requirements.txt` pins `neo4j==6.4.1`, which
+  requires Python 3.10 or newer. The load needs no Python: the loader image is a JRE image with no Python interpreter,
+  which is why `load-and-verify.sh` reads the manifest with `awk`.
+- Git.
+
+The image is pinned to `neo4j:4.4.28`, a published tag with linux/amd64 and linux/arm64 builds.
+
+### Environment variables
+
+| Variable | Read by | Default | What a safe value looks like |
+| --- | --- | --- | --- |
+| `NEO4J_PASSWORD` | both services in the compose file, every script and test | none: compose refuses to start | the password of the `neo4j` user; at least 8 characters, which is the minimum Neo4j 4.4 accepts at first start |
+| `NEO4J_URI` | `load-and-verify.sh` inside the loader container, and every host-side script | `bolt://neo4j:7687` in the container, `bolt://localhost:7687` on the host | leave both as they are; the compose file sets the first, the host default matches the published port |
+| `NEO4J_USER` | the host-side scripts and tests | `neo4j` | leave it |
+| `KG_BASE`, `KG_COUNTS`, `CYPHER_SHELL` | `load-and-verify.sh` only | `/cypher`, `/cypher/../MANIFEST.counts`, `cypher-shell` | not used under compose; they exist for the manual load below |
+
+There is no default password anywhere. `docker-compose.yml` interpolates
+`${NEO4J_PASSWORD:?NEO4J_PASSWORD is not set: copy .env.example to .env and set a password, or export NEO4J_PASSWORD}`
+into both services, so compose stops with that message instead of starting a database with a password anyone can read
+in the file; `load-and-verify.sh` stops on the same condition. `Code/.env.example` ships `WEQAYA26`, the eight-character
+value this build was tested with, and `Code/.gitignore` excludes `.env`, so the value does not reach the repository.
+
+### 1. Get the code and configure it
 
 ```bash
-# 1. start Neo4j 4.4 and set the password this archive expects
-#    (docker compose up also works; see Code/docker-compose.yml)
+git clone https://github.com/Mo7ammedSalah-911/WEQAYA_Neo4j.git
+cd WEQAYA_Neo4j/Code
+cp .env.example .env
+```
+
+`Code/.env` holds one variable. Open it and set `NEO4J_PASSWORD`. If you leave `WEQAYA26`, the stack runs with the value
+the build was tested with; the database listens on loopback only, so that is a local research password rather than a
+deployed one.
+
+### 2. Bring the stack up
+
+```bash
+docker compose config      # optional: resolves the file, and fails here if NEO4J_PASSWORD is unset
+docker compose up -d
+```
+
+What happens in that order:
+
+1. Compose pulls `neo4j:4.4.28` and starts the `neo4j` service with the import directory, the heap and the page cache set.
+2. Its healthcheck runs `cypher-shell ... 'RETURN 1'` every 10 seconds, up to 30 times, after a 20 second start period.
+3. The `loader` service waits for that healthcheck (`condition: service_healthy`), then waits up to 60 attempts of 3
+   seconds for Bolt to answer, and prints `[loader] Neo4j answered after N attempts`.
+4. The loader runs `cypher/neo4j_schema_and_load.cypher` in one `cypher-shell -f` pass. Section 0 of that file creates
+   seven uniqueness constraints and the property indexes; the product load in section 8b drops and rebuilds the
+   fulltext index `product_search`; the CSV loads follow, and the validation queries close the file.
+5. It then measures seven counts in the running database and compares each with `MANIFEST.counts`.
+
+The loader is a one-shot container (`restart: "no"`). When it finishes, the database keeps running.
+
+### 3. Confirm the load
+
+```bash
+docker compose ps
+docker compose logs loader
+```
+
+`docker compose ps` shows `weqaya_neo4j_r442` as running and healthy, and `weqaya_loader_r442` as exited with code 0.
+The loader log ends with:
+
+```
+[loader] PASS: the graph loaded and every count matches what this archive's MANIFEST.counts states
+```
+
+Each count above it reads like `[loader] nodes=44497 (manifest states 44497)`. The seven counts, from
+`Code/MANIFEST.counts`:
+
+| Key | Expected |
+| --- | --- |
+| `nodes` | 44,497 |
+| `relationships` | 104,319 |
+| `interactions` | 6,854 |
+| `condition_rows` | 3,252 |
+| `sources` | 2,491 |
+| `products` | 25,061 |
+| `claim_rows` | 10,106 |
+
+A `MISMATCH` line or a non-zero exit means the database does not hold what this manifest describes; the fix is in
+section 7.
+
+### 4. Ask the graph something
+
+From the host, with the shipped checker. It is the end-user path and it reads the graph over Bolt:
+
+```bash
+python3 -m venv .venv
+. .venv/bin/activate
+pip install -r requirements.txt
+export NEO4J_PASSWORD=WEQAYA26        # the same value as Code/.env
+python3 scripts/kg_check.py --a warfarin --b ibuprofen
+python3 scripts/kg_check.py --list lisinopril hydrochlorothiazide ibuprofen
+python3 scripts/kg_check.py --coverage warfarin
+```
+
+The checker takes the password from the environment only, with no `--password` flag, so it never reaches the process
+list or the shell history. It reads `NEO4J_URI` (default `bolt://localhost:7687`, the published port) and `NEO4J_USER`
+(default `neo4j`).
+
+Without Python, the query library is already mounted inside the database container:
+
+```bash
+docker compose exec neo4j bash -lc 'cypher-shell -u neo4j -p "${NEO4J_AUTH#neo4j/}" -f /queries/01_counts.cypher'
+```
+
+The password stays off the command line: the container was started with `NEO4J_AUTH`, and the healthcheck in the
+compose file reads it the same way.
+
+The shipped tests run from the host against the same running database:
+
+```bash
+NEO4J_PASSWORD=WEQAYA26 bash queries/tests/run_query_tests.sh      # every library query against its recorded count
+NEO4J_PASSWORD=WEQAYA26 python3 scripts/verify_release.py          # the shipped checks, one command
+```
+
+`verify_release.py` also needs a `cypher-shell` on `PATH`: the document-drift check rebuilds the state table from the
+loaded graph through it, and `CYPHER_SHELL` points it at a binary somewhere else. Docker is not installed on the
+machine the checks were recorded on, so it reports the compose run as NOT EXECUTED rather than as a pass.
+
+### 5. What healthy looks like
+
+- Neo4j Browser at <http://localhost:7474>, connect to `bolt://localhost:7687` with user `neo4j` and the password from
+  `Code/.env`.
+- `MATCH (n) RETURN count(n)` returns 44,497, through the browser or through
+  `docker compose exec neo4j bash -lc 'cypher-shell -u neo4j -p "${NEO4J_AUTH#neo4j/}" "MATCH (n) RETURN count(n)"'`.
+- `python3 scripts/kg_check.py --a warfarin --b ibuprofen` returns a row with its severity, effect, management and
+  source, not `name_not_found`.
+- `docker compose ps` shows the database healthy and the loader exited 0.
+
+### 6. Shut down, restart, reset
+
+```bash
+docker compose stop        # stop both containers, keep the graph
+docker compose down        # remove the containers, keep the kgdata volume and the graph in it
+docker compose up -d       # start again; the loader runs again against the loaded volume
+docker compose down -v     # remove the containers and the kgdata volume: the graph is gone
+```
+
+Running the loader again is safe: the load uses `MERGE` throughout, so a second pass produces the same graph, and the
+counts are checked again. To re-run only the load, without touching the database container:
+
+```bash
+docker compose run --rm loader
+```
+
+`down -v` is the only command that gives you a graph built from scratch; the next `up -d` loads from the CSVs again.
+
+### 7. When it does not work
+
+| What you see | What it means | Fix |
+| --- | --- | --- |
+| `NEO4J_PASSWORD is not set: copy .env.example to .env and set a password, or export NEO4J_PASSWORD`, and nothing starts | compose substitutes the variable before it starts anything, and it looks for `.env` beside the compose file | run from `Code/`, where `.env` sits, or pass `--env-file Code/.env` |
+| `[loader] FAIL: no MANIFEST.counts at /MANIFEST.counts` | the loader is reading a path that is not mounted, which happens when the compose file is resolved from a different project directory | run from `Code/` and let the relative mounts resolve there |
+| `[loader] FAIL: Neo4j never answered` | Bolt did not answer within 60 attempts of 3 seconds | `docker compose logs neo4j`; on a small or slow machine raise `mem_limit` and `NEO4J_dbms_memory_heap_max__size`, then `docker compose up -d` again |
+| `MISMATCH nodes: expected 44497, got N`, or a load that stopped halfway | the volume holds a database from an earlier release, or a load that did not finish | `docker compose down -v` then `docker compose up -d` |
+| `up` stops with a bind error naming 7474 or 7687 | another Neo4j, or a second copy of this stack, holds the port | stop the other one, or change only the host side of the mapping in `docker-compose.yml` (for example `"127.0.0.1:7475:7474"`) and open 7475 |
+| `docker compose` not found, or the file is rejected as having no `version` | Compose v1 | install Compose v2 and use `docker compose` |
+| `NEO4J_PASSWORD is not set. Set it in the environment; it is not accepted as a flag.` from the checker | the variable is exported in a shell that does not have it | `export NEO4J_PASSWORD=...` in the shell that runs the command; `.env` is compose's file, not the shell's |
+| `ModuleNotFoundError: No module named 'neo4j'` | the driver is not installed in the active interpreter | `pip install -r requirements.txt` in the active virtual environment |
+| every name comes back `name_not_found` | the checker is talking to a database that has nothing in it, or to another server | check `MATCH (n) RETURN count(n)` against 44,497, and check `NEO4J_URI` |
+| the database container restarts at start-up | the password is shorter than the 8 characters Neo4j 4.4 requires at first start | `docker compose logs neo4j`, then set a longer `NEO4J_PASSWORD` in `.env` and `docker compose down -v` before starting again |
+
+### What this section could not verify
+
+- That the `neo4j:4.4.28` image carries `/bin/bash` and `cypher-shell` on `PATH`, which the loader entrypoint and the
+  healthcheck assume. Both come from the image, not from this repository.
+- How long a full load takes on a given machine. The database has 44,497 nodes and 104,319 relationships to build from
+  the CSVs, and the loader waits as long as the `cypher-shell -f` run takes.
+- That `docker compose run --rm loader` behaves exactly like the first load on an already loaded volume. The load's
+  idempotency was proved against a native Neo4j 4.4.28, not through compose.
+- That the fulltext index `product_search` is ONLINE when the loader prints PASS. The load creates it and the count
+  checks do not query it, so a product search run immediately after a load can return fewer rows than the search
+  counts in this README until the index finishes populating.
+
+## Manual load (without Docker)
+
+This is the path that was run and measured on a native Neo4j 4.4.28 Community with Java 11.
+
+Requirements: Python 3.10 or newer (`requirements.txt` pins the driver at `neo4j==6.4.1`, which needs 3.10), Neo4j 4.4
+(Community is enough), and the CSVs in this folder.
+
+```bash
+# 1. start Neo4j 4.4 on 127.0.0.1:7474 and 127.0.0.1:7687, and set the password this archive expects
+#    ("Run the whole thing on Docker" above is the same load, with the database in a container)
 export NEO4J_PASSWORD=WEQAYA26
 export NEO4J_URI=bolt://127.0.0.1:7687
 
@@ -183,7 +400,8 @@ member of the list that satisfied each class, so a reader can see why it fired.
 - **6,387 claim rows carry no quoted sentence.** They name the document, and they are returned, but the sentence was
   not readable when the row was built.
 - **Docker was not executed** on the build machine; only the static compose review exists. The manual load path in
-  this README is the one that was run and measured.
+  this README is the one that was run and measured, and the compose sequence under "Run the whole thing on Docker" is
+  read from the compose file and the loader script, not from a run.
 - **Not validated clinically, by anyone.** No pharmacist or physician reviewed the output.
 
 ## Repository layout

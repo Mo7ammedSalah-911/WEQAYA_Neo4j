@@ -51,7 +51,7 @@ than a reassurance.
 | Path | Contents |
 |---|---|
 | `cypher/neo4j_schema_and_load.cypher` | schema, constraints, the full load, the validation queries and the query library |
-| `neo4j_import/` | the CSVs the load reads |
+| `data/neo4j_import/` | the CSVs the load reads |
 | `data_cleaning/` | the cleaning pass from the delivered file to the graph inputs |
 | `audit/` | one file per batch decision, the ledger and the generated counters |
 | `README.md`, `COVERAGE.md`, `VERSION.txt` | generated documents (`scripts/make_docs.py`) |
@@ -128,8 +128,17 @@ neither tier runs when the first found something.
 
 ## How to load it
 
-1. Copy `neo4j_import/*.csv` into the database's `import` directory.
-2. Run `cypher/neo4j_schema_and_load.cypher` top to bottom. It opens with a default `:param` block, so the whole file executes as it stands.
+`docker compose up -d` from this folder is the whole procedure: the `loader` service runs
+`cypher/load-and-verify.sh` once the database reports healthy, and the script checks seven counts against
+`MANIFEST.counts`. `../README.md` has the commands, the ports and the failure modes.
+
+By hand, against a Neo4j 4.4 you started yourself:
+
+1. Point the server's import directory at `data/neo4j_import/`, or copy its CSVs into it. The load file uses bare
+   `file:///` URLs, so the server resolves them inside its import directory.
+2. Run `cypher/load-and-verify.sh`, which reads `NEO4J_PASSWORD`, `NEO4J_URI`, `KG_BASE` and `KG_COUNTS`; or run
+   `cypher/neo4j_schema_and_load.cypher` top to bottom. It opens with a default `:param` block, so the whole file
+   executes as it stands.
 3. The validation queries at the end of each section report the counts this archive was built with.
 
 ## Severity definitions
