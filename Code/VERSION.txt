@@ -1,4 +1,4 @@
 WEQAYA Egyptian Drug Interaction Knowledge Graph
 R442 candidate, experimental research build
-nodes 44495, relationships 104310
+nodes 44497, relationships 104314
 Not clinically validated. Not medical advice.

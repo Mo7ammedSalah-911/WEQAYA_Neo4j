@@ -34,7 +34,7 @@
   },
   "06_all_claim_rows.cypher": {
    "params": {},
-   "rows": 10105
+   "rows": 10106
   },
   "07_search_bare_fragment.cypher": {
    "params": {

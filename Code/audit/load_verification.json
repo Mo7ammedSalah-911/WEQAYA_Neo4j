@@ -1,13 +1,13 @@
 {
  "counts": {
-  "nodes": 44495,
-  "relationships": 104310,
-  "interactions": 6853,
+  "nodes": 44497,
+  "relationships": 104314,
+  "interactions": 6854,
   "condition_rows": 3252,
-  "sources": 2490,
+  "sources": 2491,
   "products": 25061,
   "ingredients": 2788,
-  "claim_rows": 10105
+  "claim_rows": 10106
  },
  "relationship_types": {
   "ABOUT": 171,
@@ -16,14 +16,14 @@
   "ABSENCE_RECORD": 1034,
   "ALIAS_OF": 355,
   "CAUTION_IN": 1631,
-  "CITES_SOURCE": 15390,
+  "CITES_SOURCE": 15391,
   "CONTAINS": 53033,
   "CONTRAINDICATED_IN": 1621,
   "ESCALATES_IN": 38,
   "FOR_CONDITION": 3252,
   "FOR_INGREDIENT": 3252,
-  "INTERACTS_WITH": 6679,
-  "INVOLVES": 13721,
+  "INTERACTS_WITH": 6680,
+  "INVOLVES": 13723,
   "IN_ATC_GROUP": 1557,
   "MEMBER_OF": 912,
   "REQUIRES_CLASS": 455,
@@ -39,13 +39,13 @@
   "Conflict": 171,
   "DrugClass": 214,
   "Food": 10,
-  "Interaction": 6853,
+  "Interaction": 6854,
   "Meta": 1,
   "Placeholder": 5,
   "Product": 25061,
-  "Source": 2490
+  "Source": 2491
  },
- "loaded_at": "2026-12-17T15:48:28+02:00",
+ "loaded_at": "2026-12-17T15:56:34+02:00",
  "engine": "Neo4j 4.4.28 Community, native install, Java 11.0.30",
  "checks": {
   "V130_flag_mismatch": 0,

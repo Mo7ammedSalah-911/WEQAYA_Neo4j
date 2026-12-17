@@ -20,11 +20,11 @@ differs from the data, so a stale figure cannot survive a check run.
 | Product-ingredient rows | 53,033 |
 | Ingredient names | 2,793 (2,788 substances, 5 placeholders) |
 | Names the graph holds interaction or condition rows for | 1,643 |
-| Interaction rows | 6,853 |
-| Interaction members | 13,721 |
+| Interaction rows | 6,854 |
+| Interaction members | 13,723 |
 | Condition (contraindication and caution) rows | 3,252 |
 | Condition nodes | 956 |
-| Sources | 2,490 |
+| Sources | 2,491 |
 | Absence records | 1,096 |
 | Absence records that mean "nothing documented" | 475 of 1,096 |
 | Absence records naming an exact two-ingredient combination | 18 of 52 two-part names are two real ingredient nodes; 36 ABSENCE_FOR_PAIR edges in the graph |
@@ -35,8 +35,8 @@ differs from the data, so a stale figure cannot survive a check run.
 | Names with coverage_status covered | 1,039 of 2,788 |
 | Names with coverage_status absence_only | 996 of 2,788 - absence records, no interaction row |
 | Names with coverage_status not_covered | 753 of 2,788 - no statement either way, not a statement of safety |
-| Nodes in the loaded graph | 44,495 |
-| Relationships in the loaded graph | 104,310 |
+| Nodes in the loaded graph | 44,497 |
+| Relationships in the loaded graph | 104,314 |
 <!-- END GENERATED STATE TABLE -->
 
 `COVERAGE.md` is generated from the same data and says what these numbers do and do not mean: how many names

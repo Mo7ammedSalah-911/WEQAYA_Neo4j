@@ -5,14 +5,14 @@
  "file_count": 105,
  "note": "This manifest describes exactly the files that ship inside Code/. It does not cover Documents/ or the landing README.md and GITHUB_READY.md that sit beside Code/ at the delivery root, and it does not list itself.",
  "counts": {
-  "claim_rows": 10105,
+  "claim_rows": 10106,
   "condition_rows": 3252,
-  "interactions": 6853,
+  "interactions": 6854,
   "products": 25061,
   "products_delivered": 15116,
-  "sources": 2490,
-  "nodes": 44495,
-  "relationships": 104310,
+  "sources": 2491,
+  "nodes": 44497,
+  "relationships": 104314,
   "counts_from_graph": "audit/load_verification.json"
  },
  "files": [
@@ -38,17 +38,17 @@
   },
   {
    "path": "COVERAGE.md",
-   "sha256": "b27eb721dc2e63fc350d67da913bf64b2d839e4fe2db5f93c7fefa277113c440",
+   "sha256": "8b60e2bc8305ce88fc8303bdd6d1a04ca1f5765f221157253678166259fa8d15",
    "bytes": 3841
   },
   {
    "path": "MANIFEST.counts",
-   "sha256": "da396da4e4af92a23a780dee21b214340f6f86618098c1b6ca08515fdeb4d6fd",
+   "sha256": "78a3ba58a4ba24aa97d17312b804fa1d79af16b06b72a6b5922857ca0747682f",
    "bytes": 301
   },
   {
    "path": "README.md",
-   "sha256": "4445f9be83cf5b6fa7647d5d6d4c05e8eb099fa9c2e6714ba6311d4e80276cc7",
+   "sha256": "4e240f4ba49962848a3185a3511c213a967b09f2d4cf34b44cd81d5b2d164e55",
    "bytes": 18044
   },
   {
@@ -68,12 +68,12 @@
   },
   {
    "path": "VERSION.txt",
-   "sha256": "6256c101b89a93e34478318969cc95a2f2df0d77c7e0293f5a4968da88ea16ac",
+   "sha256": "02764e9b017d14a9892bf6a63c021513f9144372c6df3ea399aa76296b32cf3a",
    "bytes": 173
   },
   {
    "path": "audit/F1_ASSERTIONS.txt",
-   "sha256": "dd727b43fa0f7e3501cf1416c93d66d3459ce19c8faf8b03ba40ffc45f2c17a3",
+   "sha256": "9d48d7f2b99985c36f3caf66ab38446e4235783111733d6646670b1938642d46",
    "bytes": 1012
   },
   {
@@ -83,7 +83,7 @@
   },
   {
    "path": "audit/F1_INVENTORY.md",
-   "sha256": "fa869e0bb97d6a2709ef132364258ef60171ab20aed9fdc73edbfa3c43775792",
+   "sha256": "748e6f99d2e03f47515f16d1ec182a667814e39cb8dc4c6198ce1acdc118bc8d",
    "bytes": 1670
   },
   {
@@ -98,13 +98,13 @@
   },
   {
    "path": "audit/MUST_HAVE_COVERAGE.csv",
-   "sha256": "d2408bac4b5e3cfb166fca7937795c6292e54c6b38fa43a648b0abfe20a3649e",
+   "sha256": "c133694590c2eb84858428146846eab81fc64b0ba2d407c0191b469f73b78c9b",
    "bytes": 3871
   },
   {
    "path": "audit/MUST_HAVE_COVERAGE.md",
-   "sha256": "8fea22fb57d4f44cc676da9999ba29d8eb603091c8a7b757c8adf8f3ab1539ee",
-   "bytes": 5566
+   "sha256": "7fbcc3c59adcafb5793ea2ea437a8c3a43d21e072fd16957936e00687ba985c3",
+   "bytes": 5565
   },
   {
    "path": "audit/SECRET_SCAN.md",
@@ -113,17 +113,17 @@
   },
   {
    "path": "audit/VERIFICATION_RECORD.json",
-   "sha256": "82d14851d9318d5615a132b7b1db083ecf869d749371f7eac030c51ab8641baa",
+   "sha256": "7930f06087a59af4232d6d90ae5671c66ea93963141c28c61c4691972925b91b",
    "bytes": 7994
   },
   {
    "path": "audit/VERIFICATION_RECORD.md",
-   "sha256": "7749656ab96dee2228ab3cde8e8fb603b10ab54da4fe7e601b0e0ce298ab8a44",
+   "sha256": "ca2f9c45788fb764ac881034b52266902766cb29ba8a1e34f1944bc78bab8901",
    "bytes": 2064
   },
   {
    "path": "audit/audit_csv_output.csv",
-   "sha256": "715378a194a55b84e3213b63e7b6db62f5a08d534170d7dcb9bc8a52777815ab",
+   "sha256": "346897af62b5ffdad1a3b075969f46f47bfe05b5f28dfae8a8cfd7919f09458e",
    "bytes": 1763
   },
   {
@@ -138,12 +138,12 @@
   },
   {
    "path": "audit/library_queries.txt",
-   "sha256": "93d5c8256e77204760a1cfba4dbba78a3099d781b31668f95e5fdb080d67819e",
+   "sha256": "63a6816def5e36ad95bc56d6bb1d7f07a8d825205b5be5303a45aa093f5b9697",
    "bytes": 960
   },
   {
    "path": "audit/load_verification.json",
-   "sha256": "7d26adf5312c453d9de7d4f9863ec5462ca039c211873c7cd77b55437110a0bb",
+   "sha256": "0e9bc3a7fb20201a40e21c49b7f035b6319969f36a8336f294382a00b577befc",
    "bytes": 1609
   },
   {
@@ -178,8 +178,8 @@
   },
   {
    "path": "data/neo4j_import/all_claim_rows.csv",
-   "sha256": "b0bd6dcc060b6e894a0c8827c7cbb86bad608dac0ca61eeeee89ed53ec080cee",
-   "bytes": 4286852
+   "sha256": "47087ce0d146470c3eea1d03342f8980b81a06fec5a4dcb987ed6cc3681847e6",
+   "bytes": 4287271
   },
   {
    "path": "data/neo4j_import/atc_groups.csv",
@@ -263,13 +263,13 @@
   },
   {
    "path": "data/neo4j_import/interaction_members.csv",
-   "sha256": "675ccf3f7ab337b0fa9ea21afdf26e5565bfb0ef98d8eef326cd99b48b69bf22",
-   "bytes": 408947
+   "sha256": "6fed6b1564d96f1b4c8c2618bbcd7c57eba0081c3e97f9592d7ba9555b10a9e8",
+   "bytes": 409003
   },
   {
    "path": "data/neo4j_import/interactions.csv",
-   "sha256": "97ef51b085d844152f8fda6dc0af05675a9239b9215399974d7276b1e6d4a00f",
-   "bytes": 8338672
+   "sha256": "7949f6140396e3403baa3cd90cb01af8d366b20c9d1525d5d7c759c9ba4024ce",
+   "bytes": 8339507
   },
   {
    "path": "data/neo4j_import/near_duplicate_decisions.csv",
@@ -308,8 +308,8 @@
   },
   {
    "path": "data/neo4j_import/sources.csv",
-   "sha256": "32ea07fc0c3b708d5aa85bcd1972f8e474be1ac8b3277f2fc992567a1e0f6d84",
-   "bytes": 1320256
+   "sha256": "275f517572753220c5b495b16b37be1f2d3f713ae45ddf93ca5c133970f808e2",
+   "bytes": 1320700
   },
   {
    "path": "docker-compose.yml",
@@ -378,7 +378,7 @@
   },
   {
    "path": "queries/tests/expected_counts.json",
-   "sha256": "d03b8b8c05972f0cbc94ceb5e9c40fb302f1c3606c4934167afa215b294d06bb",
+   "sha256": "cd85a834c403b43532c0d97b6f6bb14bd2242df848f75a14705fbd7766153758",
    "bytes": 1360
   },
   {

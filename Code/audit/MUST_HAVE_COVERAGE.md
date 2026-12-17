@@ -16,11 +16,11 @@ a gap in the data, never a statement that the pair is safe.
 | methotrexate | 5 | 5 | 0 |
 | nitrate_pde5 | 6 | 6 | 0 |
 | nsaid_ace | 4 | 4 | 0 |
-| potassium | 5 | 4 | 1 |
+| potassium | 5 | 5 | 0 |
 | qt_prolongation | 8 | 8 | 0 |
 | serotonergic | 8 | 8 | 0 |
 | statin_cyp3a4 | 10 | 10 | 0 |
-| **all** | **74** | **73** | **1** |
+| **all** | **74** | **74** | **0** |
 
 Per pair:
 
@@ -79,7 +79,7 @@ Per pair:
 | potassium | lisinopril + spironolactone | found | IX-00204;IX-08003 |
 | potassium | lisinopril + potassium chloride | found | IX-00208;IX-08003 |
 | potassium | valsartan + spironolactone | found | IX-08254 |
-| potassium | ramipril + trimethoprim | none_recorded | - |
+| potassium | ramipril + trimethoprim | found | IX-08269 |
 | potassium | losartan + potassium chloride | found | IX-08265 |
 | lithium | lithium + ibuprofen | found | IX-08255 |
 | lithium | lithium + hydrochlorothiazide | found | IX-08256 |

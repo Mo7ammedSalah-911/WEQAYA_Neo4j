@@ -9,14 +9,14 @@ CSV headers and bodies, not typed.
 | `products.csv` | 15116 | 12 |
 | `product_ingredient.csv` | 53033 | 4 |
 | `ingredients.csv` | 2793 | 10 |
-| `interactions.csv` | 6853 | 45 |
-| `interaction_members.csv` | 13721 | 3 |
+| `interactions.csv` | 6854 | 45 |
+| `interaction_members.csv` | 13723 | 3 |
 | `contraindications.csv` | 3252 | 34 |
 | `publishable_contraindications.csv` | 526 | 34 |
-| `all_claim_rows.csv` | 10105 | 11 |
+| `all_claim_rows.csv` | 10106 | 11 |
 | `conditions.csv` | 956 | 4 |
 | `condition_canonical_map.csv` | 77 | 4 |
-| `sources.csv` | 2490 | 11 |
+| `sources.csv` | 2491 | 11 |
 | `no_documented_interaction_found.csv` | 1096 | 6 |
 | `drug_classes.csv` | 214 | 2 |
 | `class_rules.csv` | 228 | 13 |
@@ -34,14 +34,14 @@ CSV headers and bodies, not typed.
 | folder | files | bytes |
 |---|---|---|
 | `Code/.` | 14 | 72,607 |
-| `Code/data/neo4j_import` | 28 | 33,774,745 |
+| `Code/data/neo4j_import` | 28 | 33,776,499 |
 | `Code/cypher` | 2 | 89,895 |
 | `Code/queries` | 12 | 14,833 |
 | `Code/queries/user` | 8 | 18,575 |
 | `Code/queries/tests` | 7 | 24,301 |
 | `Code/scripts` | 17 | 125,050 |
-| `Code/audit` | 18 | 38,494 |
+| `Code/audit` | 18 | 38,502 |
 
-Loaded graph: 44,495 nodes, 104,310 relationships, loaded 2026-12-17T15:48:28+02:00.
+Loaded graph: 44,497 nodes, 104,314 relationships, loaded 2026-12-17T15:56:34+02:00.
 
 This archive is experimental research output. It is not clinically validated and it is not medical advice.
