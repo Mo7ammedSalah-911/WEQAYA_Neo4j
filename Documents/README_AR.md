@@ -60,6 +60,9 @@ cd Code && docker compose up -d         # يشغّل Neo4j ويعمل اللود
 docker compose logs loader
 ```
 
+للمشاهدة من غير أي أوامر: افتح <http://localhost:7474> واعمل connect على `bolt://localhost:7687`، اليوزر `neo4j`،
+والباسورد اللي في `Code/.env`. تقدر تلصق أي استعلام من `Code/queries/` هناك وتشغّله.
+
 أو بشكل يدوي على Neo4j 4.4.28 مع Java 11:
 
 ```bash

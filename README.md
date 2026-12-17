@@ -249,8 +249,27 @@ section 7.
 
 ### 4. Ask the graph something
 
-From the host, with the shipped checker. It is the end-user path and it reads the graph over Bolt. On Linux, on macOS,
-or in Git Bash and WSL:
+#### In Neo4j Browser, which is the shortest route
+
+The database is already serving Neo4j Browser on <http://localhost:7474>. Open it and connect:
+
+| Field | Value |
+| --- | --- |
+| Connect URL | `bolt://localhost:7687` |
+| Username | `neo4j` |
+| Password | the value in `Code/.env` |
+
+Then paste a query into the editor and press the play button. Nothing else is needed: no Python, no virtual
+environment, no `cypher-shell`, no command line. `MATCH (n) RETURN count(n)` returns 44,497. The files in
+`Code/queries/` are the shipped query library, each one a query you can open, paste and run, and the `:param` lines at
+the top of them work in the browser as they are.
+
+The browser and the scripts below talk to the same database over the same port. The command line is the second route,
+for when a query has to run without a person at a screen.
+
+#### From the host, with the shipped checker
+
+The shipped checker is the end-user path and it reads the graph over Bolt. On Linux, on macOS, or in Git Bash and WSL:
 
 ```bash
 python3 -m venv .venv
@@ -283,22 +302,31 @@ The checker takes the password from the environment only, with no `--password` f
 list or the shell history. It reads `NEO4J_URI` (default `bolt://localhost:7687`, the published port) and `NEO4J_USER`
 (default `neo4j`).
 
-Without Python, the query library is already mounted inside the database container:
+Without Python, the query library is already mounted inside the database container. The shell and the binary are both
+named by absolute path, so nothing here depends on what `PATH` happens to hold:
 
 ```bash
-docker compose exec neo4j bash -lc 'cypher-shell -u neo4j -p "${NEO4J_AUTH#neo4j/}" -f /queries/01_counts.cypher'
+docker compose exec neo4j /bin/bash -c '/var/lib/neo4j/bin/cypher-shell -u neo4j -p "${NEO4J_AUTH#neo4j/}" -f /queries/01_counts.cypher'
 ```
 
 In PowerShell, single quotes pass the whole bash command through untouched, so the expansion happens inside the
-container. It is left unquoted there, which is safe for a password with no spaces or shell metacharacters, and
-`WEQAYA26` has none; a password that has them needs Git Bash or WSL for this one command:
+container. PowerShell 5.1 drops the inner double quotes when it hands an argument to `docker.exe`, so the password is
+left unquoted there; that is safe for a password with no spaces or shell metacharacters, `WEQAYA26` has none, and a
+password that has them needs Git Bash or WSL for this one command:
 
 ```powershell
-docker compose exec neo4j bash -lc 'cypher-shell -u neo4j -p ${NEO4J_AUTH#neo4j/} -f /queries/01_counts.cypher'
+docker compose exec neo4j /bin/bash -c '/var/lib/neo4j/bin/cypher-shell -u neo4j -p ${NEO4J_AUTH#neo4j/} -f /queries/01_counts.cypher'
 ```
 
 The password stays off the command line in both forms: the container was started with `NEO4J_AUTH`, and the healthcheck
 in the compose file reads it the same way.
+
+Do not add `-l` to that `bash`. `bash -lc` starts a login shell, which sources `/etc/profile`. The image is built on
+`debian:bullseye-slim`, and Debian's `/etc/profile` sets `PATH` to a fixed list and exports it, so `/var/lib/neo4j/bin`,
+where the image puts `cypher-shell`, is gone by the time the command runs, and it fails with
+`bash: line 1: cypher-shell: command not found`. The image sets that directory on `PATH` with an `ENV` line in its own
+Dockerfile, which a non-login shell inherits and a login shell does not. The absolute path above is not affected
+either way.
 
 The shipped tests run from the host against the same running database:
 
@@ -328,7 +356,7 @@ the same check reports NOT EXECUTED for the same reason.
 - Neo4j Browser at <http://localhost:7474>, connect to `bolt://localhost:7687` with user `neo4j` and the password from
   `Code/.env`.
 - `MATCH (n) RETURN count(n)` returns 44,497, through the browser or through
-  `docker compose exec neo4j bash -lc 'cypher-shell -u neo4j -p "${NEO4J_AUTH#neo4j/}" "MATCH (n) RETURN count(n)"'`.
+  `docker compose exec neo4j /bin/bash -c '/var/lib/neo4j/bin/cypher-shell -u neo4j -p "${NEO4J_AUTH#neo4j/}" "MATCH (n) RETURN count(n)"'`.
 - `python3 scripts/kg_check.py --a warfarin --b ibuprofen` returns a row with its severity, effect, management and
   source, not `name_not_found`.
 - `docker compose ps` shows the database healthy and the loader exited 0.
@@ -361,6 +389,7 @@ docker compose run --rm loader
 | `MISMATCH nodes: expected 44497, got N`, or a load that stopped halfway | the volume holds a database from an earlier release, or a load that did not finish | `docker compose down -v` then `docker compose up -d` |
 | `up` stops with a bind error naming 7474 or 7687 | another Neo4j, or a second copy of this stack, holds the port | stop the other one, or change only the host side of the mapping in `docker-compose.yml` (for example `"127.0.0.1:7475:7474"`) and open 7475 |
 | `[loader] ... set: -: invalid option`, `$'\r': command not found`, `syntax error near unexpected token` | the script reached the container with CRLF line endings, so bash read `set -u` as `set -u\r` | the loader entrypoint strips the CRs, so this should not happen now; if it does, the checkout is older than `.gitattributes`: from the repository root run `git config core.autocrlf false`, `git rm --cached -r .`, `git reset --hard HEAD`, then `docker compose up -d --force-recreate` |
+| `bash: line 1: cypher-shell: command not found` from a `docker compose exec` line | the shell inside the container was started as a login shell (`bash -lc`), which sources `/etc/profile`; Debian's profile resets and exports `PATH`, so `/var/lib/neo4j/bin` is no longer on it | use the command in section 4, which calls `/var/lib/neo4j/bin/cypher-shell` by absolute path. Dropping `-l` also works, but the absolute path does not depend on `PATH` at all |
 | `docker compose` not found, or the file is rejected as having no `version` | Compose v1 | install Compose v2 and use `docker compose` |
 | `NEO4J_PASSWORD is not set. Set it in the environment; it is not accepted as a flag.` from the checker | the variable is exported in a shell that does not have it | `export NEO4J_PASSWORD=...` in the shell that runs the command; `.env` is compose's file, not the shell's |
 | `ModuleNotFoundError: No module named 'neo4j'` | the driver is not installed in the active interpreter | `pip install -r requirements.txt` in the active virtual environment |
@@ -374,7 +403,10 @@ CRLF line endings. The database came up healthy, the loader printed `[loader] PA
 `MANIFEST.counts`. That run is the evidence for three things this section used to list as assumed:
 
 - `neo4j:4.4.28` carries `/bin/bash`, `cypher-shell` and `tr` on `PATH`, which the loader entrypoint and the healthcheck
-  assume. All three come from the image, not from this repository.
+  assume. All three come from the image, not from this repository. The loader runs `/bin/bash -c` and the healthcheck
+  runs `/bin/sh -c`, neither of them a login shell, so the image's `PATH` reaches them and both worked in that run. A
+  login shell does not keep that `PATH` (section 4 says why), so every command in this README that starts a shell
+  inside the container names the binary by absolute path.
 - The CRLF strip in the entrypoint runs inside the container and produces a script bash accepts. The checkout it ran
   from still had CRLF line endings, so the strip is the layer that made that load work.
 - The compose file as committed resolves and starts: the `NEO4J_PASSWORD` interpolation, the relative mounts, the
@@ -391,6 +423,10 @@ One run, on one machine, by one person, on one platform. It clears nothing below
 - That the fulltext index `product_search` is ONLINE when the loader prints PASS. The load creates it and the count
   checks do not query it, so a product search run immediately after a load can return fewer rows than the search
   counts in this README until the index finishes populating.
+- That the `docker compose exec` command in section 4 runs as written. The earlier `bash -lc` form was run on that
+  Windows machine and failed with `cypher-shell: command not found`; the corrected form is read from the image's own
+  Dockerfile (the tarball is extracted to `/var/lib/neo4j`, and an `ENV PATH` line puts `/var/lib/neo4j/bin` on it) and
+  from the login-shell behaviour that failure showed, not from a run of that exact line.
 - That this works on Linux, on macOS, or with another Compose version. One Windows machine with Docker Desktop has run
   it, and nothing else.
 

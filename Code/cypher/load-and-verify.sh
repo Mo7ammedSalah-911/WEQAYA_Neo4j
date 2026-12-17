@@ -20,7 +20,7 @@ BASE="${KG_BASE:-/cypher}"
 LOADER="$BASE/neo4j_schema_and_load.cypher"
 COUNTS="${KG_COUNTS:-$BASE/../MANIFEST.counts}"
 
-CS="${CYPHER_SHELL:-cypher-shell}"   # in the container the binary is on PATH; a local run can point at one
+CS="${CYPHER_SHELL:-cypher-shell}"   # in the container the binary is on PATH, because this runs under a non-login bash; a local run can point at one
 q() { "$CS" -a "$URI" -u neo4j -p "$PASS" --format plain "$1" 2>/dev/null | tail -1 | tr -d '"'; }
 
 expect() {
