@@ -197,7 +197,7 @@ def main():
     # with write statements - Neo4j refuses a write after schema modification - so each schema statement gets
     # its own transaction and the rest are batched.
     totals = {}
-    schema_re = re.compile(r"^\s*(CREATE|DROP)\s+(INDEX|CONSTRAINT)", re.I)
+    schema_re = re.compile(r"^\s*(CREATE|DROP)\s+(?:(?:FULLTEXT|RANGE|TEXT|POINT|LOOKUP|VECTOR)\s+)?(INDEX|CONSTRAINT)\b", re.I)
     chunks, buf = [], []
     for s in body:
         if schema_re.match(s):
@@ -301,8 +301,12 @@ def main():
     # reader can check the proof against the archive instead of trusting the prose around it.
     data_dir = os.path.join(ROOT, "data", "neo4j_import")
     proof["proved_at"] = datetime.datetime.now().astimezone().isoformat(timespec="seconds")
-    proof["engine"] = ("Neo4j 4.4.28 Community, native install on this machine (Docker is not installed here; "
-                       "the compose path is reviewed statically only)")
+    version = http(args.uri, args.user, args.password, [
+        {"statement": "CALL dbms.components() YIELD versions, edition RETURN versions[0], edition"}
+    ])
+    if version.get("errors"):
+        raise SystemExit("could not read the server version for the proof: %s" % version["errors"])
+    proof["engine"] = "Neo4j %s %s" % tuple(version["results"][0]["data"][0]["row"])
     proof["import_dir_confirmed"] = os.environ.get("WEQAYA_IMPORT_DIR", data_dir)
     proof["input_files"] = 0
     proof["input_hashes"] = {}

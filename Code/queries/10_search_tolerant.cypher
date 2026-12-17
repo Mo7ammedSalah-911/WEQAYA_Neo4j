@@ -29,12 +29,14 @@ CALL {
   RETURN p, 'exact' AS match_kind, 0.0 AS score, qn AS matched_on
   UNION
   WITH qn
-  CALL db.index.fulltext.queryNodes('product_search', qn + '~1') YIELD node AS p, score
+  // Check for exact results once per input, before expanding the fulltext candidates.
+  WITH qn
   WHERE NOT EXISTS {
       MATCH (q:Product)
       WHERE toLower(coalesce(q.product_name_en, '')) CONTAINS qn
          OR coalesce(q.ar_norm, '') CONTAINS qn
          OR toLower(coalesce(q.active_ingredients, '')) CONTAINS qn }
+  CALL db.index.fulltext.queryNodes('product_search', qn + '~1') YIELD node AS p, score
   RETURN p, 'spelling_variant' AS match_kind, score, qn AS matched_on
 }
 RETURN p.medicine_id AS medicine_id,

@@ -40,8 +40,24 @@ CHECKS = [
 
 NOT_EXECUTED = [
     ('docker compose up on an empty database',
-     'docker is not installed on the machine this archive was built on, so the compose path is reviewed statically in audit/F9_COMPOSE_REVIEW.md. The same loader was run for real on a native Neo4j 4.4.28 Community with Java 11, which is the path README.md documents under "Manual load"'),
+     'this script does not start Docker. Use the quick start and loader logs to verify a fresh Compose run separately'),
 ]
+
+
+def connected_engine():
+    """Label the evidence with the server that answered, not a historical version."""
+    try:
+        from neo4j import GraphDatabase
+        password = os.environ.get('NEO4J_PASSWORD')
+        if password:
+            with GraphDatabase.driver(os.environ.get('NEO4J_URI', 'bolt://localhost:7687'),
+                                      auth=(os.environ.get('NEO4J_USER', 'neo4j'), password),
+                                      connection_timeout=5) as driver:
+                return driver.get_server_info().agent
+    except Exception:
+        # An offline check can still write its evidence. Bolt checks report connection errors themselves.
+        pass
+    return 'not established: no server version read over Bolt'
 
 
 def main():
@@ -69,14 +85,14 @@ def main():
 
     passed = sum(1 for r in results if r['passed'])
     record = {'checked_at': datetime.datetime.now().astimezone().isoformat(timespec='seconds'),
-              'engine': 'Neo4j 4.4.28 Community, native install on this machine (Java 11)',
+              'engine': connected_engine(),
               'checks': results,
               'not_executed': [{'check': n, 'reason': w} for n, w in NOT_EXECUTED],
               'summary': {'checks': len(results), 'passed': passed, 'failed': len(results) - passed,
                           'not_executed': len(NOT_EXECUTED)}}
     json.dump(record, open(os.path.join(ROOT, 'audit', 'VERIFICATION_RECORD.json'), 'w'), indent=1)
 
-    lines = ['# Phase 5 verification record', '',
+    lines = ['# Phase 5 verification record', '', 'Server: %s' % record['engine'], '',
              'Generated %s by `scripts/verify_release.py`. Every line is a shipped check run on the final candidate.'
              % record['checked_at'], '',
              '| check | result | artifact |', '|---|---|---|']

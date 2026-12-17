@@ -2,7 +2,7 @@
 
 ![status](https://img.shields.io/badge/status-experimental%20research-orange)
 ![not%20validated](https://img.shields.io/badge/clinical%20validation-none-red)
-![neo4j](https://img.shields.io/badge/Neo4j-4.4.28-008CC1)
+![neo4j](https://img.shields.io/badge/Neo4j-2026.11.0-008CC1)
 
 WEQAYA answers one question from a graph of Egyptian medicine labels, summaries of product characteristics and public
 monographs: **what does the record say about these medicines together?**
@@ -113,17 +113,35 @@ frames are the terminal output of the shipped code.
 
 ## Quick start on Docker
 
-`Code/docker-compose.yml` starts the project: two containers on the same `neo4j:4.4.28` image, and no Dockerfile in
+### Upgrading an existing 4.4 checkout
+
+The 2026.11.0 image serves the redesigned Browser. The graph is rebuilt from the committed CSVs into a separate volume. Edits made directly to an old database are not copied over.
+
+From your existing checkout’s `Code/` directory on `main`, check that the current Compose file still lists `neo4j:4.4.28`:
+
+```powershell
+docker compose config --images
+```
+
+If it does, the following stops and deletes the old 4.4 database, updates the checkout, pulls the new image and reloads the graph. **Use `down -v` only if you do not need anything in the old database.** To keep it, use `docker compose down` without `-v` instead. If the checkout already shows `neo4j:2026.11.0`, skip `down -v` and start from `docker compose pull`.
+
+```powershell
+docker compose down -v
+git pull --ff-only origin main
+docker compose pull
+docker compose up -d
+docker compose logs -f loader
+```
+
+Wait for `[loader] PASS` before using the graph. Open <http://localhost:7474/browser/> and connect to `bolt://localhost:7687` as `neo4j`, using your existing `Code/.env` password. A fresh install of 2026.11.0 cannot use the 4.4 volume as-is. If you need to retain that store, see Neo4j’s [migration guide](https://neo4j.com/docs/upgrade-migration-guide/current/version-2025-2026/) instead of deleting it.
+
+`Code/docker-compose.yml` starts the project: two containers on the same `neo4j:2026.11.0` image, and no Dockerfile in
 this repository. `neo4j` serves the database; `loader` waits until the database reports healthy, then runs
 `Code/cypher/load-and-verify.sh`, which creates the schema, loads every CSV and checks seven counts against
 `Code/MANIFEST.counts`. `docker compose up -d` is the whole procedure. Nothing is copied or loaded by hand, and there
 is no separate schema, constraint or index step, because the load file creates them itself.
 
-The compose file is still reviewed statically (`Code/audit/F9_COMPOSE_REVIEW.md`, 9 checks, 0 failed). The stack has
-been run once, though not on the machine that wrote this section: on Windows 10/11 with Docker Desktop and Compose v2,
-from a checkout that carried CRLF line endings. It came up, the loader printed `[loader] PASS: ...`, and all seven
-counts matched `MANIFEST.counts`. That is one run, on one machine, by one person. It is not a claim that the stack
-works on every platform, and [What has been run, and what has not](#what-has-been-run-and-what-has-not) still holds.
+The Compose file is reviewed statically in [the Compose review](Code/audit/F9_COMPOSE_REVIEW.md). The Windows Docker run recorded for 4.4 is historical; it does not verify this new image on Docker Desktop.
 
 ### What the compose file does
 
@@ -140,8 +158,7 @@ directory:
 | volume `kgdata` | `/data` | the database's own store |
 
 Both published ports are bound to loopback, so the database is not reachable from another machine: `127.0.0.1:7474`
-for HTTP and Neo4j Browser, `127.0.0.1:7687` for Bolt. The containers are named `weqaya_neo4j_r442` and
-`weqaya_loader_r442`.
+for HTTP and Neo4j Browser, `127.0.0.1:7687` for Bolt. Compose uses the project name `weqaya-neo4j-2026`; the new project gets its own `kgdata` volume.
 
 ### What you need
 
@@ -155,13 +172,13 @@ for HTTP and Neo4j Browser, `127.0.0.1:7687` for Bolt. The containers are named 
   which is why `load-and-verify.sh` reads the manifest with `awk`.
 - Git.
 
-The image is pinned to `neo4j:4.4.28`, a published tag with linux/amd64 and linux/arm64 builds.
+The image is pinned to `neo4j:2026.11.0`, a published tag with linux/amd64 and linux/arm64 builds.
 
 ### Environment variables
 
 | Variable | Read by | Default | What a safe value looks like |
 | --- | --- | --- | --- |
-| `NEO4J_PASSWORD` | both services in the compose file, every script and test | none: compose refuses to start | the password of the `neo4j` user; at least 8 characters, which is the minimum Neo4j 4.4 accepts at first start |
+| `NEO4J_PASSWORD` | both services in the compose file, every script and test | none: compose refuses to start | the password of the `neo4j` user; at least 8 characters, which is the minimum accepted at first start |
 | `NEO4J_URI` | `load-and-verify.sh` inside the loader container, and every host-side script | `bolt://neo4j:7687` in the container, `bolt://localhost:7687` on the host | leave both as they are; the compose file sets the first, the host default matches the published port |
 | `NEO4J_USER` | the host-side scripts and tests | `neo4j` | leave it |
 | `KG_BASE`, `KG_COUNTS`, `CYPHER_SHELL` | `load-and-verify.sh` only | `/cypher`, `/cypher/../MANIFEST.counts`, `cypher-shell` | not used under compose; they exist for the manual load below |
@@ -193,7 +210,7 @@ docker compose up -d
 
 What happens in that order:
 
-1. Compose pulls `neo4j:4.4.28` and starts the `neo4j` service with the import directory, the heap and the page cache
+1. Compose pulls `neo4j:2026.11.0` and starts the `neo4j` service with the import directory, the heap and the page cache
    set.
 2. Its healthcheck runs `cypher-shell ... 'RETURN 1'` every 10 seconds, up to 30 times, after a 20 second start period.
 3. The `loader` container starts once that healthcheck passes (`condition: service_healthy`). Its entrypoint copies
@@ -211,11 +228,11 @@ The loader is a one-shot container (`restart: "no"`). When it finishes, the data
 ### 3. Confirm the load
 
 ```bash
-docker compose ps
+docker compose ps -a
 docker compose logs loader
 ```
 
-`docker compose ps` shows `weqaya_neo4j_r442` as running and healthy, and `weqaya_loader_r442` as exited with code 0.
+`docker compose ps -a` should show `neo4j` as running and healthy and `loader` as exited with code 0.
 The loader log ends with:
 
 ```
@@ -395,7 +412,7 @@ docker compose run --rm loader
 | --- | --- | --- |
 | `NEO4J_PASSWORD is not set: copy .env.example to .env and set a password, or export NEO4J_PASSWORD`, and nothing starts | compose substitutes the variable before it starts anything, and it looks for `.env` beside the compose file | run from `Code/`, where `.env` sits, or pass `--env-file Code/.env` |
 | `[loader] FAIL: no MANIFEST.counts at /MANIFEST.counts` | the loader is reading a path that is not mounted, which happens when the compose file is resolved from a different project directory | run from `Code/` and let the relative mounts resolve there |
-| `[loader] FAIL: Neo4j never answered` | Bolt did not answer within 60 attempts of 3 seconds | `docker compose logs neo4j`; on a small or slow machine raise `mem_limit` and `NEO4J_dbms_memory_heap_max__size`, then `docker compose up -d` again |
+| `[loader] FAIL: Neo4j never answered` | Bolt did not answer within 60 attempts of 3 seconds | `docker compose logs neo4j`; on a small or slow machine raise `mem_limit` and `NEO4J_server_memory_heap_max__size`, then `docker compose up -d` again |
 | `MISMATCH nodes: expected 44497, got N`, or a load that stopped halfway | the volume holds a database from an earlier release, or a load that did not finish | `docker compose down -v` then `docker compose up -d` |
 | `up` stops with a bind error naming 7474 or 7687 | another Neo4j, or a second copy of this stack, holds the port | stop the other one, or change only the host side of the mapping in `docker-compose.yml` (for example `"127.0.0.1:7475:7474"`) and open 7475 |
 | `[loader] ... set: -: invalid option`, `$'\r': command not found`, `syntax error near unexpected token` | the script reached the container with CRLF line endings, so bash read `set -u` as `set -u\r` | the loader entrypoint strips the CRs, so this should not happen now; if it does, the checkout is older than `.gitattributes`: from the repository root run `git config core.autocrlf false`, `git rm --cached -r .`, `git reset --hard HEAD`, then `docker compose up -d --force-recreate` |
@@ -404,7 +421,7 @@ docker compose run --rm loader
 | `NEO4J_PASSWORD is not set. Set it in the environment; it is not accepted as a flag.` from the checker | the variable is exported in a shell that does not have it | `export NEO4J_PASSWORD=...` in the shell that runs the command; `.env` is compose's file, not the shell's |
 | `ModuleNotFoundError: No module named 'neo4j'` | the driver is not installed in the active interpreter | `pip install -r requirements.txt` in the active virtual environment |
 | every name comes back `name_not_found` | the checker is talking to a database that has nothing in it, or to another server | check `MATCH (n) RETURN count(n)` against 44,497, and check `NEO4J_URI` |
-| the database container restarts at start-up | the password is shorter than the 8 characters Neo4j 4.4 requires at first start | `docker compose logs neo4j`, then set a longer `NEO4J_PASSWORD` in `.env` and `docker compose down -v` before starting again |
+| the database container restarts at start-up | the password is shorter than the 8 characters Neo4j requires at first start | `docker compose logs neo4j`, then set a longer `NEO4J_PASSWORD` in `.env` and `docker compose down -v` before starting again |
 
 ## What is in the repository
 
@@ -453,7 +470,7 @@ Every row stays in the graph whether or not it carries a quotable sentence, and 
 products.csv ─┐
 ingredients.csv ─┤
 interactions.csv ─┤      ┌──────────────┐      ┌───────────────┐
-contraindications.csv ─┼────> │  load_kg      │ ───> │  Neo4j 4.4    │ ───> kg_check.py
+contraindications.csv ─┼────> │  load_kg      │ ───> │  Neo4j 2026   │ ───> kg_check.py
 class_rules.csv ─┤      │  (one Cypher  │      │  property     │      queries/user/*.cypher
 class_rule_requirements.csv ─┤      │   file, MERGE │      │  graph        │
 ingredient_class.csv ─┤      │   throughout) │      └───────────────┘
@@ -488,9 +505,13 @@ member of the list that satisfied each class, so a reader can see why it fired.
 
 ## What has been run, and what has not
 
-### What has been exercised
+### Checks on 2026.11.0
 
-The stack was run once, end to end, on Windows 10/11 with Docker Desktop and Compose v2, from a checkout that carried
+A fresh native Neo4j Community 2026.11.0 store running Cypher 5 accepted every statement from the shipped load file. All seven manifest counts matched, the `product_search` index was ONLINE, the query library passed 12/12 and the CLI check passed 40/40. `docker compose config --quiet` passed. That establishes the new engine and configuration, not an end-to-end Docker Desktop run.
+
+### Historical evidence from 4.4
+
+The 4.4 stack was run once, end to end, on Windows 10/11 with Docker Desktop and Compose v2, from a checkout that carried
 CRLF line endings. The database came up healthy, the loader printed `[loader] PASS: ...`, and all seven counts matched
 `MANIFEST.counts`. On the same machine and day, the query library was run from the host against that loaded graph:
 12 query files, 0 failed. That run is the evidence for three things this section used to list as assumed:
@@ -508,6 +529,8 @@ CRLF line endings. The database came up healthy, the loader printed `[loader] PA
 The manual load below was run and measured earlier, on a native Neo4j 4.4.28 Community with Java 11.
 
 ### What has not been verified
+
+The 2026.11.0 Docker Desktop run still needs to be confirmed. The details below describe the limits of the original 4.4 evidence.
 
 - How long a full load takes on a given machine. The run above completed, but no duration was recorded, and the load
   is the same 44,497 nodes and 104,319 relationships built from the CSVs wherever it runs.
@@ -546,13 +569,13 @@ The manual load below was run and measured earlier, on a native Neo4j 4.4.28 Com
 
 ## Manual load without Docker
 
-This is the path that was run and measured on a native Neo4j 4.4.28 Community with Java 11.
+Use Neo4j 2026.11.0 Community with Java 21 for a native run on this branch. In `neo4j.conf`, set `db.query.default_language=CYPHER_5` and set `server.directories.import` to the absolute path to `Code/data/neo4j_import`. Start with a fresh store, not the 4.4 store.
 
-Requirements: Python 3.10 or newer (`requirements.txt` pins the driver at `neo4j==6.4.1`, which needs 3.10), Neo4j 4.4
+Requirements: Python 3.10 or newer (`requirements.txt` pins the driver at `neo4j==6.4.1`, which needs 3.10), Neo4j 2026.11.0
 (Community is enough), and the CSVs in this folder.
 
 ```bash
-# 1. start Neo4j 4.4 on 127.0.0.1:7474 and 127.0.0.1:7687, and set the password this archive expects
+# 1. start Neo4j 2026.11.0 on 127.0.0.1:7474 and 127.0.0.1:7687, and set the password this archive expects
 #    (Quick start above is the same load, with the database in a container)
 export NEO4J_PASSWORD=WEQAYA26
 export NEO4J_URI=bolt://127.0.0.1:7687
