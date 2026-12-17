@@ -12,7 +12,7 @@ import datetime, json, os, subprocess, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 OUT = os.path.join(ROOT, 'audit', 'load_verification.json')
-CS = os.environ.get('CYPHER_SHELL', '/tmp/neo4j-community-4.4.28/bin/cypher-shell')
+CS = os.environ.get('CYPHER_SHELL', 'cypher-shell')
 URI = os.environ.get('NEO4J_URI', 'bolt://localhost:7687')
 PASS = os.environ['NEO4J_PASSWORD']
 
@@ -64,7 +64,7 @@ if os.path.exists(OUT):
 doc = {'counts': counts, 'relationship_types': dict(sorted(rel_types.items())),
        'label_counts': dict(sorted(label_counts.items())),
        'loaded_at': datetime.datetime.now().astimezone().isoformat(timespec='seconds'),
-       'engine': old.get('engine', 'Neo4j 4.4.28 Community, native install on this machine (Java 11)'),
+       'engine': q("CALL dbms.components() YIELD versions, edition RETURN 'Neo4j ' + versions[0] + ' ' + edition"),
        'checks': old.get('checks', []), 'caffeine_pairs': old.get('caffeine_pairs', {})}
 json.dump(doc, open(OUT, 'w', encoding='utf-8'), indent=1)
 open(OUT, 'a', encoding='utf-8').write('\n')

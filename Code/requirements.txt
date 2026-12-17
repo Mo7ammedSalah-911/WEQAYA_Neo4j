@@ -3,5 +3,5 @@
 #
 # Pinned to the exact version this build was tested with, not a lower bound:
 #   neo4j 6.4.1 on CPython 3.10.12 (Linux), against Neo4j 4.4.28 Community over bolt://localhost:7687
-# A different driver version is untested here. 6.4.1 requires Python >= 3.10.
+# The same driver major supports Neo4j 2026.x. 6.4.1 requires Python >= 3.10.
 neo4j==6.4.1

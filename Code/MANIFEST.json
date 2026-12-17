@@ -43,8 +43,8 @@
   },
   {
    "path": "README.md",
-   "sha256": "9b548cc6d181f1dd44d733ff75a6f813eb8cc2b37fdbebd95c9c48bfd1b82013",
-   "bytes": 21083
+   "sha256": "e148992af1d8a818ebbfb185217539bb352fe5412723da8005cc68c8b1d2e377",
+   "bytes": 21440
   },
   {
    "path": "REMAINING_WORK.md",
@@ -83,8 +83,8 @@
   },
   {
    "path": "audit/F9_COMPOSE_REVIEW.md",
-   "sha256": "6ac11600dba4a57c3fda53daa1a8938657373c939ea4721bf0741e33e6b8b322",
-   "bytes": 720
+   "sha256": "f25bcf64af8b7617f175ea41a11113ab3708dd4fd4cdcbaf8f7d53959934bdb6",
+   "bytes": 875
   },
   {
    "path": "audit/GAP_FILL_STATE.md",
@@ -318,13 +318,13 @@
   },
   {
    "path": "docker-compose.yml",
-   "sha256": "1a1f5ba0924cb8e1982b7eff9adad2930c6128547164c9cdf64e22161a791550",
-   "bytes": 4482
+   "sha256": "4734e448f6c37d6f81e54cbddfa74ca9ef190beb0e1f67b9f22aea35484755e1",
+   "bytes": 4436
   },
   {
    "path": "queries/01_counts.cypher",
-   "sha256": "108baa71e3d5d1f1f94f8a08a80de304ab9a21bb3b26187eb37cbdc7c8c100d7",
-   "bytes": 266
+   "sha256": "854d658ab7bdd99b2706a3a2e11f5d4cdebbecc837f4c3797c438022afc38c25",
+   "bytes": 271
   },
   {
    "path": "queries/02_q1_ingredient_conflicts.cypher",
@@ -368,8 +368,8 @@
   },
   {
    "path": "queries/10_search_tolerant.cypher",
-   "sha256": "859145c72056ca848c699a828e48f1235c740198fa710fa53635771e24821a08",
-   "bytes": 3154
+   "sha256": "3e1cdec51ab2d314d90b245e1c71a55ccc413350f3ebb022f6c713e4b511b22b",
+   "bytes": 3251
   },
   {
    "path": "queries/11_unreachable_absences.cypher",
@@ -468,7 +468,7 @@
   },
   {
    "path": "requirements.txt",
-   "sha256": "c9a55c48c38b852caf2ab4ddbf4d5fd81e7d875b1cd8c6bde76bb5cb47fa6782",
+   "sha256": "039b0edb26842f819b4bdc6db1ef2b7095b71102ffe1ea9af39e022d7dea73bf",
    "bytes": 492
   },
   {
@@ -478,8 +478,8 @@
   },
   {
    "path": "scripts/check_compose.py",
-   "sha256": "bda89f0896075ae6b401313f6293dfc7b4a54644e7f5129aff0dc214c23bced9",
-   "bytes": 2550
+   "sha256": "060375ecc3983378729bc098486837d163cd10ce94ad426b9ae036dc86123383",
+   "bytes": 3012
   },
   {
    "path": "scripts/check_near_duplicates.py",
@@ -508,8 +508,8 @@
   },
   {
    "path": "scripts/graph_counts.py",
-   "sha256": "3f4bfb0bf5ea3c2d7034a32c7703f903c4eda951185f50c0249551800a27f749",
-   "bytes": 3399
+   "sha256": "e2705c857feb5ebba1d359a99aa37f4cb7586177307297bfec46897e6ac5c7dc",
+   "bytes": 3379
   },
   {
    "path": "scripts/graph_digest.py",
@@ -548,8 +548,8 @@
   },
   {
    "path": "scripts/prove_idempotent.py",
-   "sha256": "a0fa3944f572bcc92cb9a0dbab4f625ca78e4e0e161897adf7bca387efc93ec5",
-   "bytes": 15791
+   "sha256": "a021123c2931b8343a25debac1033a4d9c9719ae468dcd126db0a454e37f4759",
+   "bytes": 16039
   },
   {
    "path": "scripts/scan_secrets.py",
@@ -568,8 +568,8 @@
   },
   {
    "path": "scripts/verify_release.py",
-   "sha256": "f0a3dcf711831600a24de4e9a8792d23b9e2d9f0931508b1275c4e1e97c5e8e3",
-   "bytes": 6443
+   "sha256": "6451b0eb63870ccbc4d4370dcb1acb263fd40d4638fce9f84e02e90d9fd8ee17",
+   "bytes": 7013
   },
   {
    "path": "scripts/verify_stage.py",

@@ -1,5 +1,7 @@
 # Egyptian Drug Interaction Knowledge Graph
 
+> On the `neo4j-2026` test branch, use Neo4j Community 2026.11.0 and a separate store. See the [root setup guide](../README.md#already-running-the-44-stack) before switching from 4.4. The old evidence in `audit/` still describes the engine on which it was collected.
+
 A knowledge graph of drug interactions and contraindications for 25,061 Egyptian product rows, of which
 15,116 carry an ingredient mapping and 15,101 are flagged as medicines. Built from national
 regulator labels and public monographs, with a ledger that says where every ingredient name stands.
@@ -131,7 +133,7 @@ neither tier runs when the first found something.
 `cypher/load-and-verify.sh` once the database reports healthy, and the script checks seven counts against
 `MANIFEST.counts`. `../README.md` has the commands, the ports and the failure modes.
 
-By hand, against a Neo4j 4.4 you started yourself:
+By hand, against Neo4j 2026.11.0 you started yourself (use the configuration in the [root guide](../README.md#manual-load-without-docker)):
 
 1. Point the server's import directory at `data/neo4j_import/`, or copy its CSVs into it. The load file uses bare
    `file:///` URLs, so the server resolves them inside its import directory.

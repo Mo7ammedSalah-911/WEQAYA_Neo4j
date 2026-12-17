@@ -28,10 +28,15 @@ def main():
     check(not re.search(r'NEO4J_AUTH:\s*"?neo4j/(?!\$\{)', text), 'no literal password in NEO4J_AUTH')
     check(all(p.startswith('127.0.0.1:') for p in re.findall(r'"([\d.]+:\d+:\d+)"', text)),
           'every published port is bound to 127.0.0.1')
-    check('image: neo4j:4.4.28' in text and 'image: neo4j:4.4' not in text.replace('neo4j:4.4.28', ''),
-          'the image is pinned to an exact version (4.4.28)')
+    images = re.findall(r'^\s+image:\s+(\S+)', text, flags=re.M)
+    check(images == ['neo4j:2026.11.0'] * 2,
+          'server and loader use the same pinned image (2026.11.0)')
+    check('name: weqaya-neo4j-2026' in text, 'the Compose project has its own store, separate from 4.4')
+    check('NEO4J_db_query_default__language: "CYPHER_5"' in text, 'the database defaults to Cypher 5')
     check('healthcheck:' in text and 'service_healthy' in text, 'a healthcheck exists and the loader waits for it')
-    check('mem_limit:' in text and 'NEO4J_dbms_memory_heap_max__size' in text, 'resource ceilings are stated')
+    check('mem_limit:' in text and all(f'NEO4J_server_memory_{setting}:' in text for setting in ('pagecache_size', 'heap_initial__size', 'heap_max__size')), 'resource ceilings are stated')
+    check('NEO4J_server_directories_import: "/import"' in text and './data/neo4j_import:/import:ro' in text,
+          'LOAD CSV uses the read-only import mount')
     check(':ro' in text, 'the mounts are read-only')
     check('NEO4J_PASSWORD=' in env, '.env.example states the local password the delivery is built with')
     check(':?' in text and not re.search(r'\$\{NEO4J_PASSWORD:?[-=]', text),

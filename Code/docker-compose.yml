@@ -11,22 +11,24 @@
 # .env file beside this file (copy .env.example and replace the placeholder). If it is missing, compose stops with the
 # message below instead of starting a database with a password everyone can read in this file.
 
+# Isolate the test branch's containers and volume from the 4.4 checkout. Stop the old stack to free its ports.
+name: weqaya-neo4j-2026
+
 services:
   neo4j:
-    image: neo4j:4.4.28
-    container_name: weqaya_neo4j_r442
+    image: neo4j:2026.11.0
     ports:
       - "127.0.0.1:7474:7474"   # HTTP / Neo4j Browser, bound to localhost only
       - "127.0.0.1:7687:7687"   # Bolt, bound to localhost only
     environment:
       NEO4J_AUTH: "neo4j/${NEO4J_PASSWORD:?NEO4J_PASSWORD is not set: copy .env.example to .env and set a password, or export NEO4J_PASSWORD}"
-      # Explicit configuration of the directory the load script reads from: it uses bare file:/// urls, which Neo4j
-      # resolves inside its import directory. The 4.4 image already points there by default, so this line states the
-      # arrangement rather than changing it - and it keeps the arrangement visible to anyone who moves the mount.
-      NEO4J_dbms_directories_import: "/import"
-      NEO4J_dbms_memory_pagecache_size: "512M"
-      NEO4J_dbms_memory_heap_initial__size: "512M"
-      NEO4J_dbms_memory_heap_max__size: "1G"
+      # file:/// URLs in LOAD CSV resolve inside this read-only mount.
+      NEO4J_server_directories_import: "/import"
+      NEO4J_server_memory_pagecache_size: "512M"
+      NEO4J_server_memory_heap_initial__size: "512M"
+      NEO4J_server_memory_heap_max__size: "1G"
+      # Keep the shipped Cypher queries on Cypher 5, even though new 2026 databases default to Cypher 25.
+      NEO4J_db_query_default__language: "CYPHER_5"
     # Resource settings are stated rather than left to the default: 512M page cache, 1G heap ceiling, and a 2G
     # container ceiling so the database cannot take the whole machine. A larger dataset needs the heap raised
     # before the page cache.
@@ -44,8 +46,7 @@ services:
       start_period: 20s
 
   loader:
-    image: neo4j:4.4.28
-    container_name: weqaya_loader_r442
+    image: neo4j:2026.11.0
     depends_on:
       neo4j:
         condition: service_healthy
