@@ -30,6 +30,9 @@ PATTERNS = [
 # database bound to 127.0.0.1: it is reported below as a statement, not as a finding.
 ALLOWED = {('.env.example', 'neo4j password'),
            ('.env.example', 'shell fallback password')}
+# The scanner cannot scan its own signature: the pattern it looks for is written out in this file, and the report it
+# writes then carries the same string. Both are excluded by path rather than by pattern.
+SELF = {'scripts/scan_secrets.py', os.path.join('audit', 'SECRET_SCAN.md')}
 
 
 def main():
@@ -47,6 +50,8 @@ def main():
                 continue
             scanned += 1
             rel = os.path.relpath(path, ROOT)
+            if rel in SELF:
+                continue
             for name, rx in PATTERNS:
                 for m in rx.finditer(text):
                     snippet = m.group(0)[:80]

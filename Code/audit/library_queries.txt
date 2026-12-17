@@ -1,15 +1,15 @@
 library queries against the loaded graph
 
-FAIL 01_counts.cypher                   rows=0     {neo4j_code: Neo.ClientError.Security.AuthenticationRateLimit} {message: The client has provided incorrect authentication details too many times in a row.} {gql
-FAIL 02_q1_ingredient_conflicts.cypher  rows=0     {neo4j_code: Neo.ClientError.Security.AuthenticationRateLimit} {message: The client has provided incorrect authentication details too many times in a row.} {gql
-FAIL 03_q2_basket.cypher                rows=0     {neo4j_code: Neo.ClientError.Security.AuthenticationRateLimit} {message: The client has provided incorrect authentication details too many times in a row.} {gql
-FAIL 04_q10_absence.cypher              rows=0     {neo4j_code: Neo.ClientError.Security.AuthenticationRateLimit} {message: The client has provided incorrect authentication details too many times in a row.} {gql
-FAIL 05_claim_rows_by_severity.cypher   rows=0     {neo4j_code: Neo.ClientError.Security.AuthenticationRateLimit} {message: The client has provided incorrect authentication details too many times in a row.} {gql
-FAIL 06_all_claim_rows.cypher           rows=0     {neo4j_code: Neo.ClientError.Security.AuthenticationRateLimit} {message: The client has provided incorrect authentication details too many times in a row.} {gql
-FAIL 07_search_bare_fragment.cypher     rows=0     {neo4j_code: Neo.ClientError.Security.AuthenticationRateLimit} {message: The client has provided incorrect authentication details too many times in a row.} {gql
-FAIL 08_figure_neighbourhood.cypher     rows=0     {neo4j_code: Neo.ClientError.Security.AuthenticationRateLimit} {message: The client has provided incorrect authentication details too many times in a row.} {gql
-FAIL 09_ingredient_arabic.cypher        rows=0     {neo4j_code: Neo.ClientError.Security.AuthenticationRateLimit} {message: The client has provided incorrect authentication details too many times in a row.} {gql
-FAIL 10_search_tolerant.cypher          rows=0     {neo4j_code: Neo.ClientError.Security.AuthenticationRateLimit} {message: The client has provided incorrect authentication details too many times in a row.} {gql
-FAIL 11_unreachable_absences.cypher     rows=0     {neo4j_code: Neo.ClientError.Security.AuthenticationRateLimit} {message: The client has provided incorrect authentication details too many times in a row.} {gql
+PASS 01_counts.cypher                   rows=4     at least 10 rows: the graph counts
+PASS 02_q1_ingredient_conflicts.cypher  rows=198   rows for warfarin
+PASS 03_q2_basket.cypher                rows=1     rows for the basket
+PASS 04_q10_absence.cypher              rows=1     documented absences
+PASS 05_claim_rows_by_severity.cypher   rows=6     rows: the graph by row type and severity
+PASS 06_all_claim_rows.cypher           rows=10080 rows: every claim row with its source
+PASS 07_search_bare_fragment.cypher     rows=50    rows for the fragment
+PASS 08_figure_neighbourhood.cypher     rows=12    the neighbourhood used in the module document
+PASS 09_ingredient_arabic.cypher        rows=1     one explicit message row, never empty
+PASS 10_search_tolerant.cypher          rows=25    labelled spelling variants
+PASS 11_unreachable_absences.cypher     rows=62    the composite absence records
 
-11 queries, 11 failed
+11 queries, 0 failed

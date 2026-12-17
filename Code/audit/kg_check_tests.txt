@@ -1,4 +1,4 @@
-kg_check suite: 31 cases, 4 failed
+kg_check suite: 36 cases, 0 failed
 
 PASS warfarin + ibuprofen -> found                              POSITIVE: a direct row, reported with its severity, effect, management and source
 PASS warfarin + ibuprofen answer keys                           only the documented fields
@@ -21,15 +21,18 @@ PASS levetiracetam + warfarin answer keys                       only the documen
 PASS warfarin + notadrug -> name_not_found                      NEGATIVE: one name is not in the graph
 PASS warfarin + notadrug answer keys                            only the documented fields
 PASS warfarin + notadrug lists the unresolved name              a name that is not in the graph is named back
-FAIL notadrug + alsonotadrug                                    exit 1: horized due to authentication failure.} {gql_status: 50N42} {gql_status_description: error: general processing exception - unexpected error. The client is unauthorized due to authentication failure.}
-
-FAIL sildenafil + isosorbide dinitrate                          exit 1: horized due to authentication failure.} {gql_status: 50N42} {gql_status_description: error: general processing exception - unexpected error. The client is unauthorized due to authentication failure.}
-
+PASS notadrug + alsonotadrug -> name_not_found                  NEGATIVE: neither name is in the graph
+PASS notadrug + alsonotadrug answer keys                        only the documented fields
+PASS notadrug + alsonotadrug lists the unresolved name          a name that is not in the graph is named back
+PASS sildenafil + isosorbide dinitrate -> found                 POSITIVE: a row that reaches a salt through the alias map
+PASS sildenafil + isosorbide dinitrate answer keys              only the documented fields
+PASS sildenafil + isosorbide dinitrate has a source             every found answer names its source
+PASS sildenafil + isosorbide dinitrate has an effect and management the cited document supplies both
 PASS no internal label in the output of --a warfarin            clean
 PASS no internal label in the output of --a sildenafil          clean
 PASS no internal label in the output of --basket warfarin       clean
 PASS no internal label in the output of --coverage warfarin     clean
 PASS no internal label in the output of --product conaz         clean
 PASS no internal label in the output of --a warfarin            clean
-FAIL a basket returns one answer per pair and the combination lane 
-FAIL coverage uses only its documented values                   
+PASS a basket returns one answer per pair and the combination lane 
+PASS coverage uses only its documented values                   

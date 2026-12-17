@@ -1,0 +1,202 @@
+{
+ "revision": "R442",
+ "engine": "Neo4j 4.4.28 Community, native install, Java 11.0.30",
+ "checks": [
+  {
+   "check": "F3 data audit",
+   "command": "scripts/audit_csv.py",
+   "exit_code": 0,
+   "passed": true,
+   "artifact": "audit/audit_csv_output.csv",
+   "started_at": "2026-12-17T13:07:43+02:00",
+   "finished_at": "2026-12-17T13:07:43+02:00",
+   "last_lines": [
+    "PASS claim-row coverage           tables vs all_claim_rows 0 rows with no claim row",
+    "INFO counts                       tables                 interactions=6828 contraindications=3252 claim_rows=10080 members=13671 products=15116 product_ingredient=53033 ingredients=2789 sources=2485 conditions=956",
+    "wrote /tmp/r442/Code/audit/audit_csv_output.csv (23 checks, 0 failed)"
+   ]
+  },
+  {
+   "check": "F3 document drift gate",
+   "command": "scripts/make_docs.py --check --check-paths --gate",
+   "exit_code": 0,
+   "passed": true,
+   "artifact": "README.md",
+   "started_at": "2026-12-17T13:07:43+02:00",
+   "finished_at": "2026-12-17T13:07:44+02:00",
+   "last_lines": [
+    "README state table: 26 lines, 0 mismatches",
+    "README file references: 11 checked, 0 missing",
+    "COVERAGE.md is up to date with the data"
+   ]
+  },
+  {
+   "check": "F1 inventory",
+   "command": "scripts/f1_inventory.py",
+   "exit_code": 0,
+   "passed": true,
+   "artifact": "audit/F1_INVENTORY.md",
+   "started_at": "2026-12-17T13:07:44+02:00",
+   "finished_at": "2026-12-17T13:07:44+02:00",
+   "last_lines": [
+    "|---|---|---|",
+    "| `products_full.csv` | 25061 | 19 |",
+    "wrote audit/F1_INVENTORY.md"
+   ]
+  },
+  {
+   "check": "F1 table assertions",
+   "command": "scripts/f1_assertions.py",
+   "exit_code": 0,
+   "passed": true,
+   "artifact": "audit/F1_ASSERTIONS.txt",
+   "started_at": "2026-12-17T13:07:44+02:00",
+   "finished_at": "2026-12-17T13:07:45+02:00",
+   "last_lines": [
+    "PASS the caffeine rows that name caffeine as the drug are members, not food members 0 ",
+    "counts:  interactions=6828 members=13671 contraindications=3252 claim_rows=10080 sources=2485 ingredients=2789 alias_rows=391",
+    "11 checks, 0 failed"
+   ]
+  },
+  {
+   "check": "F5 near-duplicate check",
+   "command": "scripts/check_near_duplicates.py",
+   "exit_code": 0,
+   "passed": true,
+   "artifact": "audit/near_duplicate_check.txt",
+   "started_at": "2026-12-17T13:07:45+02:00",
+   "finished_at": "2026-12-17T13:07:45+02:00",
+   "last_lines": [
+    "OK   omega 3 | omega-3                                          alias        interaction rows: none",
+    "5 pairs differing only by punctuation or spacing, 0 unrecorded",
+    "A pair with no interaction row improves product search and ingredient lookup only; it does not change interaction reach, and that is measured above rather than assumed."
+   ]
+  },
+  {
+   "check": "F6 superseded fixture",
+   "command": "queries/tests/test_superseded_fixture.py",
+   "exit_code": 0,
+   "passed": true,
+   "artifact": "audit/superseded_fixture.txt",
+   "started_at": "2026-12-17T13:07:56+02:00",
+   "finished_at": "2026-12-17T13:07:57+02:00",
+   "last_lines": [
+    "PASS include_superseded shows both rows (['TEST-F6-A', 'TEST-F6-B'])",
+    "PASS the fixture is removed afterwards (0 nodes left)",
+    "3 checks, 0 failed"
+   ]
+  },
+  {
+   "check": "F9 static compose review",
+   "command": "scripts/check_compose.py",
+   "exit_code": 0,
+   "passed": true,
+   "artifact": "audit/F9_COMPOSE_REVIEW.md",
+   "started_at": "2026-12-17T13:07:57+02:00",
+   "finished_at": "2026-12-17T13:07:57+02:00",
+   "last_lines": [
+    "9 checks, 0 failed",
+    "NOT EXECUTED: docker is not installed on the build machine, so this is a static review. The container",
+    "run itself still has to happen on a machine with Docker; nothing here claims it passed."
+   ]
+  },
+  {
+   "check": "Phase 4 query library counts",
+   "command": "queries/tests/run_query_tests.sh",
+   "exit_code": 0,
+   "passed": true,
+   "artifact": "queries/tests/expected_counts.json",
+   "started_at": "2026-12-17T13:08:05+02:00",
+   "finished_at": "2026-12-17T13:08:37+02:00",
+   "last_lines": [
+    "11_unreachable_absences.cypher     rows=62     ok",
+    "_disclaimer.cypher                 rows=1      ok",
+    "12 queries, 0 failed"
+   ]
+  },
+  {
+   "check": "F10/F11 CLI and search tests",
+   "command": "queries/tests/test_kg_check.py",
+   "exit_code": 0,
+   "passed": true,
+   "artifact": "audit/kg_check_tests.txt",
+   "started_at": "2026-12-17T13:08:37+02:00",
+   "finished_at": "2026-12-17T13:08:51+02:00",
+   "last_lines": [
+    "PASS no internal label in the output of --a warfarin            clean",
+    "PASS a basket returns one answer per pair and the combination lane ",
+    "PASS coverage uses only its documented values"
+   ]
+  },
+  {
+   "check": "Phase 6 secret scan",
+   "command": "scripts/scan_secrets.py",
+   "exit_code": 0,
+   "passed": true,
+   "artifact": "audit/SECRET_SCAN.md",
+   "started_at": "2026-12-17T13:08:55+02:00",
+   "finished_at": "2026-12-17T13:08:58+02:00",
+   "last_lines": [
+    "No secrets, keys, tokens or personal email addresses found in the shipped text files.",
+    "Every script reads the password from NEO4J_PASSWORD. No script carries a default for it: the `${VAR:-literal}` pattern above is checked on every run so that one cannot come back.",
+    "The compose file requires the variable and stops with a message when it is missing."
+   ]
+  },
+  {
+   "check": "F11 search safety",
+   "command": "queries/tests/test_search_safety.py",
+   "exit_code": 0,
+   "passed": true,
+   "artifact": "audit/search_safety_tests.txt",
+   "started_at": "2026-12-17T13:08:58+02:00",
+   "finished_at": "2026-12-17T13:09:29+02:00",
+   "last_lines": [
+    "PASS Arabic lookup status says why there is no match ('no_arabic_ingredient_names_loaded')",
+    "PASS Arabic message says nothing was transliterated and that this is not an absence",
+    "7 checks, 0 failed"
+   ]
+  },
+  {
+   "check": "Phase 4 library queries",
+   "command": "queries/tests/test_library_queries.py",
+   "exit_code": 0,
+   "passed": true,
+   "artifact": "audit/library_queries.txt",
+   "started_at": "2026-12-17T13:09:29+02:00",
+   "finished_at": "2026-12-17T13:10:00+02:00",
+   "last_lines": [
+    "PASS 10_search_tolerant.cypher          rows=25    labelled spelling variants",
+    "PASS 11_unreachable_absences.cypher     rows=62    the composite absence records",
+    "11 queries, 0 failed"
+   ]
+  },
+  {
+   "check": "Phase 3(c) coverage measurement",
+   "command": "scripts/must_have_coverage.py",
+   "exit_code": 0,
+   "passed": true,
+   "artifact": "audit/MUST_HAVE_COVERAGE.md",
+   "started_at": "2026-12-17T13:10:00+02:00",
+   "finished_at": "2026-12-17T13:10:00+02:00",
+   "last_lines": [
+    "  qt_prolongation          found  4  none_recorded  4",
+    "  serotonergic             found  7  none_recorded  1",
+    "  statin_cyp3a4            found 10  none_recorded  0"
+   ]
+  }
+ ],
+ "finalised_at": "2026-12-17T13:10:01+02:00",
+ "commit": "9f9ee21",
+ "summary": {
+  "checks": 13,
+  "passed": 13,
+  "failed": 0,
+  "not_executed": 1
+ },
+ "not_executed": [
+  {
+   "check": "docker compose up on an empty database",
+   "reason": "docker is not installed on the machine this archive was built on, so the compose path is reviewed statically in audit/F9_COMPOSE_REVIEW.md. The same loader was run for real on a native Neo4j 4.4.28 Community with Java 11, which is the path README.md documents under \"Manual load\""
+  }
+ ]
+}
