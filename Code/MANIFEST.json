@@ -113,12 +113,12 @@
   },
   {
    "path": "audit/VERIFICATION_RECORD.json",
-   "sha256": "19bbfe2fb2a8bf800d65e2b2a38e9a3f9d23f79814805108934da229193d35d3",
+   "sha256": "178487b1d7c0e00d966084f06a5d12bbcf974d430c05f8f42fe5f1f6f5f529dc",
    "bytes": 7994
   },
   {
    "path": "audit/VERIFICATION_RECORD.md",
-   "sha256": "cd8ac38c34b40a4717eb102efdbd25300a18696e51630ecbe2d2dee278915726",
+   "sha256": "e647fbe35cc29753c3da08639e322a18f4fd379c89fe7b7c9a26742222cbde84",
    "bytes": 2064
   },
   {
