@@ -87,7 +87,7 @@ def counts():
         ('Product rows not confirmed as medicine',
          f"{med.get('no', 0) + med.get('unclear', 0):,} ({med.get('no', 0):,} flagged no, {med.get('unclear', 0)} unclear)",
          'products_full.csv'),
-        ('Products with an ingredient mapping', f"{len(pr):,}", 'products.csv'),
+        ('Product rows in the mapping file', f"{len(pr):,}", 'products.csv: the rows that carry a mapped ingredient, not the full register'),
         ('Product-ingredient rows', f"{len(pi):,}", 'product_ingredient.csv'),
         ('Ingredient names', f"{len(ing):,} ({is_ing.get('true', 0):,} substances, {is_ing.get('false', 0)} placeholders)",
          'ingredients.csv'),

@@ -2,7 +2,7 @@
  "archive": "WEQAYA Part 07 delivery folders",
  "revision": "R442",
  "generated": "2026-12-17",
- "file_count": 101,
+ "file_count": 102,
  "note": "This manifest describes exactly the files that ship inside Code/. It does not cover Documents/ or the landing README.md and GITHUB_READY.md that sit beside Code/ at the delivery root, and it does not list itself.",
  "counts": {
   "claim_rows": 10080,
@@ -33,8 +33,8 @@
   },
   {
    "path": "CONTRIBUTING.md",
-   "sha256": "ddd44c0a431f8a9b317c07af854d3adc958bb9914642854898716b24e1cec956",
-   "bytes": 1558
+   "sha256": "368dc68e26cf2f6df849fa6e72646607cc30a89e9a98f25010fa5137296aa06b",
+   "bytes": 1602
   },
   {
    "path": "COVERAGE.md",
@@ -48,13 +48,13 @@
   },
   {
    "path": "README.md",
-   "sha256": "40085098ab422369b6bf67f7cfd396d12785b80dde74f6c2970b3fb888b113ad",
-   "bytes": 15616
+   "sha256": "5902157ac8ac02019dc13134f5fbdf16b4b23616ca08066e0be1674945d75444",
+   "bytes": 18044
   },
   {
    "path": "REMAINING_WORK.md",
-   "sha256": "49c7398d2fdd6eeb9b0a424324c77ef281c97da81e8dfffab2fc4342586094d7",
-   "bytes": 3039
+   "sha256": "9d3b4543111afa4bcd3f2e7e8a722bdd96a4283a02b64de83b45fd53647b5aae",
+   "bytes": 3018
   },
   {
    "path": "SEARCH_PROOFS.json",
@@ -83,7 +83,7 @@
   },
   {
    "path": "audit/F1_INVENTORY.md",
-   "sha256": "a0ac1f74cec11aaaf0dc269087cb25845ecdb68b0e0e6e9fc7501d263857b289",
+   "sha256": "e0dcc031ce2a6ad1a9983629d9922e53b31b25cf4c64fb9ba1895f559e3fd599",
    "bytes": 1670
   },
   {
@@ -103,18 +103,18 @@
   },
   {
    "path": "audit/SECRET_SCAN.md",
-   "sha256": "19ad103783535bfeff8213ca387ef8d87aa9310d684f28319339acb0133074c8",
+   "sha256": "89c8f371bfd11e0de2116459c41bba9d435f95194fed9b05d0f6393e17e9972e",
    "bytes": 403
   },
   {
    "path": "audit/VERIFICATION_RECORD.json",
-   "sha256": "a45f18adf0a4858fecb6352e118ded83cdcd9bcdf5a798e1352a730e4ee9e07f",
-   "bytes": 7405
+   "sha256": "71d157ac193d977d64b3dd0213e2dd2a24166304f6cea722682789a4daf40509",
+   "bytes": 6162
   },
   {
    "path": "audit/VERIFICATION_RECORD.md",
-   "sha256": "41b2aa4b148d215f25c0d6df28a3428512f86703721741f9fb5e4bffb5557d6a",
-   "bytes": 1964
+   "sha256": "3f0b3aa8badce86cc291a82a897b6835811916e0e67d89a73c16638143fbb099",
+   "bytes": 1414
   },
   {
    "path": "audit/audit_csv_output.csv",
@@ -138,7 +138,7 @@
   },
   {
    "path": "audit/load_verification.json",
-   "sha256": "490488f9c2f3fe8d0c61fff21a5ce4a1a897c80bc4413f00f8009a9313a6c59f",
+   "sha256": "42e7cf782b246bf8e7c65e8384afb532186e209068025453837809bfbeaeb63e",
    "bytes": 1758
   },
   {
@@ -163,8 +163,8 @@
   },
   {
    "path": "cypher/neo4j_schema_and_load.cypher",
-   "sha256": "9c42b5fe43800be51d89964a17c0958263a7f02a1186e89ab0536f44a5d278b0",
-   "bytes": 86138
+   "sha256": "ad93bd887eb2e11af0db009d5ec326265e992cb3c629d2d43571fac8af591657",
+   "bytes": 86006
   },
   {
    "path": "data/neo4j_import/alias_map.csv",
@@ -407,6 +407,11 @@
    "bytes": 3236
   },
   {
+   "path": "queries/user/check_list_classes.cypher",
+   "sha256": "722479935cc422dc862cd6e4a1a081a222722850b4981c665030e36ab820212f",
+   "bytes": 2497
+  },
+  {
    "path": "queries/user/check_pair.cypher",
    "sha256": "b905d83fccb191b3e2e4cb660e59ff370c8376529eec40c9ceeb656e0ce9407f",
    "bytes": 4826
@@ -478,13 +483,13 @@
   },
   {
    "path": "scripts/kg_check.py",
-   "sha256": "5924d4df210b3491aac9010b2c29fda00d76f70c16469099a2ad22162f1c9ffb",
-   "bytes": 19197
+   "sha256": "98bc2eda58d35ba936fc033af485c11b2a75cb5dbe8811922e805ea780f55024",
+   "bytes": 24377
   },
   {
    "path": "scripts/make_docs.py",
-   "sha256": "277cfdddfd7e361bf8fc6e453de60c4c6f270c5ec87946093472700e3708aebe",
-   "bytes": 17635
+   "sha256": "5a3f2300ecb9b558829ed7820d7686ed368adb9af058a3eac2be36a1703ada32",
+   "bytes": 17696
   },
   {
    "path": "scripts/make_manifest.py",

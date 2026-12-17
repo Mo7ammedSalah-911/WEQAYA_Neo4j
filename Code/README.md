@@ -16,7 +16,7 @@ differs from the data, so a stale figure cannot survive a check run.
 | Product rows in the delivered file | 25,061 |
 | Product rows flagged as medicines | 15,101 |
 | Product rows not confirmed as medicine | 9,960 (9,924 flagged no, 36 unclear) |
-| Products with an ingredient mapping | 15,116 |
+| Product rows in the mapping file | 15,116 |
 | Product-ingredient rows | 53,033 |
 | Ingredient names | 2,789 (2,784 substances, 5 placeholders) |
 | Names the graph holds interaction or condition rows for | 1,639 |
@@ -111,6 +111,40 @@ food or drink member, in which case that signal is returned in `food_signals` wi
 | Moderate | a class sentence or a conditional caution |
 | Minor | the label grades nothing and asks for no action |
 
+
+## The whole-list evaluation
+
+A prescription is a list, and a list is not a set of pairs. Three medicines can each be acceptable with each other
+and still add up to a risk that no pair states, so the checker evaluates a list in three lanes and never derives one
+lane from another:
+
+| Lane | Source in the archive | Returns |
+| --- | --- | --- |
+| Conflicting pairs | `INTERACTS_WITH` rows between the ingredients of the list | every pair with a row, each with severity, effect, management and source |
+| Named combinations | interaction rows of arity 3 or more whose members are all present | the combination record itself, never a triple built from pairs |
+| Cumulative class rules | `data/neo4j_import/class_rules.csv` + `data/neo4j_import/class_rule_requirements.csv` + `data/neo4j_import/ingredient_class.csv` | every rule whose required classes the list satisfies, at or above its `min_count`, with the member that satisfied each class |
+
+```bash
+python3 scripts/kg_check.py --list lisinopril hydrochlorothiazide ibuprofen
+python3 scripts/kg_check.py --current lisinopril hydrochlorothiazide --add ibuprofen
+python3 scripts/kg_check.py --json --list ondansetron amiodarone sotalol
+```
+
+`--current ... --add ...` evaluates the list before and after the addition and marks what appears only because of it
+(`NEW`), in all three lanes.
+
+Each lane answers with the product's own three outcomes: `found`, `none_recorded`, `name_not_found`. `none_recorded`
+means the archive holds no row for that question. It is never a statement that the medicines are safe.
+
+The cumulative lane reads the 228 rules in `data/neo4j_import/class_rules.csv` (4 Contraindicated, 75 Major, 138 Moderate, 11 Minor),
+each with its own sources. Five of them need three or more medicines at once and can never be reached by a pair
+check: `R08` triple whammy, `R10` CNS depressant triple, `R18` multiple QT-prolonging agents, `R19` multiple
+serotonergic agents, `R379` hyperkalaemia triple. The rest need two.
+
+**Adding a rule** is data, not code: one row in `data/neo4j_import/class_rules.csv` with its `source_ids` (a rule with no document is
+not loaded), one row per class in `data/neo4j_import/class_rule_requirements.csv` with its `min_count`, and the classifications in
+`data/neo4j_import/ingredient_class.csv` with `derived_from`. Reload; the validation queries fail loudly if a rule has no source or a
+requirement names a class that does not exist.
 
 ## The query library
 

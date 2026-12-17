@@ -156,6 +156,45 @@ def ask_pair(typed_a, typed_b, uri, user, password, routes=None):
     return out
 
 
+def list_classes(names, uri, user, password):
+    """The cumulative lane: every class rule whose required classes this list satisfies, with its source."""
+    driver, sess = session(uri, user, password)
+    try:
+        rec = sess.execute_read(lambda tx: tx.run(load_query('check_list_classes.cypher'), names=list(names)).single())
+    finally:
+        driver.close()
+    if rec is None:
+        return {'rules': [], 'rule_count': 0, 'class_status': 'none_recorded'}
+    return {k: jsonable(v) for k, v in rec.items()}
+
+
+def evaluate_list(names, uri, user, password, routes=None):
+    """One whole list, evaluated in the three lanes the archive can support.
+
+    Each lane answers with the product's own three outcomes: found, none_recorded, name_not_found.
+    No lane is derived from another, and a lane that finds nothing says so instead of concluding safety.
+    """
+    names = [n.strip() for n in names if n and n.strip()]
+    basket = ask_basket(names, uri, user, password)
+    pairs = basket['pairs']
+    found_pairs = [p for p in pairs if p.get('result_status') == 'found']
+    unresolved = [p for p in pairs if p.get('result_status') == 'name_not_found']
+    canonical = sorted({p['name_a'] for p in pairs if p.get('name_a')} | {p['name_b'] for p in pairs if p.get('name_b')})
+    cumulative = list_classes(canonical, uri, user, password)
+    combo = basket['combinations']
+    return {
+        'list': names,
+        'size': len(names),
+        'pairs_checked': len(pairs),
+        'conflicting_pairs': found_pairs,
+        'named_combinations': combo,
+        'named_combination_status': combo.get('combination_status'),
+        'cumulative': cumulative,
+        'unresolved': unresolved,
+        'disclaimer': DISCLAIMER,
+    }
+
+
 def ask_basket(names, uri, user, password):
     pairs = []
     for i in range(len(names)):
@@ -242,6 +281,7 @@ def main():
     ap.add_argument('--a', help='first name (with --b): an ingredient, a salt, or a product name')
     ap.add_argument('--b', help='second name (with --a)')
     ap.add_argument('--basket', nargs='+', help='two or more names; every pair is checked and combinations are listed')
+    ap.add_argument('--list', nargs='+', help='a whole medication list: pairs, named combinations and cumulative class rules')
     ap.add_argument('--coverage', nargs='+', help='what the graph records about one or more names')
     ap.add_argument('--product', help='products matching a name fragment, with availability and mapping flags')
     ap.add_argument('--products', nargs='+', help='medicine ids or names; each is resolved, then every ingredient pair is checked')
@@ -285,17 +325,29 @@ def main():
     if args.current or args.add:
         if not (args.current and args.add):
             raise SystemExit('give --current with the existing medicines and --add with the proposed one')
-        before = ask_basket(args.current, args.uri, args.user, password) if len(args.current) > 1 else {'pairs': []}
-        after = ask_basket(list(args.current) + [args.add], args.uri, args.user, password)
-        seen = {tuple(sorted((p['asked_a'].lower(), p['asked_b'].lower()))) for p in before['pairs']}
+        empty = {'conflicting_pairs': [], 'named_combinations': {}, 'cumulative': {'rules': []}}
+        before = evaluate_list(args.current, args.uri, args.user, password) if len(args.current) > 1 else empty
+        after = evaluate_list(list(args.current) + [args.add], args.uri, args.user, password)
+
+        def pair_key(p):
+            return tuple(sorted(((p.get('name_a') or p['asked_a']).lower(), (p.get('name_b') or p['asked_b']).lower())))
+
+        seen = {pair_key(p) for p in before['conflicting_pairs']}
         added, already = [], []
-        for p in after['pairs']:
-            key = tuple(sorted((p['asked_a'].lower(), p['asked_b'].lower())))
-            (already if key in seen else added).append(p)
+        for p in after['conflicting_pairs']:
+            (already if pair_key(p) in seen else added).append(p)
+        before_rules = {r['rule_id'] for r in (before.get('cumulative') or {}).get('rules') or []}
+        new_rules = [r for r in (after.get('cumulative') or {}).get('rules') or [] if r['rule_id'] not in before_rules]
+        before_combos = {c.get('interaction_id') for c in (before.get('named_combinations') or {}).get('combinations') or []}
+        new_combos = [c for c in (after.get('named_combinations') or {}).get('combinations') or []
+                      if c.get('interaction_id') not in before_combos]
         if args.json:
             print(json.dumps({'current_list': args.current, 'proposed_addition': args.add,
                               'existing_pairs': already, 'new_pairs': added,
-                              'combinations': after['combinations'], 'disclaimer': DISCLAIMER},
+                              'named_combinations': after['named_combinations'],
+                              'new_named_combinations': new_combos,
+                              'cumulative': after['cumulative'], 'new_class_rules': new_rules,
+                              'disclaimer': DISCLAIMER},
                              indent=1, ensure_ascii=False))
             return 0
         print('current list: %s' % ', '.join(args.current))
@@ -313,8 +365,20 @@ def main():
                 for line in render_pair(p, indent='    ')[1:]:
                     print(line)
         print('')
-        for line in render_combination(after['combinations']):
-            print(line)
+        print('named combinations: %s' % after.get('named_combination_status'))
+        for c in new_combos:
+            print('  appears only with the addition: %s %s' % (c.get('interaction_id'), ', '.join(c.get('members') or [])))
+        for line in render_combination(after['named_combinations']):
+            print('  ' + line)
+        print('')
+        print('cumulative class rules: %d satisfied, %d only with the addition' % (
+            len((after.get('cumulative') or {}).get('rules') or []), len(new_rules)))
+        for r in new_rules:
+            print('  NEW  %s  %s  [%s]' % (r['rule_id'], r['name'], r['severity']))
+            for req in r['required']:
+                print('      %s (needs %s): %s' % (req['class'], req['needed'], ', '.join(req['members'])))
+            for src in (r['sources'] or [])[:2]:
+                print('      source: %s' % (src.get('url') or src.get('name')))
         print('Read-only comparison of two lists. Nothing is stored and nothing is recommended.')
         return 0
 
@@ -361,6 +425,40 @@ def main():
                     print('  ' + line)
             if e.get('note'):
                 print('    ' + e['note'])
+        return 0
+
+    if args.list:
+        if len(args.list) < 2:
+            raise SystemExit('--list needs at least two names')
+        res = evaluate_list(args.list, args.uri, args.user, password)
+        if args.json:
+            print(json.dumps(res, indent=1, ensure_ascii=False))
+            return 0
+        print('list of %d: %d pairs checked' % (res['size'], res['pairs_checked']))
+        print('')
+        print('1) conflicting pairs: %d found' % len(res['conflicting_pairs']))
+        for p in res['conflicting_pairs']:
+            for line in render_pair(p, indent='  '):
+                print('  ' + line)
+        print('')
+        print('2) named combinations: %s' % res['named_combination_status'])
+        for line in render_combination(res['named_combinations']):
+            print('  ' + line)
+        print('')
+        cum = res['cumulative']
+        print('3) cumulative class rules: %s, %d rule(s)' % (cum.get('class_status'), cum.get('rule_count') or 0))
+        for r in cum.get('rules') or []:
+            print('  %s  %s  [%s]' % (r['rule_id'], r['name'], r['severity']))
+            for req in r['required']:
+                print('      %s (needs %s): %s' % (req['class'], req['needed'], ', '.join(req['members'])))
+            for src in (r['sources'] or [])[:2]:
+                print('      source: %s' % (src.get('url') or src.get('name')))
+        missing = sorted({n for p in res['unresolved'] for n in (p.get('missing_names') or [])})
+        if missing:
+            print('')
+            print('names not found: %s' % ', '.join(missing))
+        print('')
+        print(DISCLAIMER)
         return 0
 
     if args.basket:

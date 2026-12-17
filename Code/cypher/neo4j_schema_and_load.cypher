@@ -109,8 +109,8 @@ SET x.type = r.type, x.severity = r.severity, x.mechanism = r.mechanism,
     x.secondary_only_reason = r.secondary_only_reason,
     x.match_type = r.match_type, x.match_class = r.match_class, x.resourcing_state = r.resourcing_state,
     x.derivation = r.derivation, x.derivation_basis = r.derivation_basis, x.quotation_section = r.quotation_section,
-    x.tier_search = r.tier_search, x.label_polarity = r.label_polarity,
-    x.quotation_status = r.quotation_status, x.quotation_form = r.quotation_form, x.quotation_raw = r.quotation_raw, x.quotation_check = r.quotation_check, x.food_rule = r.food_rule,
+    x.label_polarity = r.label_polarity,
+    x.quotation_status = r.quotation_status, x.quotation_form = r.quotation_form, x.quotation_check = r.quotation_check, x.food_rule = r.food_rule,
     x.review_code = r.review_code, x.citation_status = r.citation_status, x.quotation_source_id = r.quotation_source_id,
     x.grade_basis = r.grade_basis, x.second_citation_source = r.second_citation_source,
     x.second_citation_words = r.second_citation_words, x.merge_note = r.merge_note,
@@ -1050,8 +1050,8 @@ MATCH (x:Interaction {id: r.id})
 SET x.secondary_only = (r.secondary_only = 'true'), x.secondary_only_reason = r.secondary_only_reason,
     x.match_type = r.match_type, x.match_class = r.match_class, x.resourcing_state = r.resourcing_state,
     x.derivation = r.derivation, x.derivation_basis = r.derivation_basis, x.quotation_section = r.quotation_section,
-    x.tier_search = r.tier_search, x.label_polarity = r.label_polarity,
-    x.quotation_status = r.quotation_status, x.quotation_form = r.quotation_form, x.quotation_raw = r.quotation_raw, x.quotation_check = r.quotation_check, x.food_rule = r.food_rule;
+    x.label_polarity = r.label_polarity,
+    x.quotation_status = r.quotation_status, x.quotation_form = r.quotation_form, x.quotation_check = r.quotation_check, x.food_rule = r.food_rule;
 
 // ---- 13c (R296). A row's tier is the strictest tier its evidence reaches, carried on the row itself so a reader
 // does not have to traverse to a Source to find out what the row rests on.

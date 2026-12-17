@@ -33,15 +33,15 @@ CSV headers and bodies, not typed.
 
 | folder | files | bytes |
 |---|---|---|
-| `Code/.` | 14 | 69,086 |
+| `Code/.` | 14 | 71,984 |
 | `Code/data/neo4j_import` | 27 | 33,472,204 |
-| `Code/cypher` | 2 | 90,027 |
+| `Code/cypher` | 2 | 89,895 |
 | `Code/queries` | 12 | 14,833 |
-| `Code/queries/user` | 7 | 16,078 |
+| `Code/queries/user` | 8 | 18,575 |
 | `Code/queries/tests` | 7 | 24,316 |
-| `Code/scripts` | 16 | 116,234 |
-| `Code/audit` | 16 | 33,564 |
+| `Code/scripts` | 16 | 121,810 |
+| `Code/audit` | 17 | 38,664 |
 
-Loaded graph: 44,461 nodes, 104,210 relationships, loaded 2026-12-17T12:59:38+02:00.
+Loaded graph: 44,461 nodes, 104,210 relationships, loaded 2026-12-17T13:30:46+02:00.
 
 This archive is experimental research output. It is not clinically validated and it is not medical advice.

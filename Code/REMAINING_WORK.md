@@ -17,7 +17,7 @@ which this build does not make in any case.
 
 ## Phase 5-8 - packaging
 
-- README with the five GIFs, GitHub files (CONTRIBUTING, SECURITY already written, .gitattributes done), GITHUB_READY.md with the licence recommendation, and the no-ZIP plain-folder upload to Drive once Phases 5 and 6 pass.
+- README with the five GIFs, GitHub files (CONTRIBUTING, SECURITY already written, .gitattributes done), GITHUB_READY.md with the licence recommendation, and the clean-room run once Phases 5 and 6 pass.
 - F9's container run has to happen on a machine with Docker; only the static review exists here.
 
 ## What is done and proven

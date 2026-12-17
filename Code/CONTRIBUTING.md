@@ -10,7 +10,7 @@ that makes it look more certain than the evidence supports will be rejected even
 - Never turn "we did not find a named statement" into a documented absence. An absence record means a search was
   made and the result was recorded, with its source.
 - Keep old values. If you regrade a row, the previous grade goes in the row's own fields and in `audit/`.
-- Withheld evidence stays in the graph and stays labelled. Deleting a lead is worse than keeping a doubtful one.
+- No row is deleted for want of a quoted sentence. A doubtful lead stays in the graph, with the document it names, and deleting it is worse than keeping it.
 
 ## Before you change code
 
