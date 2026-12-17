@@ -1,0 +1,12 @@
+# F7(d): the shipped CSVs are a mix of CRLF (22 files) and LF (6 files). Git normalises text to LF in the
+# repository and leaves the working copy alone, so a checkout on any platform gives the same bytes to LOAD CSV.
+* text=auto
+*.csv text eol=lf
+*.cypher text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+# the fonts and the delivered documents are binary; never let git touch their line endings
+*.ttf binary
+*.pdf binary
+*.docx binary

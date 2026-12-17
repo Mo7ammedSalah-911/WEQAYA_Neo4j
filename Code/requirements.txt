@@ -1,0 +1,7 @@
+# The shipped CLI (scripts/kg_check.py) talks to Neo4j over Bolt with the official driver, in READ_ONLY mode.
+# It is the end-user transport; cypher-shell is kept as a validation tool for the query library and V-checks.
+#
+# Pinned to the exact version this build was tested with, not a lower bound:
+#   neo4j 6.4.1 on CPython 3.10.12 (Linux), against Neo4j 4.4.28 Community over bolt://localhost:7687
+# A different driver version is untested here. 6.4.1 requires Python >= 3.10.
+neo4j==6.4.1

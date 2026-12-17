@@ -1,0 +1,11 @@
+name,kind,rows,named_food_rows,meal_effect_rows,sources
+alcohol (drink),drink,8,8,0,6
+caffeine,drink,1,1,0,3
+dairy (calcium),dairy,6,6,0,6
+food (a meal),meal,59,36,23,55
+grapefruit,fruit,29,29,0,29
+high-fat meal,meal,43,29,14,41
+potassium-rich food,food group,7,7,0,7
+salt (sodium),seasoning,1,1,0,1
+soya,food,1,1,0,1
+tyramine-rich food,food group,4,4,0,4

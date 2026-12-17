@@ -1,0 +1,913 @@
+ingredient,class_id,derived_from
+codeine,opioid,R09
+fentanyl,opioid,R09
+meperidine,opioid,R09
+morphine,opioid,R09
+nalbuphine,opioid,R09
+oxycodone,opioid,R09
+remifentanil,opioid,R09
+tramadol,opioid,R09
+alprazolam,benzodiazepine,R09
+bromazepam,benzodiazepine,R09
+chlordiazepoxide,benzodiazepine,R09
+clonazepam,benzodiazepine,R09
+diazepam,benzodiazepine,R09
+midazolam,benzodiazepine,R09
+oxazepam,benzodiazepine,R09
+amiodarone,qt_known_risk,R17
+azithromycin,qt_known_risk,R17
+ciprofloxacin,qt_known_risk,R17
+citalopram,qt_known_risk,R17
+clarithromycin,qt_known_risk,R17
+donepezil,qt_known_risk,R17
+erythromycin,qt_known_risk,R17
+escitalopram,qt_known_risk,R17
+haloperidol,qt_known_risk,R17
+levofloxacin,qt_known_risk,R17
+moxifloxacin,qt_known_risk,R17
+ondansetron,qt_known_risk,R17
+quinidine,qt_known_risk,R17
+sotalol,qt_known_risk,R17
+citalopram,serotonergic,R12;R13;R14;R15
+escitalopram,serotonergic,R12;R13;R14;R15
+fluoxetine,serotonergic,R12;R13;R14;R15
+fluvoxamine,serotonergic,R12;R13;R14;R15
+paroxetine,serotonergic,R12;R13;R14;R15
+sertraline,serotonergic,R12;R13;R14;R15
+venlafaxine,serotonergic,R12;R13;R14;R15
+desvenlafaxine,serotonergic,R12;R13;R14;R15
+duloxetine,serotonergic,R12;R13;R14;R15
+almotriptan,serotonergic,R12;R13;R14;R15
+eletriptan,serotonergic,R12;R13;R14;R15
+frovatriptan,serotonergic,R12;R13;R14;R15
+naratriptan,serotonergic,R12;R13;R14;R15
+rizatriptan,serotonergic,R12;R13;R14;R15
+sumatriptan,serotonergic,R12;R13;R14;R15
+zolmitriptan,serotonergic,R12;R13;R14;R15
+tramadol,serotonergic,R12;R13;R14;R15
+fentanyl,serotonergic,R12;R13;R14;R15
+linezolid,serotonergic,R12;R13;R14;R15
+methylene blue,serotonergic,R12;R13;R14;R15
+tranylcypromine,serotonergic,R12;R13;R14;R15
+benazepril,raas_inhibitor,R08 (ACEi/ARB membership from R04-R07 pair data and pharmacologic class)
+captopril,raas_inhibitor,R08 (ACEi/ARB membership from R04-R07 pair data and pharmacologic class)
+cilazapril,raas_inhibitor,R08 (ACEi/ARB membership from R04-R07 pair data and pharmacologic class)
+enalapril,raas_inhibitor,R08 (ACEi/ARB membership from R04-R07 pair data and pharmacologic class)
+fosinopril,raas_inhibitor,R08 (ACEi/ARB membership from R04-R07 pair data and pharmacologic class)
+imidapril,raas_inhibitor,R08 (ACEi/ARB membership from R04-R07 pair data and pharmacologic class)
+lisinopril,raas_inhibitor,R08 (ACEi/ARB membership from R04-R07 pair data and pharmacologic class)
+moexipril,raas_inhibitor,R08 (ACEi/ARB membership from R04-R07 pair data and pharmacologic class)
+perindopril,raas_inhibitor,R08 (ACEi/ARB membership from R04-R07 pair data and pharmacologic class)
+ramipril,raas_inhibitor,R08 (ACEi/ARB membership from R04-R07 pair data and pharmacologic class)
+trandolapril,raas_inhibitor,R08 (ACEi/ARB membership from R04-R07 pair data and pharmacologic class)
+azilsartan,raas_inhibitor,R08 (ACEi/ARB membership from R04-R07 pair data and pharmacologic class)
+candesartan,raas_inhibitor,R08 (ACEi/ARB membership from R04-R07 pair data and pharmacologic class)
+eprosartan,raas_inhibitor,R08 (ACEi/ARB membership from R04-R07 pair data and pharmacologic class)
+irbesartan,raas_inhibitor,R08 (ACEi/ARB membership from R04-R07 pair data and pharmacologic class)
+losartan,raas_inhibitor,R08 (ACEi/ARB membership from R04-R07 pair data and pharmacologic class)
+olmesartan,raas_inhibitor,R08 (ACEi/ARB membership from R04-R07 pair data and pharmacologic class)
+telmisartan,raas_inhibitor,R08 (ACEi/ARB membership from R04-R07 pair data and pharmacologic class)
+valsartan,raas_inhibitor,R08 (ACEi/ARB membership from R04-R07 pair data and pharmacologic class)
+amiloride,diuretic,R07 + pharmacologic class
+bumetanide,diuretic,R07 + pharmacologic class
+chlorthalidone,diuretic,R07 + pharmacologic class
+eplerenone,diuretic,R07 + pharmacologic class
+furosemide,diuretic,R07 + pharmacologic class
+hydrochlorothiazide,diuretic,R07 + pharmacologic class
+indapamide,diuretic,R07 + pharmacologic class
+spironolactone,diuretic,R07 + pharmacologic class
+torsemide,diuretic,R07 + pharmacologic class
+triamterene,diuretic,R07 + pharmacologic class
+aceclofenac,nsaid,R06 pair data
+acemetacin,nsaid,R06 pair data
+celecoxib,nsaid,R06 pair data
+dexibuprofen,nsaid,R06 pair data
+dexketoprofen,nsaid,R06 pair data
+diclofenac,nsaid,R06 pair data
+diflunisal,nsaid,R06 pair data
+etodolac,nsaid,R06 pair data
+etoricoxib,nsaid,R06 pair data
+fenoprofen,nsaid,R06 pair data
+flurbiprofen,nsaid,R06 pair data
+ibuprofen,nsaid,R06 pair data
+indomethacin,nsaid,R06 pair data
+ketoprofen,nsaid,R06 pair data
+ketorolac,nsaid,R06 pair data
+lornoxicam,nsaid,R06 pair data
+loxoprofen,nsaid,R06 pair data
+meloxicam,nsaid,R06 pair data
+nabumetone,nsaid,R06 pair data
+naproxen,nsaid,R06 pair data
+nimesulide,nsaid,R06 pair data
+oxaprozin,nsaid,R06 pair data
+piroxicam,nsaid,R06 pair data
+rofecoxib,nsaid,R06 pair data
+sulindac,nsaid,R06 pair data
+tenoxicam,nsaid,R06 pair data
+tiaprofenic acid,nsaid,R06 pair data
+tolfenamic acid,nsaid,R06 pair data
+tolmetin,nsaid,R06 pair data
+mefenamic acid,nsaid,R06 pair data
+niflumic acid,nsaid,R06 pair data
+gabapentin,other_cns_depressant,R10: gabapentinoid (named drugs in opioid label 5.3/7); class named in opioid label (S084) sections 5.3 and 7; membership by pharmacologic class
+pregabalin,other_cns_depressant,R10: gabapentinoid (named drugs in opioid label 5.3/7); class named in opioid label (S084) sections 5.3 and 7; membership by pharmacologic class
+zopiclone,other_cns_depressant,R10: non-benzodiazepine sedative/hypnotic; class named in opioid label (S084) sections 5.3 and 7; membership by pharmacologic class
+eszopiclone,other_cns_depressant,R10: non-benzodiazepine sedative/hypnotic; class named in opioid label (S084) sections 5.3 and 7; membership by pharmacologic class
+zaleplon,other_cns_depressant,R10: non-benzodiazepine sedative/hypnotic; class named in opioid label (S084) sections 5.3 and 7; membership by pharmacologic class
+zolpidem tartrate,other_cns_depressant,R10: non-benzodiazepine sedative/hypnotic; class named in opioid label (S084) sections 5.3 and 7; membership by pharmacologic class
+dexmedetomidine,other_cns_depressant,R10: non-benzodiazepine sedative/hypnotic; class named in opioid label (S084) sections 5.3 and 7; membership by pharmacologic class
+phenobarbital,other_cns_depressant,R10: barbiturate (Klonopin precautions; sedative/hypnotic class); class named in opioid label (S084) sections 5.3 and 7; membership by pharmacologic class
+phenobarbitone,other_cns_depressant,R10: barbiturate (Klonopin precautions; sedative/hypnotic class); class named in opioid label (S084) sections 5.3 and 7; membership by pharmacologic class
+methyl phenobarbitone,other_cns_depressant,R10: barbiturate (Klonopin precautions; sedative/hypnotic class); class named in opioid label (S084) sections 5.3 and 7; membership by pharmacologic class
+baclofen,other_cns_depressant,R10: skeletal muscle relaxant (centrally acting); class named in opioid label (S084) sections 5.3 and 7; membership by pharmacologic class
+tizanidine,other_cns_depressant,R10: skeletal muscle relaxant (centrally acting); class named in opioid label (S084) sections 5.3 and 7; membership by pharmacologic class
+cyclobenzaprine,other_cns_depressant,R10: skeletal muscle relaxant (centrally acting); class named in opioid label (S084) sections 5.3 and 7; membership by pharmacologic class
+carisoprodol,other_cns_depressant,R10: skeletal muscle relaxant (centrally acting); class named in opioid label (S084) sections 5.3 and 7; membership by pharmacologic class
+methocarbamol,other_cns_depressant,R10: skeletal muscle relaxant (centrally acting); class named in opioid label (S084) sections 5.3 and 7; membership by pharmacologic class
+chlorzoxazone,other_cns_depressant,R10: skeletal muscle relaxant (centrally acting); class named in opioid label (S084) sections 5.3 and 7; membership by pharmacologic class
+mephenesin,other_cns_depressant,R10: skeletal muscle relaxant (centrally acting); class named in opioid label (S084) sections 5.3 and 7; membership by pharmacologic class
+eperisone,other_cns_depressant,R10: skeletal muscle relaxant (centrally acting); class named in opioid label (S084) sections 5.3 and 7; membership by pharmacologic class
+propofol,other_cns_depressant,R10: general anesthetic; class named in opioid label (S084) sections 5.3 and 7; membership by pharmacologic class
+ketamine,other_cns_depressant,R10: general anesthetic; class named in opioid label (S084) sections 5.3 and 7; membership by pharmacologic class
+thiopental,other_cns_depressant,R10: general anesthetic; class named in opioid label (S084) sections 5.3 and 7; membership by pharmacologic class
+isoflurane,other_cns_depressant,R10: general anesthetic; class named in opioid label (S084) sections 5.3 and 7; membership by pharmacologic class
+sevoflurane,other_cns_depressant,R10: general anesthetic; class named in opioid label (S084) sections 5.3 and 7; membership by pharmacologic class
+desflurane,other_cns_depressant,R10: general anesthetic; class named in opioid label (S084) sections 5.3 and 7; membership by pharmacologic class
+meprobamate,other_cns_depressant,R10: anxiolytic/tranquilizer; class named in opioid label (S084) sections 5.3 and 7; membership by pharmacologic class
+buspirone,other_cns_depressant,R10: anxiolytic/tranquilizer; class named in opioid label (S084) sections 5.3 and 7; membership by pharmacologic class
+hydroxyzine,other_cns_depressant,R10: anxiolytic/tranquilizer; class named in opioid label (S084) sections 5.3 and 7; membership by pharmacologic class
+haloperidol,other_cns_depressant,R10: antipsychotic; class named in opioid label (S084) sections 5.3 and 7; membership by pharmacologic class
+chlorpromazine,other_cns_depressant,R10: antipsychotic; class named in opioid label (S084) sections 5.3 and 7; membership by pharmacologic class
+quetiapine,other_cns_depressant,R10: antipsychotic; class named in opioid label (S084) sections 5.3 and 7; membership by pharmacologic class
+olanzapine,other_cns_depressant,R10: antipsychotic; class named in opioid label (S084) sections 5.3 and 7; membership by pharmacologic class
+risperidone,other_cns_depressant,R10: antipsychotic; class named in opioid label (S084) sections 5.3 and 7; membership by pharmacologic class
+clozapine,other_cns_depressant,R10: antipsychotic; class named in opioid label (S084) sections 5.3 and 7; membership by pharmacologic class
+aripiprazole,other_cns_depressant,R10: antipsychotic; class named in opioid label (S084) sections 5.3 and 7; membership by pharmacologic class
+amisulpride,other_cns_depressant,R10: antipsychotic; class named in opioid label (S084) sections 5.3 and 7; membership by pharmacologic class
+sulpiride,other_cns_depressant,R10: antipsychotic; class named in opioid label (S084) sections 5.3 and 7; membership by pharmacologic class
+fluphenazine,other_cns_depressant,R10: antipsychotic; class named in opioid label (S084) sections 5.3 and 7; membership by pharmacologic class
+perphenazine,other_cns_depressant,R10: antipsychotic; class named in opioid label (S084) sections 5.3 and 7; membership by pharmacologic class
+thioridazine,other_cns_depressant,R10: antipsychotic; class named in opioid label (S084) sections 5.3 and 7; membership by pharmacologic class
+trifluoperazine,other_cns_depressant,R10: antipsychotic; class named in opioid label (S084) sections 5.3 and 7; membership by pharmacologic class
+prochlorperazine,other_cns_depressant,R10: antipsychotic; class named in opioid label (S084) sections 5.3 and 7; membership by pharmacologic class
+ziprasidone,other_cns_depressant,R10: antipsychotic; class named in opioid label (S084) sections 5.3 and 7; membership by pharmacologic class
+paliperidone,other_cns_depressant,R10: antipsychotic; class named in opioid label (S084) sections 5.3 and 7; membership by pharmacologic class
+lurasidone,other_cns_depressant,R10: antipsychotic; class named in opioid label (S084) sections 5.3 and 7; membership by pharmacologic class
+asenapine,other_cns_depressant,R10: antipsychotic; class named in opioid label (S084) sections 5.3 and 7; membership by pharmacologic class
+sertindole,other_cns_depressant,R10: antipsychotic; class named in opioid label (S084) sections 5.3 and 7; membership by pharmacologic class
+pimozide,other_cns_depressant,R10: antipsychotic; class named in opioid label (S084) sections 5.3 and 7; membership by pharmacologic class
+loxapine,other_cns_depressant,R10: antipsychotic; class named in opioid label (S084) sections 5.3 and 7; membership by pharmacologic class
+tiapride,other_cns_depressant,R10: antipsychotic; class named in opioid label (S084) sections 5.3 and 7; membership by pharmacologic class
+zuclopenthixol,other_cns_depressant,R10: antipsychotic; class named in opioid label (S084) sections 5.3 and 7; membership by pharmacologic class
+flupentixol decanoate,other_cns_depressant,R10: antipsychotic; class named in opioid label (S084) sections 5.3 and 7; membership by pharmacologic class
+flupentixol dihydrochloride,other_cns_depressant,R10: antipsychotic; class named in opioid label (S084) sections 5.3 and 7; membership by pharmacologic class
+hydromorphone hydrochloride,opioid,R10: opioid analgesic; salt name not mapped to hydromorphone
+tetrazepam,benzodiazepine,R10: benzodiazepine (centrally acting muscle relaxant)
+simvastatin,statin,R120
+atorvastatin,statin,R120
+rosuvastatin,statin,R120
+pravastatin,statin,R120
+lovastatin,statin,R120
+fluvastatin,statin,R120
+pitavastatin,statin,R120
+cyclosporine,cyp3a4_substrate,R121
+tacrolimus,cyp3a4_substrate,R121
+sirolimus,cyp3a4_substrate,R121
+everolimus,cyp3a4_substrate,R121
+carbamazepine,cyp3a4_substrate,R121
+midazolam,cyp3a4_substrate,R121
+quetiapine,cyp3a4_substrate,R121
+amlodipine,cyp3a4_substrate,R121
+nifedipine,cyp3a4_substrate,R121
+felodipine,cyp3a4_substrate,R121
+alprazolam,cyp3a4_substrate,R121
+levonorgestrel,cyp3a4_substrate,R121
+sildenafil,cyp3a4_substrate,R121
+tadalafil,cyp3a4_substrate,R121
+prednisolone,cyp3a4_substrate,R121
+dexamethasone,cyp3a4_substrate,R121
+ritonavir,protease_inhibitor,R122
+darunavir,protease_inhibitor,R122
+warfarin,coumarin_anticoagulant,R123
+phenindione,coumarin_anticoagulant,R123
+fusidic acid,systemic_fusidic_acid,R120 (fusidic acid SmPC class statement)
+omeprazole,acid_suppressant,R126 (the omeprazole and esomeprazole labels state that daily long-term treatment with any acid-suppressing medicine may cause cyanocobalamin malabsorption)
+esomeprazole,acid_suppressant,R126 (the omeprazole and esomeprazole labels state that daily long-term treatment with any acid-suppressing medicine may cause cyanocobalamin malabsorption)
+pantoprazole,acid_suppressant,R126 (the omeprazole and esomeprazole labels state that daily long-term treatment with any acid-suppressing medicine may cause cyanocobalamin malabsorption)
+lansoprazole,acid_suppressant,R126 (the omeprazole and esomeprazole labels state that daily long-term treatment with any acid-suppressing medicine may cause cyanocobalamin malabsorption)
+dexlansoprazole,acid_suppressant,R126 (the omeprazole and esomeprazole labels state that daily long-term treatment with any acid-suppressing medicine may cause cyanocobalamin malabsorption)
+rabeprazole sodium,acid_suppressant,R126 (the omeprazole and esomeprazole labels state that daily long-term treatment with any acid-suppressing medicine may cause cyanocobalamin malabsorption)
+famotidine,acid_suppressant,R126 (the omeprazole and esomeprazole labels state that daily long-term treatment with any acid-suppressing medicine may cause cyanocobalamin malabsorption)
+ranitidine,acid_suppressant,R126 (the omeprazole and esomeprazole labels state that daily long-term treatment with any acid-suppressing medicine may cause cyanocobalamin malabsorption)
+nizatidine,acid_suppressant,R126 (the omeprazole and esomeprazole labels state that daily long-term treatment with any acid-suppressing medicine may cause cyanocobalamin malabsorption)
+cimetidine,acid_suppressant,R126 (the omeprazole and esomeprazole labels state that daily long-term treatment with any acid-suppressing medicine may cause cyanocobalamin malabsorption)
+chlorpheniramine,antihistamine,R127 (the chlorphenamine SmPC 4.4 speaks of antihistamine-containing products as a class)
+desloratadine,antihistamine,R127 (the chlorphenamine SmPC 4.4 speaks of antihistamine-containing products as a class)
+cetirizine,antihistamine,R127 (the chlorphenamine SmPC 4.4 speaks of antihistamine-containing products as a class)
+levocetirizine,antihistamine,R127 (the chlorphenamine SmPC 4.4 speaks of antihistamine-containing products as a class)
+loratadine,antihistamine,R127 (the chlorphenamine SmPC 4.4 speaks of antihistamine-containing products as a class)
+fexofenadine,antihistamine,R127 (the chlorphenamine SmPC 4.4 speaks of antihistamine-containing products as a class)
+diphenhydramine,antihistamine,R127 (the chlorphenamine SmPC 4.4 speaks of antihistamine-containing products as a class)
+hydroxyzine,antihistamine,R127 (the chlorphenamine SmPC 4.4 speaks of antihistamine-containing products as a class)
+promethazine,antihistamine,R127 (the chlorphenamine SmPC 4.4 speaks of antihistamine-containing products as a class)
+cyproheptadine,antihistamine,R127 (the chlorphenamine SmPC 4.4 speaks of antihistamine-containing products as a class)
+ketotifen,antihistamine,R127 (the chlorphenamine SmPC 4.4 speaks of antihistamine-containing products as a class)
+clemastine,antihistamine,R127 (the chlorphenamine SmPC 4.4 speaks of antihistamine-containing products as a class)
+dimenhydrinate,antihistamine,R127 (the chlorphenamine SmPC 4.4 speaks of antihistamine-containing products as a class)
+pheniramine,antihistamine,R127 (the chlorphenamine SmPC 4.4 speaks of antihistamine-containing products as a class)
+triprolidine,antihistamine,R127 (the chlorphenamine SmPC 4.4 speaks of antihistamine-containing products as a class)
+brompheniramine,antihistamine,R127 (the chlorphenamine SmPC 4.4 speaks of antihistamine-containing products as a class)
+bilastine,antihistamine,R127 (the chlorphenamine SmPC 4.4 speaks of antihistamine-containing products as a class)
+rupatadine,antihistamine,R127 (the chlorphenamine SmPC 4.4 speaks of antihistamine-containing products as a class)
+ebastine,antihistamine,R127 (the chlorphenamine SmPC 4.4 speaks of antihistamine-containing products as a class)
+meclizine,antihistamine,R127 (the chlorphenamine SmPC 4.4 speaks of antihistamine-containing products as a class)
+dexchlorpheniramine maleate,antihistamine,R127 (the chlorphenamine SmPC 4.4 speaks of antihistamine-containing products as a class)
+doxylamine succinate,antihistamine,R127 (the chlorphenamine SmPC 4.4 speaks of antihistamine-containing products as a class)
+carbinoxamine,antihistamine,R127 (the chlorphenamine SmPC 4.4 speaks of antihistamine-containing products as a class)
+chlorphenoxamine,antihistamine,R127 (the chlorphenamine SmPC 4.4 speaks of antihistamine-containing products as a class)
+dimetindene maleate,antihistamine,R127 (the chlorphenamine SmPC 4.4 speaks of antihistamine-containing products as a class)
+cyclizine,antihistamine,R127 (the chlorphenamine SmPC 4.4 speaks of antihistamine-containing products as a class)
+antazoline,antihistamine,R127 (the chlorphenamine SmPC 4.4 speaks of antihistamine-containing products as a class)
+mizolastin,antihistamine,R127 (the chlorphenamine SmPC 4.4 speaks of antihistamine-containing products as a class)
+chlorpheniramine,sedating_antihistamine,"R127 (the first-generation antihistamines are the sedating, anticholinergic members of the class)"
+diphenhydramine,sedating_antihistamine,"R127 (the first-generation antihistamines are the sedating, anticholinergic members of the class)"
+hydroxyzine,sedating_antihistamine,"R127 (the first-generation antihistamines are the sedating, anticholinergic members of the class)"
+promethazine,sedating_antihistamine,"R127 (the first-generation antihistamines are the sedating, anticholinergic members of the class)"
+cyproheptadine,sedating_antihistamine,"R127 (the first-generation antihistamines are the sedating, anticholinergic members of the class)"
+ketotifen,sedating_antihistamine,"R127 (the first-generation antihistamines are the sedating, anticholinergic members of the class)"
+clemastine,sedating_antihistamine,"R127 (the first-generation antihistamines are the sedating, anticholinergic members of the class)"
+dimenhydrinate,sedating_antihistamine,"R127 (the first-generation antihistamines are the sedating, anticholinergic members of the class)"
+pheniramine,sedating_antihistamine,"R127 (the first-generation antihistamines are the sedating, anticholinergic members of the class)"
+triprolidine,sedating_antihistamine,"R127 (the first-generation antihistamines are the sedating, anticholinergic members of the class)"
+brompheniramine,sedating_antihistamine,"R127 (the first-generation antihistamines are the sedating, anticholinergic members of the class)"
+meclizine,sedating_antihistamine,"R127 (the first-generation antihistamines are the sedating, anticholinergic members of the class)"
+dexchlorpheniramine maleate,sedating_antihistamine,"R127 (the first-generation antihistamines are the sedating, anticholinergic members of the class)"
+doxylamine succinate,sedating_antihistamine,"R127 (the first-generation antihistamines are the sedating, anticholinergic members of the class)"
+carbinoxamine,sedating_antihistamine,"R127 (the first-generation antihistamines are the sedating, anticholinergic members of the class)"
+chlorphenoxamine,sedating_antihistamine,"R127 (the first-generation antihistamines are the sedating, anticholinergic members of the class)"
+dimetindene maleate,sedating_antihistamine,"R127 (the first-generation antihistamines are the sedating, anticholinergic members of the class)"
+cyclizine,sedating_antihistamine,"R127 (the first-generation antihistamines are the sedating, anticholinergic members of the class)"
+antazoline,sedating_antihistamine,"R127 (the first-generation antihistamines are the sedating, anticholinergic members of the class)"
+vitamin b12,vitamin_b12_supplement,R126 (the partner side of the acid-suppressant rule)
+ketoconazole,cyp3a4_or_2d6_inhibitor,R129 (the loratadine SmPC 4.5 states a potential interaction with all known inhibitors of CYP3A4 or CYP2D6)
+itraconazole,cyp3a4_or_2d6_inhibitor,R129 (the loratadine SmPC 4.5 states a potential interaction with all known inhibitors of CYP3A4 or CYP2D6)
+fluconazole,cyp3a4_or_2d6_inhibitor,R129 (the loratadine SmPC 4.5 states a potential interaction with all known inhibitors of CYP3A4 or CYP2D6)
+erythromycin,cyp3a4_or_2d6_inhibitor,R129 (the loratadine SmPC 4.5 states a potential interaction with all known inhibitors of CYP3A4 or CYP2D6)
+clarithromycin,cyp3a4_or_2d6_inhibitor,R129 (the loratadine SmPC 4.5 states a potential interaction with all known inhibitors of CYP3A4 or CYP2D6)
+cimetidine,cyp3a4_or_2d6_inhibitor,R129 (the loratadine SmPC 4.5 states a potential interaction with all known inhibitors of CYP3A4 or CYP2D6)
+ritonavir,cyp3a4_or_2d6_inhibitor,R129 (the loratadine SmPC 4.5 states a potential interaction with all known inhibitors of CYP3A4 or CYP2D6)
+cobicistat,cyp3a4_or_2d6_inhibitor,R129 (the loratadine SmPC 4.5 states a potential interaction with all known inhibitors of CYP3A4 or CYP2D6)
+diltiazem,cyp3a4_or_2d6_inhibitor,R129 (the loratadine SmPC 4.5 states a potential interaction with all known inhibitors of CYP3A4 or CYP2D6)
+verapamil,cyp3a4_or_2d6_inhibitor,R129 (the loratadine SmPC 4.5 states a potential interaction with all known inhibitors of CYP3A4 or CYP2D6)
+fluoxetine,cyp3a4_or_2d6_inhibitor,R129 (the loratadine SmPC 4.5 states a potential interaction with all known inhibitors of CYP3A4 or CYP2D6)
+paroxetine,cyp3a4_or_2d6_inhibitor,R129 (the loratadine SmPC 4.5 states a potential interaction with all known inhibitors of CYP3A4 or CYP2D6)
+fluvoxamine,cyp3a4_or_2d6_inhibitor,R129 (the loratadine SmPC 4.5 states a potential interaction with all known inhibitors of CYP3A4 or CYP2D6)
+bupropion,cyp3a4_or_2d6_inhibitor,R129 (the loratadine SmPC 4.5 states a potential interaction with all known inhibitors of CYP3A4 or CYP2D6)
+quinidine,cyp3a4_or_2d6_inhibitor,R129 (the loratadine SmPC 4.5 states a potential interaction with all known inhibitors of CYP3A4 or CYP2D6)
+amiodarone,cyp3a4_or_2d6_inhibitor,R129 (the loratadine SmPC 4.5 states a potential interaction with all known inhibitors of CYP3A4 or CYP2D6)
+loratadine,loratadine_containing,R129 (loratadine SmPC 4.5 class statement)
+promethazine,qt_known_risk,R128 (S237 4.5: special caution with drugs known to cause QT prolongation)
+chloramphenicol,chloramphenicol_containing,R134
+penicillamine,myelosuppressive_drug,R134
+sulfamethoxazole,myelosuppressive_drug,R134
+phenylbutazone,myelosuppressive_drug,R134
+azathioprine,myelosuppressive_drug,R134
+mercaptopurine,myelosuppressive_drug,R134
+methotrexate,myelosuppressive_drug,R134
+hydroxyurea,myelosuppressive_drug,R134
+cytarabine,myelosuppressive_drug,R134
+fludarabine,myelosuppressive_drug,R134
+cladribine,myelosuppressive_drug,R134
+thioguanine,myelosuppressive_drug,R134
+chlorambucil,myelosuppressive_drug,R134
+melphalan,myelosuppressive_drug,R134
+cyclophosphamide,myelosuppressive_drug,R134
+ifosfamide,myelosuppressive_drug,R134
+doxorubicin,myelosuppressive_drug,R134
+etoposide,myelosuppressive_drug,R134
+irinotecan,myelosuppressive_drug,R134
+paclitaxel,myelosuppressive_drug,R134
+docetaxel,myelosuppressive_drug,R134
+cisplatin,myelosuppressive_drug,R134
+oxaliplatin,myelosuppressive_drug,R134
+capecitabine,myelosuppressive_drug,R134
+fluorouracil,myelosuppressive_drug,R134
+gemcitabine,myelosuppressive_drug,R134
+bleomycin,myelosuppressive_drug,R134
+dacarbazine,myelosuppressive_drug,R134
+ganciclovir,myelosuppressive_drug,R134
+valganciclovir,myelosuppressive_drug,R134
+zidovudine,myelosuppressive_drug,R134
+colchicine,myelosuppressive_drug,R134
+lenalidomide,myelosuppressive_drug,R134
+thalidomide,myelosuppressive_drug,R134
+carbamazepine,myelosuppressive_drug,R134
+linezolid,myelosuppressive_drug,R134
+sodium chloride,sodium_chloride_containing,R137
+glucose,glucose_containing,R138
+chlorpropamide,hyponatraemia_risk_drug,R138
+carbamazepine,hyponatraemia_risk_drug,R138
+vincristine,hyponatraemia_risk_drug,R138
+ifosfamide,hyponatraemia_risk_drug,R138
+cyclophosphamide,hyponatraemia_risk_drug,R138
+oxcarbazepine,hyponatraemia_risk_drug,R138
+desmopressin acetate,hyponatraemia_risk_drug,R138
+oxytocin,hyponatraemia_risk_drug,R138
+terlipressin,hyponatraemia_risk_drug,R138
+fluoxetine,hyponatraemia_risk_drug,R138
+paroxetine,hyponatraemia_risk_drug,R138
+sertraline,hyponatraemia_risk_drug,R138
+citalopram,hyponatraemia_risk_drug,R138
+escitalopram,hyponatraemia_risk_drug,R138
+fluvoxamine,hyponatraemia_risk_drug,R138
+amisulpride,hyponatraemia_risk_drug,R138
+aripiprazole,hyponatraemia_risk_drug,R138
+chlorpromazine,hyponatraemia_risk_drug,R138
+clozapine,hyponatraemia_risk_drug,R138
+flupentixol decanoate,hyponatraemia_risk_drug,R138
+flupentixol dihydrochloride,hyponatraemia_risk_drug,R138
+fluphenazine,hyponatraemia_risk_drug,R138
+haloperidol,hyponatraemia_risk_drug,R138
+levosulpiride,hyponatraemia_risk_drug,R138
+loxapine,hyponatraemia_risk_drug,R138
+lurasidone,hyponatraemia_risk_drug,R138
+olanzapine,hyponatraemia_risk_drug,R138
+paliperidone,hyponatraemia_risk_drug,R138
+perphenazine,hyponatraemia_risk_drug,R138
+pimozide,hyponatraemia_risk_drug,R138
+prochlorperazine,hyponatraemia_risk_drug,R138
+quetiapine,hyponatraemia_risk_drug,R138
+risperidone,hyponatraemia_risk_drug,R138
+sertindole,hyponatraemia_risk_drug,R138
+sulpiride,hyponatraemia_risk_drug,R138
+thioridazine,hyponatraemia_risk_drug,R138
+tiapride,hyponatraemia_risk_drug,R138
+trifluoperazine,hyponatraemia_risk_drug,R138
+ziprasidone,hyponatraemia_risk_drug,R138
+zuclopenthixol,hyponatraemia_risk_drug,R138
+codeine,hyponatraemia_risk_drug,R138
+fentanyl,hyponatraemia_risk_drug,R138
+hydromorphone hydrochloride,hyponatraemia_risk_drug,R138
+meperidine,hyponatraemia_risk_drug,R138
+morphine,hyponatraemia_risk_drug,R138
+nalbuphine,hyponatraemia_risk_drug,R138
+oxycodone,hyponatraemia_risk_drug,R138
+remifentanil,hyponatraemia_risk_drug,R138
+tramadol,hyponatraemia_risk_drug,R138
+amiloride,hyponatraemia_risk_drug,R138
+bumetanide,hyponatraemia_risk_drug,R138
+chlorthalidone,hyponatraemia_risk_drug,R138
+eplerenone,hyponatraemia_risk_drug,R138
+furosemide,hyponatraemia_risk_drug,R138
+hydrochlorothiazide,hyponatraemia_risk_drug,R138
+indapamide,hyponatraemia_risk_drug,R138
+spironolactone,hyponatraemia_risk_drug,R138
+torsemide,hyponatraemia_risk_drug,R138
+triamterene,hyponatraemia_risk_drug,R138
+bromelain,bromelain_containing,R142
+warfarin,anticoagulant_or_antiplatelet,R142
+phenindione,anticoagulant_or_antiplatelet,R142
+apixaban,anticoagulant_or_antiplatelet,R142
+dabigatran etexilate,anticoagulant_or_antiplatelet,R142
+edoxaban,anticoagulant_or_antiplatelet,R142
+rivaroxaban,anticoagulant_or_antiplatelet,R142
+heparin sodium,anticoagulant_or_antiplatelet,R142
+heparin calcium,anticoagulant_or_antiplatelet,R142
+aspirin,anticoagulant_or_antiplatelet,R142
+clopidogrel,anticoagulant_or_antiplatelet,R142
+ticlopidine,anticoagulant_or_antiplatelet,R142
+dipyridamole,anticoagulant_or_antiplatelet,R142
+prasugrel,anticoagulant_or_antiplatelet,R142
+ticagrelor,anticoagulant_or_antiplatelet,R142
+eptifibatide,anticoagulant_or_antiplatelet,R142
+tirofiban,anticoagulant_or_antiplatelet,R142
+cilostazol,anticoagulant_or_antiplatelet,R142
+glucosamine,glucosamine_containing,R144
+insulin glargine,antidiabetic,R144
+insulin neutral human,antidiabetic,R144
+insulin glulisine human,antidiabetic,R144
+insulin lispro,antidiabetic,R144
+insulin lispro protamine,antidiabetic,R144
+insulin isophane protamine human,antidiabetic,R144
+insulin detemir,antidiabetic,R144
+insulin aspart,antidiabetic,R144
+insulin aspart protamine,antidiabetic,R144
+insulin degludec,antidiabetic,R144
+metformin,antidiabetic,R144
+glimepiride,antidiabetic,R144
+gliclazide,antidiabetic,R144
+glibenclamide,antidiabetic,R144
+glipizide,antidiabetic,R144
+repaglinide,antidiabetic,R144
+nateglinide,antidiabetic,R144
+sitagliptin,antidiabetic,R144
+vildagliptin,antidiabetic,R144
+saxagliptin,antidiabetic,R144
+linagliptin,antidiabetic,R144
+alogliptin,antidiabetic,R144
+dapagliflozin,antidiabetic,R144
+empagliflozin,antidiabetic,R144
+canagliflozin,antidiabetic,R144
+ertugliflozin,antidiabetic,R144
+liraglutide,antidiabetic,R144
+semaglutide,antidiabetic,R144
+dulaglutide,antidiabetic,R144
+exenatide,antidiabetic,R144
+lixisenatide,antidiabetic,R144
+pioglitazone,antidiabetic,R144
+acarbose,antidiabetic,R144
+miglitol,antidiabetic,R144
+vitamin b1,vitamin_b1_containing,R147
+thioctic acid,thioctic_acid_containing,R148
+licorice,licorice_containing,R149
+peppermint oil,peppermint_oil_containing,"R153: the monograph names peppermint oil itself, so the class has one member"
+codeine,cough_suppressant,R156
+dextromethorphan,cough_suppressant,R156
+cloperastine,cough_suppressant,R156
+salbutamol,beta2_agonist,R156
+formoterol,beta2_agonist,R156
+salmeterol,beta2_agonist,R156
+dapoxetine,dapoxetine_containing,R156
+ambroxol,ambroxol_containing,R156
+atomoxetine,atomoxetine_containing,R156
+budesonide,budesonide_containing,R157
+alendronate,alendronate_containing,R158
+mannitol,mannitol_containing,R158
+nifuroxazide,nifuroxazide_containing,R159
+fennel oil,fennel_oil_containing,R159
+norethisterone,oral_contraceptive,R159
+levonorgestrel,oral_contraceptive,R159
+halothane,halogenated_anaesthetic,R198 label class statement
+isoflurane,halogenated_anaesthetic,R198 label class statement
+sevoflurane,halogenated_anaesthetic,R198 label class statement
+desflurane,halogenated_anaesthetic,R198 label class statement
+dexamethasone,systemic_corticosteroid,R198 label class statement
+dexamethasone sodium phosphate,systemic_corticosteroid,R198 label class statement
+dexamethasone acetate,systemic_corticosteroid,R198 label class statement
+prednisolone,systemic_corticosteroid,R198 label class statement
+prednisone,systemic_corticosteroid,R198 label class statement
+methylprednisolone,systemic_corticosteroid,R198 label class statement
+methylprednisolone sodium succinate,systemic_corticosteroid,R198 label class statement
+methylprednisolone acetate,systemic_corticosteroid,R198 label class statement
+betamethasone,systemic_corticosteroid,R198 label class statement
+betamethasone sodium phosphate,systemic_corticosteroid,R198 label class statement
+betamethasone disodium phosphate,systemic_corticosteroid,R198 label class statement
+triamcinolone,systemic_corticosteroid,R198 label class statement
+triamcinolone acetonide,systemic_corticosteroid,R198 label class statement
+deflazacort,systemic_corticosteroid,R198 label class statement
+fludrocortisone,systemic_corticosteroid,R198 label class statement
+hydrocortisone sodium succinate,systemic_corticosteroid,R198 label class statement
+propranolol,non_selective_beta_blocker,R198 label class statement
+carvedilol,non_selective_beta_blocker,R198 label class statement
+labetalol,non_selective_beta_blocker,R198 label class statement
+timolol,non_selective_beta_blocker,R198 label class statement
+furosemide,hypokalaemic_diuretic,R198 label class statement
+bumetanide,hypokalaemic_diuretic,R198 label class statement
+hydrochlorothiazide,hypokalaemic_diuretic,R198 label class statement
+indapamide,hypokalaemic_diuretic,R198 label class statement
+chlorthalidone,hypokalaemic_diuretic,R198 label class statement
+bisacodyl,stimulant_laxative,R198 label class statement
+senna,stimulant_laxative,R198 label class statement
+senna extract,stimulant_laxative,R198 label class statement
+sennosides,stimulant_laxative,R198 label class statement
+calcium sennosid,stimulant_laxative,R198 label class statement
+sodium picosulfate,stimulant_laxative,R198 label class statement
+indian senna leaves,stimulant_laxative,R198 label class statement
+insulin aspart,insulin_containing,R198 label class statement
+insulin aspart protamine,insulin_containing,R198 label class statement
+insulin degludec,insulin_containing,R198 label class statement
+insulin detemir,insulin_containing,R198 label class statement
+insulin glargine,insulin_containing,R198 label class statement
+insulin glulisine human,insulin_containing,R198 label class statement
+insulin isophane protamine human,insulin_containing,R198 label class statement
+insulin lispro,insulin_containing,R198 label class statement
+insulin lispro protamine,insulin_containing,R198 label class statement
+insulin neutral human,insulin_containing,R198 label class statement
+tetracycline,tetracycline_antibiotic,R198 label class statement
+oxytetracycline,tetracycline_antibiotic,R198 label class statement
+doxycycline,tetracycline_antibiotic,R198 label class statement
+ciprofloxacin,fluoroquinolone,R198 label class statement
+levofloxacin,fluoroquinolone,R198 label class statement
+moxifloxacin,fluoroquinolone,R198 label class statement
+ofloxacin,fluoroquinolone,R198 label class statement
+norfloxacin,fluoroquinolone,R198 label class statement
+lomefloxacin,fluoroquinolone,R198 label class statement
+gemifloxacin,fluoroquinolone,R198 label class statement
+iron,oral_iron_preparation,R198 label class statement
+ferrous,oral_iron_preparation,R198 label class statement
+ferrous fumarate,oral_iron_preparation,R198 label class statement
+ferrous sulfate,oral_iron_preparation,R198 label class statement
+ferrous bisglycinate,oral_iron_preparation,R198 label class statement
+iron bisglycinate,oral_iron_preparation,R198 label class statement
+ferrous glycine sulfate complex,oral_iron_preparation,R198 label class statement
+ferrous-glycine sulfate complex,oral_iron_preparation,R198 label class statement
+polysaccharide iron complex,oral_iron_preparation,R198 label class statement
+carbonyl iron,oral_iron_preparation,R198 label class statement
+liposomal iron,oral_iron_preparation,R198 label class statement
+microencapsulated liposomal iron,oral_iron_preparation,R198 label class statement
+ferric ammonium citrate,oral_iron_preparation,R198 label class statement
+ferric hydroxide polymaltose,oral_iron_preparation,R198 label class statement
+ferric hydroxide saccharate complex,oral_iron_preparation,R198 label class statement
+ferric chloride,oral_iron_preparation,R198 label class statement
+levothyroxine,thyroid_hormone,R198 label class statement
+alendronate,bisphosphonate,R198 label class statement
+ibandronic acid,bisphosphonate,R198 label class statement
+zoledronic acid,bisphosphonate,R198 label class statement
+risedronate sodium,bisphosphonate,R198 label class statement
+disodium etidronate,bisphosphonate,R198 label class statement
+disodium clodronate,bisphosphonate,R198 label class statement
+pamidronate,bisphosphonate,R198 label class statement
+carbamazepine,antiepileptic,R198 label class statement
+sodium valproate,antiepileptic,R198 label class statement
+valproic acid,antiepileptic,R198 label class statement
+divalproex sodium,antiepileptic,R198 label class statement
+phenytoin,antiepileptic,R198 label class statement
+lamotrigine,antiepileptic,R198 label class statement
+levetiracetam,antiepileptic,R198 label class statement
+gabapentin,antiepileptic,R198 label class statement
+pregabalin,antiepileptic,R198 label class statement
+topiramate,antiepileptic,R198 label class statement
+amitriptyline,antidepressant,R198 label class statement
+fluoxetine,antidepressant,R198 label class statement
+sertraline,antidepressant,R198 label class statement
+citalopram,antidepressant,R198 label class statement
+escitalopram,antidepressant,R198 label class statement
+paroxetine,antidepressant,R198 label class statement
+venlafaxine,antidepressant,R198 label class statement
+desvenlafaxine,antidepressant,R198 label class statement
+duloxetine,antidepressant,R198 label class statement
+mirtazapine,antidepressant,R198 label class statement
+bupropion,antidepressant,R198 label class statement
+bupropion hydrochloride,antidepressant,R198 label class statement
+trazodone,antidepressant,R198 label class statement
+clomipramine,antidepressant,R198 label class statement
+imipramine,antidepressant,R198 label class statement
+trimipramine,antidepressant,R198 label class statement
+warfarin,narrow_therapeutic_index_drug,R198 label class statement
+digoxin,narrow_therapeutic_index_drug,R198 label class statement
+phenytoin,narrow_therapeutic_index_drug,R198 label class statement
+carbamazepine,narrow_therapeutic_index_drug,R198 label class statement
+levothyroxine,narrow_therapeutic_index_drug,R198 label class statement
+theophylline,narrow_therapeutic_index_drug,R198 label class statement
+cyclosporine,narrow_therapeutic_index_drug,R198 label class statement
+ambroxol,expectorant,R198 label class statement
+bromhexine,expectorant,R198 label class statement
+bromhexine hydrochloride,expectorant,R198 label class statement
+acetylcysteine,expectorant,R198 label class statement
+guaifenesin,expectorant,R198 label class statement
+guaiphensin,expectorant,R198 label class statement
+potassium iodide,expectorant,R198 label class statement
+ammonium chloride,expectorant,R198 label class statement
+terpin hydrate,expectorant,R198 label class statement
+squill tincture,expectorant,R198 label class statement
+senega extract,expectorant,R198 label class statement
+ipeca,expectorant,R198 label class statement
+ipeca tincture,expectorant,R198 label class statement
+ketoconazole,strong_cyp3a4_inhibitor,R198 label class statement
+itraconazole,strong_cyp3a4_inhibitor,R198 label class statement
+clarithromycin,strong_cyp3a4_inhibitor,R198 label class statement
+ritonavir,strong_cyp3a4_inhibitor,R198 label class statement
+posaconazole,strong_cyp3a4_inhibitor,R198 label class statement
+voriconazole,strong_cyp3a4_inhibitor,R198 label class statement
+rifampicin,cyp3a4_inducer,R198 label class statement
+carbamazepine,cyp3a4_inducer,R198 label class statement
+phenytoin,cyp3a4_inducer,R198 label class statement
+phenobarbital,cyp3a4_inducer,R198 label class statement
+hypericum,cyp3a4_inducer,R198 label class statement
+lapatinib,bcrp_inhibitor,R203 label class statement
+pantoprazole,bcrp_inhibitor,R203 label class statement
+caffeine,cyp1a2_inhibitor,R203 label class statement
+diclofenac,cyp1a2_inhibitor,R203 label class statement
+diazepam,cyp1a2_inhibitor,R203 label class statement
+clomipramine,cyp1a2_inhibitor,R203 label class statement
+imipramine,cyp1a2_inhibitor,R203 label class statement
+fluvoxamine,cyp1a2_inhibitor,R203 label class statement
+theophylline,cyp1a2_inhibitor,R203 label class statement
+amitriptyline,cyp1a2_inhibitor,R203 label class statement
+ciprofloxacin,cyp1a2_inhibitor,R203 label class statement
+bisoprolol,beta_blocker,R203 label class statement
+metoprolol,beta_blocker,R203 label class statement
+atenolol,beta_blocker,R203 label class statement
+nebivolol,beta_blocker,R203 label class statement
+propranolol,beta_blocker,R203 label class statement
+carvedilol,beta_blocker,R203 label class statement
+labetalol,beta_blocker,R203 label class statement
+timolol,beta_blocker,R203 label class statement
+alpelisib,alpelisib_containing,R203 label class statement
+lorlatinib,lorlatinib_containing,R203 label class statement
+osimertinib,osimertinib_containing,R203 label class statement
+ribociclib,ribociclib_containing,R203 label class statement
+selpercatinib,selpercatinib_containing,R203 label class statement
+upadacitinib,upadacitinib_containing,R203 label class statement
+perampanel,perampanel_containing,R203 label class statement
+riluzole,riluzole_containing,R203 label class statement
+rimegepant,rimegepant_containing,R203 label class statement
+ponesimod,ponesimod_containing,R203 label class statement
+icosapent ethyl,icosapent_ethyl_containing,R203 anchor repair
+phenoxymethyl penicillin,phenoxymethyl_penicillin_containing,R203 anchor repair
+eltrombopag olamine,eltrombopag_olamine_containing,R203 anchor repair
+hydroxychloroquine sulfate,hydroxychloroquine_sulfate_containing,R203 anchor repair
+hydroxyethyl starch,hydroxyethyl_starch_containing,R203 anchor repair
+pentosan polysulphate,pentosan_polysulphate_containing,R203 anchor repair
+leuprorelin,leuprorelin_containing,R203 anchor repair
+licorice root,licorice_root_containing,R203 anchor repair
+hexoprenaline,hexoprenaline_containing,R203 anchor repair
+vincamine,vincamine_containing,R203 anchor repair
+thiamphenicol,thiamphenicol_containing,R203 anchor repair
+lipids,lipids_containing,R203 anchor repair
+anethol,anethol_containing,R203 anchor repair
+potassium bicarbonate,potassium_bicarbonate_containing,R203 anchor repair
+interferon beta-1a,interferon_beta-1a_containing,R203 anchor repair
+macrogol 3350,macrogol_3350_containing,R203 anchor repair
+sodium sulfate,sodium_sulfate_containing,R203 anchor repair
+butamirate citrate,butamirate_citrate_containing,R203 anchor repair
+acalabrutinib,acalabrutinib_containing,R203 anchor repair
+axitinib,axitinib_containing,R203 anchor repair
+crizotinib,crizotinib_containing,R203 anchor repair
+olaparib,olaparib_containing,R203 anchor repair
+pazopanib,pazopanib_containing,R203 anchor repair
+nintedanib,nintedanib_containing,R203 anchor repair
+venetoclax,venetoclax_containing,R203 anchor repair
+methotrexate,immunosuppressant,R204 label class statement
+cyclophosphamide,immunosuppressant,R204 label class statement
+cyclosporine,immunosuppressant,R204 label class statement
+azathioprine,immunosuppressant,R204 label class statement
+mycophenolate mofetil,immunosuppressant,R204 label class statement
+tacrolimus,immunosuppressant,R204 label class statement
+sirolimus,immunosuppressant,R204 label class statement
+interferon beta-1a,interferon_beta,R204 label class statement
+interferon beta-1b,interferon_beta,R204 label class statement
+lamivudine,cytidine_analogue,R204 label class statement
+methotrexate,hepatotoxic_medicine,R204 label class statement
+paracetamol,hepatotoxic_medicine,R204 label class statement
+valproic acid,hepatotoxic_medicine,R204 label class statement
+azathioprine,hepatotoxic_medicine,R204 label class statement
+atezolizumab,atezolizumab_containing,R203 label class statement
+durvalumab,durvalumab_containing,R203 label class statement
+alirocumab,alirocumab_containing,R203 label class statement
+ado-trastuzumab emtansine,ado-trastuzumab_emtansine_containing,R203 label class statement
+cladribine,cladribine_containing,R203 label class statement
+degarelix,degarelix_containing,R203 label class statement
+emtricitabine,emtricitabine_containing,R203 label class statement
+asparaginase,asparaginase_containing,R203 label class statement
+enfortumab vedotin-ejfv,enfortumab_vedotin-ejfv_containing,R203 label class statement
+crisaborole,crisaborole_containing,R203 label class statement
+cyclophosphamide,cytotoxic_chemotherapy,R205 label class statement
+doxorubicin,cytotoxic_chemotherapy,R205 label class statement
+cisplatin,cytotoxic_chemotherapy,R205 label class statement
+paclitaxel,cytotoxic_chemotherapy,R205 label class statement
+docetaxel,cytotoxic_chemotherapy,R205 label class statement
+enzalutamide,pgp_inhibitor,R205 label class statement
+cyclosporine,pgp_inhibitor,R205 label class statement
+verapamil,pgp_inhibitor,R205 label class statement
+amiodarone,pgp_inhibitor,R205 label class statement
+fluconazole,cyp2c19_inhibitor,R205 label class statement
+fluvoxamine,cyp2c19_inhibitor,R205 label class statement
+omeprazole,cyp2c19_inhibitor,R205 label class statement
+nivolumab,nivolumab_containing,R203 label class statement
+romiplostim,romiplostim_containing,R203 label class statement
+pegfilgrastim,pegfilgrastim_containing,R203 label class statement
+talazoparib,talazoparib_containing,R203 label class statement
+selumetinib,selumetinib_containing,R203 label class statement
+abatacept,biological_dmard,R206 label class statement
+tocilizumab,biological_dmard,R206 label class statement
+ustekinumab,biological_dmard,R206 label class statement
+secukinumab,biological_dmard,R206 label class statement
+adalimumab,biological_dmard,R206 label class statement
+etanercept,biological_dmard,R206 label class statement
+rituximab,biological_dmard,R206 label class statement
+infliximab,biological_dmard,R206 label class statement
+sarilumab,biological_dmard,R206 label class statement
+measles mumps and rubella virus vaccine live,live_vaccine,R206 label class statement
+live attenuated rotavirus,live_vaccine,R206 label class statement
+bevacizumab,anti_vegf,R206 label class statement
+ranibizumab,anti_vegf,R206 label class statement
+aflibercept,anti_vegf,R206 label class statement
+brolucizumab,anti_vegf,R206 label class statement
+warfarin,cyp2c9_substrate,R206 label class statement
+brentuximab vedotin,brentuximab_vedotin_containing,R203 label class statement
+cabazitaxel,cabazitaxel_containing,R203 label class statement
+carfilzomib,carfilzomib_containing,R203 label class statement
+certolizumab pegol,certolizumab_pegol_containing,R203 label class statement
+golimumab,golimumab_containing,R203 label class statement
+faricimab,faricimab_containing,R203 label class statement
+interferon beta-1a,ms_dmt,R207 label class statement
+interferon beta-1b,ms_dmt,R207 label class statement
+cladribine,ms_dmt,R207 label class statement
+fingolimod,ms_dmt,R207 label class statement
+teriflunomide,ms_dmt,R207 label class statement
+dimethyl fumarate,ms_dmt,R207 label class statement
+rifampicin,ugt1a1_inducer,R207 label class statement
+imiglucerase,imiglucerase_containing,R207 label class statement
+macitentan,macitentan_containing,R203 label class statement
+niraparib,niraparib_containing,R203 label class statement
+zanubrutinib,zanubrutinib_containing,R203 label class statement
+pembrolizumab,pembrolizumab_containing,R203 label class statement
+natalizumab,natalizumab_containing,R203 label class statement
+miglustat,miglustat_containing,R203 label class statement
+raltegravir,raltegravir_containing,R203 label class statement
+trabectedin,trabectedin_containing,R203 label class statement
+allopurinol,xanthine_oxidase_inhibitor,R208 label class statement
+febuxostat,xanthine_oxidase_inhibitor,R208 label class statement
+tranylcypromine,maoi,R208 label class statement
+doxycycline,photosensitising_medicine,R208 label class statement
+griseofulvin,photosensitising_medicine,R208 label class statement
+sulfamethoxazole,photosensitising_medicine,R208 label class statement
+mitotane,mitotane_containing,R203 label class statement
+mercaptopurine,mercaptopurine_containing,R203 label class statement
+netupitant,netupitant_containing,R203 label class statement
+thiotepa,thiotepa_containing,R203 label class statement
+esketamine,esketamine_containing,R203 label class statement
+busulphan,busulphan_containing,R203 label class statement
+polatuzumab,polatuzumab_containing,R203 label class statement
+tremelimumab,tremelimumab_containing,R203 label class statement
+verteporfin,verteporfin_containing,R203 label class statement
+digoxin,pgp_substrate,R198 label class statement
+sirolimus,pgp_substrate,R198 label class statement
+everolimus,pgp_substrate,R198 label class statement
+topotecan,pgp_substrate,R198 label class statement
+lapatinib,pgp_substrate,R198 label class statement
+nilotinib,pgp_substrate,R198 label class statement
+rosuvastatin,bcrp_substrate,R198 label class statement
+methotrexate,bcrp_substrate,R198 label class statement
+mitoxantrone,bcrp_substrate,R198 label class statement
+topotecan,bcrp_substrate,R198 label class statement
+lapatinib,bcrp_substrate,R198 label class statement
+rifampicin,pgp_inducer,R198 label class statement
+carbamazepine,pgp_inducer,R198 label class statement
+phenytoin,pgp_inducer,R198 label class statement
+phenobarbital,pgp_inducer,R198 label class statement
+carvedilol,oct2_substrate,R198 label class statement
+propranolol,oct2_substrate,R198 label class statement
+metformin,oct2_substrate,R198 label class statement
+cisplatin,platinum_chemotherapy,R198 label class statement
+carboplatin,platinum_chemotherapy,R198 label class statement
+oxaliplatin,platinum_chemotherapy,R198 label class statement
+fluorouracil,fluoropyrimidine,R198 label class statement
+capecitabine,fluoropyrimidine,R198 label class statement
+gemfibrozil,cyp2c8_inhibitor,R198 label class statement
+clopidogrel,cyp2c8_inhibitor,R198 label class statement
+levothyroxine,ugt_substrate,R198 label class statement
+valproic acid,ugt_substrate,R198 label class statement
+omeprazole,cyp2c19_substrate,R198 label class statement
+diazepam,cyp2c19_substrate,R198 label class statement
+afatinib,afatinib_containing,R203 label class statement
+alectinib,alectinib_containing,R203 label class statement
+apalutamide,apalutamide_containing,R203 label class statement
+asciminib,asciminib_containing,R203 label class statement
+enzalutamide,enzalutamide_containing,R203 label class statement
+eribulin,eribulin_containing,R203 label class statement
+imiquimod,imiquimod_containing,R203 label class statement
+infliximab,infliximab_containing,R203 label class statement
+interferon beta-1b,interferon_beta_1b_containing,R203 label class statement
+cetuximab,cetuximab_containing,R203 label class statement
+decitabine,decitabine_containing,R203 label class statement
+fampridine,fampridine_containing,R203 label class statement
+paclitaxel protein-bound,paclitaxel_protein_bound_containing,R203 label class statement
+gentamicin,aminoglycoside,R198 label class statement
+amikacin,aminoglycoside,R198 label class statement
+tobramycin,aminoglycoside,R198 label class statement
+streptomycin,aminoglycoside,R198 label class statement
+netilmicin,aminoglycoside,R198 label class statement
+kanamycin,aminoglycoside,R198 label class statement
+neomycin,aminoglycoside,R198 label class statement
+olsalazine,aminosalicylate,R198 label class statement
+mesalazine,aminosalicylate,R198 label class statement
+sulphasalazine,aminosalicylate,R198 label class statement
+amitriptyline,tricyclic_antidepressant,R198 label class statement
+imipramine,tricyclic_antidepressant,R198 label class statement
+melphalan,melphalan_containing,R203 label class statement
+hepatitis b immunoglobulin,hepatitis_b_immunoglobulin_containing,R203 label class statement
+avibactam,avibactam_containing,R203 label class statement
+procarbazine,procarbazine_containing,R203 label class statement
+thioguanine,thioguanine_containing,R203 label class statement
+pralatrexate,pralatrexate_containing,R203 label class statement
+isoproterenol,isoproterenol_containing,R203 label class statement
+iron sucrose,iron_sucrose_containing,R203 label class statement
+amphotericin b liposomal,amphotericin_b_liposomal_containing,R203 label class statement
+paricalcitol,paricalcitol_containing,R203 label class statement
+valganciclovir,valganciclovir_containing,R203 label class statement
+fludarabine,purine_nucleoside_analogue,R198 label class statement
+cladribine,purine_nucleoside_analogue,R198 label class statement
+azathioprine,thiopurine,R198 label class statement
+mercaptopurine,thiopurine,R198 label class statement
+tranexamic acid,antifibrinolytic,R198 label class statement
+ipratropium bromide,anticholinergic,R198 label class statement
+balsalazide,balsalazide_containing,R203 label class statement
+chlorambucil,chlorambucil_containing,R203 label class statement
+lomustine,lomustine_containing,R203 label class statement
+olsalazine,olsalazine_containing,R203 label class statement
+luliconazole,luliconazole_containing,R203 label class statement
+vitamin k,vitamin_k_containing,R203 label class statement
+macrogol 4000,macrogol_4000_containing,R203 label class statement
+testosterone oenanthate,testosterone_oenanthate_containing,R203 label class statement
+penicillin g procaine,penicillin_g_procaine_containing,R203 label class statement
+olodaterol hydrochloride,olodaterol_hydrochloride_containing,R203 label class statement
+ginkgo,ginkgo_containing,R218 monograph subject
+gelatin,gelatin_containing,label (S1076 Gelofusine)
+aliskiren,antihypertensive,ATC C09XA02 falls in C02/C03/C07/C08/C09 (R225)
+ambrisentan,antihypertensive,ATC C02KX02 falls in C02/C03/C07/C08/C09 (R225)
+amiloride,antihypertensive,ATC C03DB01 falls in C02/C03/C07/C08/C09 (R225)
+amlodipine,antihypertensive,ATC C08CA01 falls in C02/C03/C07/C08/C09 (R225)
+atenolol,antihypertensive,ATC C07AB03 falls in C02/C03/C07/C08/C09 (R225)
+azilsartan,antihypertensive,ATC C09CA09 falls in C02/C03/C07/C08/C09 (R225)
+benazepril,antihypertensive,ATC C09AA07 falls in C02/C03/C07/C08/C09 (R225)
+betaxolol,antihypertensive,ATC C07AB05 falls in C02/C03/C07/C08/C09 (R225)
+bisoprolol,antihypertensive,ATC C07AB07 falls in C02/C03/C07/C08/C09 (R225)
+bisoprolol fumarate,antihypertensive,ATC C07AB07 falls in C02/C03/C07/C08/C09 (R225)
+bosentan,antihypertensive,ATC C02KX01 falls in C02/C03/C07/C08/C09 (R225)
+bumetanide,antihypertensive,ATC C03CA02 falls in C02/C03/C07/C08/C09 (R225)
+candesartan,antihypertensive,ATC C09CA06 falls in C02/C03/C07/C08/C09 (R225)
+captopril,antihypertensive,ATC C09AA01 falls in C02/C03/C07/C08/C09 (R225)
+carvedilol,antihypertensive,ATC C07AG02 falls in C02/C03/C07/C08/C09 (R225)
+chlorthalidone,antihypertensive,ATC C03BA04 falls in C02/C03/C07/C08/C09 (R225)
+cilazapril,antihypertensive,ATC C09AA08 falls in C02/C03/C07/C08/C09 (R225)
+clonidine hydrochloride,antihypertensive,ATC C02AC01 falls in C02/C03/C07/C08/C09 (R225)
+clopamide,antihypertensive,ATC C03BA03 falls in C02/C03/C07/C08/C09 (R225)
+diltiazem,antihypertensive,ATC C08DB01 falls in C02/C03/C07/C08/C09 (R225)
+doxazosin,antihypertensive,ATC C02CA04 falls in C02/C03/C07/C08/C09 (R225)
+enalapril,antihypertensive,ATC C09AA02 falls in C02/C03/C07/C08/C09 (R225)
+eplerenone,antihypertensive,ATC C03DA04 falls in C02/C03/C07/C08/C09 (R225)
+eprosartan,antihypertensive,ATC C09CA02 falls in C02/C03/C07/C08/C09 (R225)
+esmolol,antihypertensive,ATC C07AB09 falls in C02/C03/C07/C08/C09 (R225)
+felodipine,antihypertensive,ATC C08CA02 falls in C02/C03/C07/C08/C09 (R225)
+finerenone,antihypertensive,ATC C03DA05 falls in C02/C03/C07/C08/C09 (R225)
+fosinopril,antihypertensive,ATC C09AA09 falls in C02/C03/C07/C08/C09 (R225)
+furosemide,antihypertensive,ATC C03CA01 falls in C02/C03/C07/C08/C09 (R225)
+hydralazine,antihypertensive,ATC C02DB02 falls in C02/C03/C07/C08/C09 (R225)
+hydrochlorothiazide,antihypertensive,ATC C03AA03 falls in C02/C03/C07/C08/C09 (R225)
+imidapril,antihypertensive,ATC C09AA16 falls in C02/C03/C07/C08/C09 (R225)
+indapamide,antihypertensive,ATC C03BA11 falls in C02/C03/C07/C08/C09 (R225)
+irbesartan,antihypertensive,ATC C09CA04 falls in C02/C03/C07/C08/C09 (R225)
+labetalol,antihypertensive,ATC C07AG01 falls in C02/C03/C07/C08/C09 (R225)
+lacidipine,antihypertensive,ATC C08CA09 falls in C02/C03/C07/C08/C09 (R225)
+lercanidipine,antihypertensive,ATC C08CA13 falls in C02/C03/C07/C08/C09 (R225)
+lisinopril,antihypertensive,ATC C09AA03 falls in C02/C03/C07/C08/C09 (R225)
+losartan,antihypertensive,ATC C09CA01 falls in C02/C03/C07/C08/C09 (R225)
+macitentan,antihypertensive,ATC C02KX04 falls in C02/C03/C07/C08/C09 (R225)
+methyldopa,antihypertensive,ATC C02AB01 falls in C02/C03/C07/C08/C09 (R225)
+metolazone,antihypertensive,ATC C03BA08 falls in C02/C03/C07/C08/C09 (R225)
+metoprolol,antihypertensive,ATC C07AB02 falls in C02/C03/C07/C08/C09 (R225)
+metoprolol succinate,antihypertensive,ATC C07AB02 falls in C02/C03/C07/C08/C09 (R225)
+metoprolol tartrate,antihypertensive,ATC C07AB02 falls in C02/C03/C07/C08/C09 (R225)
+minoxidil,antihypertensive,ATC C02DC01 falls in C02/C03/C07/C08/C09 (R225)
+moexipril,antihypertensive,ATC C09AA13 falls in C02/C03/C07/C08/C09 (R225)
+nebivolol,antihypertensive,ATC C07AB12 falls in C02/C03/C07/C08/C09 (R225)
+nebivolol hydrochloride,antihypertensive,ATC C07AB12 falls in C02/C03/C07/C08/C09 (R225)
+nicardipine,antihypertensive,ATC C08CA04 falls in C02/C03/C07/C08/C09 (R225)
+nifedipine,antihypertensive,ATC C08CA05 falls in C02/C03/C07/C08/C09 (R225)
+nimodipine,antihypertensive,ATC C08CA06 falls in C02/C03/C07/C08/C09 (R225)
+olmesartan,antihypertensive,ATC C09CA08 falls in C02/C03/C07/C08/C09 (R225)
+perindopril,antihypertensive,ATC C09AA04 falls in C02/C03/C07/C08/C09 (R225)
+prazosin,antihypertensive,ATC C02CA01 falls in C02/C03/C07/C08/C09 (R225)
+propranolol,antihypertensive,ATC C07AA05 falls in C02/C03/C07/C08/C09 (R225)
+ramipril,antihypertensive,ATC C09AA05 falls in C02/C03/C07/C08/C09 (R225)
+reserpine,antihypertensive,ATC C02AA02 falls in C02/C03/C07/C08/C09 (R225)
+sacubitril,antihypertensive,ATC C09DX04 falls in C02/C03/C07/C08/C09 (R225)
+sodium nitroprusside,antihypertensive,ATC C02DD01 falls in C02/C03/C07/C08/C09 (R225)
+sotalol,antihypertensive,ATC C07AA07 falls in C02/C03/C07/C08/C09 (R225)
+spironolactone,antihypertensive,ATC C03DA01 falls in C02/C03/C07/C08/C09 (R225)
+telmisartan,antihypertensive,ATC C09CA07 falls in C02/C03/C07/C08/C09 (R225)
+timolol,antihypertensive,ATC C07AA06 falls in C02/C03/C07/C08/C09 (R225)
+tolvaptan,antihypertensive,ATC C03XA01 falls in C02/C03/C07/C08/C09 (R225)
+torsemide,antihypertensive,ATC C03CA04 falls in C02/C03/C07/C08/C09 (R225)
+trandolapril,antihypertensive,ATC C09AA10 falls in C02/C03/C07/C08/C09 (R225)
+triamterene,antihypertensive,ATC C03DB02 falls in C02/C03/C07/C08/C09 (R225)
+valsartan,antihypertensive,ATC C09CA03 falls in C02/C03/C07/C08/C09 (R225)
+verapamil,antihypertensive,ATC C08DA01 falls in C02/C03/C07/C08/C09 (R225)
+xipamide,antihypertensive,ATC C03BA10 falls in C02/C03/C07/C08/C09 (R225)
+glyceryl trinitrate,nitrate,"ATC C01DA02 is C01DA, an organic nitrate (R225)"
+isosorbide dinitrate,nitrate,"ATC C01DA08 is C01DA, an organic nitrate (R225)"
+isosorbide-5-mononitrate,nitrate,"ATC C01DA14 is C01DA, an organic nitrate (R225)"
+alizapride,alizapride_containing,the drug itself (R225)
+alpha ketoanalogue of amino acids,ketoanalogue_containing,the drug itself (R227)
+piribedil,piribedil_containing,the drug itself (R227)
+alprazolam,sedative,ATC N05BA12 falls in N05B (anxiolytic) or N05C (hypnotic/sedative) (R227)
+bromazepam,sedative,ATC N05BA08 falls in N05B (anxiolytic) or N05C (hypnotic/sedative) (R227)
+buspirone,sedative,ATC N05BE01 falls in N05B (anxiolytic) or N05C (hypnotic/sedative) (R227)
+calcium,calcium_containing,"ATC A12AA20 is A12AA, a calcium preparation (R227)"
+chlordiazepoxide,sedative,ATC N05BA02 falls in N05B (anxiolytic) or N05C (hypnotic/sedative) (R227)
+dexmedetomidine,sedative,ATC N05CM18 falls in N05B (anxiolytic) or N05C (hypnotic/sedative) (R227)
+diazepam,sedative,ATC N05BA01 falls in N05B (anxiolytic) or N05C (hypnotic/sedative) (R227)
+eszopiclone,sedative,ATC N05CF04 falls in N05B (anxiolytic) or N05C (hypnotic/sedative) (R227)
+hydroxyzine,sedative,ATC N05BB01 falls in N05B (anxiolytic) or N05C (hypnotic/sedative) (R227)
+hyoscine,sedative,ATC N05CM05 falls in N05B (anxiolytic) or N05C (hypnotic/sedative) (R227)
+lavender oil,sedative,ATC N05BX05 falls in N05B (anxiolytic) or N05C (hypnotic/sedative) (R227)
+melatonin,sedative,ATC N05CH01 falls in N05B (anxiolytic) or N05C (hypnotic/sedative) (R227)
+meprobamate,sedative,ATC N05BC01 falls in N05B (anxiolytic) or N05C (hypnotic/sedative) (R227)
+midazolam,sedative,ATC N05CD08 falls in N05B (anxiolytic) or N05C (hypnotic/sedative) (R227)
+oxazepam,sedative,ATC N05BA04 falls in N05B (anxiolytic) or N05C (hypnotic/sedative) (R227)
+potassium clorazepate,sedative,ATC N05BA05 falls in N05B (anxiolytic) or N05C (hypnotic/sedative) (R227)
+tofisopam,sedative,ATC N05BA23 falls in N05B (anxiolytic) or N05C (hypnotic/sedative) (R227)
+valerian extract,sedative,ATC N05CM09 falls in N05B (anxiolytic) or N05C (hypnotic/sedative) (R227)
+zaleplon,sedative,ATC N05CF03 falls in N05B (anxiolytic) or N05C (hypnotic/sedative) (R227)
+zolpidem tartrate,sedative,ATC N05CF02 falls in N05B (anxiolytic) or N05C (hypnotic/sedative) (R227)
+zopiclone,sedative,ATC N05CF01 falls in N05B (anxiolytic) or N05C (hypnotic/sedative) (R227)
+lorazepam,sedative,ATC N05BA06 falls in N05B (anxiolytic) or N05C (hypnotic/sedative) (R227)
+spironolactone,potassium_sparing_diuretic,R379 label class statement: the reference potassium-sparing diuretic; blocks aldosterone receptors in the distal nephron (23 products)
+eplerenone,potassium_sparing_diuretic,"R379 label class statement: selective aldosterone blocker, same mechanism as spironolactone (12 products)"
+amiloride,potassium_sparing_diuretic,"R379 label class statement: blocks the epithelial sodium channel, so potassium is retained (7 products)"
+triamterene,potassium_sparing_diuretic,"R379 label class statement: blocks the epithelial sodium channel, so potassium is retained (1 product)"
+potassium chloride,potassium_salt,"R379 label class statement: the standard oral potassium supplement, and the salt substitutes the label names are potassium chloride (92 products)"
+potassium citrate,potassium_salt,R379 label class statement: an oral potassium salt used for urinary alkalinisation; it delivers the same potassium load (7 products)
+potassium,potassium_salt,"R379 label class statement: the composition declares the element, and in an oral electrolyte, rehydration or syrup product it is necessarily present as a salt; counted as a member so R379 rests on what the product declares rather than on an alias (R228e)"

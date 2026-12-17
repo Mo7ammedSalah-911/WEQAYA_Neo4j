@@ -1,0 +1,70 @@
+{
+ "_note": "Expected row counts for the query library, measured on the R442 load. The runner compares a query's row count with its entry here; a mismatch is a failure, not a warning. Recorded by queries/tests/run_query_tests.py --record.",
+ "queries": {
+  "01_counts.cypher": {
+   "params": {},
+   "rows": 4
+  },
+  "02_q1_ingredient_conflicts.cypher": {
+   "params": {
+    "drug": "warfarin"
+   },
+   "rows": 198
+  },
+  "03_q2_basket.cypher": {
+   "params": {
+    "basket": [
+     "warfarin",
+     "aspirin",
+     "ibuprofen"
+    ]
+   },
+   "rows": 2
+  },
+  "04_q10_absence.cypher": {
+   "params": {
+    "absence_name": "levetiracetam",
+    "include_coverage_statuses": false
+   },
+   "rows": 1
+  },
+  "05_claim_rows_by_severity.cypher": {
+   "params": {},
+   "rows": 6
+  },
+  "06_all_claim_rows.cypher": {
+   "params": {},
+   "rows": 10080
+  },
+  "07_search_bare_fragment.cypher": {
+   "params": {
+    "q": "paracet"
+   },
+   "rows": 50
+  },
+  "08_figure_neighbourhood.cypher": {
+   "params": {},
+   "rows": 12
+  },
+  "09_ingredient_arabic.cypher": {
+   "params": {
+    "q": "باراسيتامول"
+   },
+   "rows": 1
+  },
+  "10_search_tolerant.cypher": {
+   "params": {
+    "q": "paracetmol"
+   },
+   "rows": 25
+  },
+  "11_unreachable_absences.cypher": {
+   "params": {},
+   "rows": 62
+  },
+  "_disclaimer.cypher": {
+   "params": {},
+   "rows": 1
+  }
+ }
+}

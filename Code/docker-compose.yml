@@ -1,0 +1,66 @@
+# Docker Compose for the drug interaction knowledge graph (WEQAYA Part 07).
+#
+# R442: the container names carry this release, and the loader gets MANIFEST.json and MANIFEST.counts mounted. Without
+# those two files the load test has nothing to check the load against and exits 1 on a perfectly good load; without the
+# mount it looked for them at /MANIFEST.json, which is not where they are.
+#
+# `docker compose up -d` is the whole procedure: it starts Neo4j, then a loader service waits for the database to
+# answer, runs the schema-and-load script, and prints the counts it measured. Nothing is copied or loaded by hand.
+#
+# No secret is stored here and there is no default password. NEO4J_PASSWORD must be set in the environment or in a
+# .env file beside this file (copy .env.example and replace the placeholder). If it is missing, compose stops with the
+# message below instead of starting a database with a password everyone can read in this file.
+
+services:
+  neo4j:
+    image: neo4j:4.4.28
+    container_name: weqaya_neo4j_r442
+    ports:
+      - "127.0.0.1:7474:7474"   # HTTP / Neo4j Browser, bound to localhost only
+      - "127.0.0.1:7687:7687"   # Bolt, bound to localhost only
+    environment:
+      NEO4J_AUTH: "neo4j/${NEO4J_PASSWORD:?NEO4J_PASSWORD is not set: copy .env.example to .env and set a password, or export NEO4J_PASSWORD}"
+      # Explicit configuration of the directory the load script reads from: it uses bare file:/// urls, which Neo4j
+      # resolves inside its import directory. The 4.4 image already points there by default, so this line states the
+      # arrangement rather than changing it - and it keeps the arrangement visible to anyone who moves the mount.
+      NEO4J_dbms_directories_import: "/import"
+      NEO4J_dbms_memory_pagecache_size: "512M"
+      NEO4J_dbms_memory_heap_initial__size: "512M"
+      NEO4J_dbms_memory_heap_max__size: "1G"
+    # Resource settings are stated rather than left to the default: 512M page cache, 1G heap ceiling, and a 2G
+    # container ceiling so the database cannot take the whole machine. A larger dataset needs the heap raised
+    # before the page cache.
+    mem_limit: 2g
+    volumes:
+      - kgdata:/data
+      - ./data/neo4j_import:/import:ro
+      - ./cypher:/cypher:ro
+      - ./queries:/queries:ro
+    healthcheck:
+      test: ["CMD-SHELL", "cypher-shell -u neo4j -p \"$${NEO4J_AUTH#neo4j/}\" 'RETURN 1' >/dev/null 2>&1 || exit 1"]
+      interval: 10s
+      timeout: 10s
+      retries: 30
+      start_period: 20s
+
+  loader:
+    image: neo4j:4.4.28
+    container_name: weqaya_loader_r442
+    depends_on:
+      neo4j:
+        condition: service_healthy
+    environment:
+      NEO4J_PASSWORD: "${NEO4J_PASSWORD:?NEO4J_PASSWORD is not set: copy .env.example to .env and set a password, or export NEO4J_PASSWORD}"
+      NEO4J_URI: "bolt://neo4j:7687"
+    volumes:
+      # The loader only talks to the database over Bolt; the server is what reads the CSVs, so this service does not
+      # need them mounted. It does need the two files that state what the load should produce, and they are mounted at
+      # the paths the script resolves ($BASE/../MANIFEST.json with BASE=/cypher).
+      - ./cypher:/cypher:ro
+      - ./MANIFEST.json:/MANIFEST.json:ro
+      - ./MANIFEST.counts:/MANIFEST.counts:ro
+    entrypoint: ["/bin/bash", "/cypher/load-and-verify.sh"]
+    restart: "no"
+
+volumes:
+  kgdata:

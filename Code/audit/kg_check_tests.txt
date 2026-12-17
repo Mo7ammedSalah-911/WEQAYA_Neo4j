@@ -1,0 +1,35 @@
+kg_check suite: 31 cases, 4 failed
+
+PASS warfarin + ibuprofen -> found                              POSITIVE: a direct row, reported with its severity, effect, management and source
+PASS warfarin + ibuprofen answer keys                           only the documented fields
+PASS warfarin + ibuprofen has a source                          every found answer names its source
+PASS warfarin + ibuprofen has an effect and management          the cited document supplies both
+PASS ibuprofen + warfarin -> found                              POSITIVE: same pair, swapped order
+PASS ibuprofen + warfarin answer keys                           only the documented fields
+PASS ibuprofen + warfarin has a source                          every found answer names its source
+PASS ibuprofen + warfarin has an effect and management          the cited document supplies both
+PASS warfarin + clarithromycin -> found                         POSITIVE: a second pair with its own source
+PASS warfarin + clarithromycin answer keys                      only the documented fields
+PASS warfarin + clarithromycin has a source                     every found answer names its source
+PASS warfarin + clarithromycin has an effect and management     the cited document supplies both
+PASS sildenafil + nitroglycerin -> none_recorded                NEGATIVE: no row covers this pair in this graph. It must read as a gap, never as an empty list and never as safety
+PASS sildenafil + nitroglycerin answer keys                     only the documented fields
+PASS sildenafil + glyceryl trinitrate -> none_recorded          NEGATIVE: the same pair under the canonical name, which is what the alias map resolves to
+PASS sildenafil + glyceryl trinitrate answer keys               only the documented fields
+PASS levetiracetam + warfarin -> none_recorded                  NEGATIVE: an absence record exists for levetiracetam alone; it must not become a statement about the pair
+PASS levetiracetam + warfarin answer keys                       only the documented fields
+PASS warfarin + notadrug -> name_not_found                      NEGATIVE: one name is not in the graph
+PASS warfarin + notadrug answer keys                            only the documented fields
+PASS warfarin + notadrug lists the unresolved name              a name that is not in the graph is named back
+FAIL notadrug + alsonotadrug                                    exit 1: horized due to authentication failure.} {gql_status: 50N42} {gql_status_description: error: general processing exception - unexpected error. The client is unauthorized due to authentication failure.}
+
+FAIL sildenafil + isosorbide dinitrate                          exit 1: horized due to authentication failure.} {gql_status: 50N42} {gql_status_description: error: general processing exception - unexpected error. The client is unauthorized due to authentication failure.}
+
+PASS no internal label in the output of --a warfarin            clean
+PASS no internal label in the output of --a sildenafil          clean
+PASS no internal label in the output of --basket warfarin       clean
+PASS no internal label in the output of --coverage warfarin     clean
+PASS no internal label in the output of --product conaz         clean
+PASS no internal label in the output of --a warfarin            clean
+FAIL a basket returns one answer per pair and the combination lane 
+FAIL coverage uses only its documented values                   

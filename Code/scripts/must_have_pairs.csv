@@ -1,0 +1,75 @@
+category,ingredient_a,ingredient_b,why_this_pair
+nitrate_pde5,sildenafil,isosorbide dinitrate,hypotension; the pair the spec names in 3(a)
+nitrate_pde5,sildenafil,nitroglycerin,hypotension; the pair the spec names in 3(b)
+nitrate_pde5,sildenafil,isosorbide mononitrate,hypotension; spec 3(b)
+nitrate_pde5,tadalafil,nitroglycerin,hypotension
+nitrate_pde5,tadalafil,isosorbide dinitrate,hypotension
+nitrate_pde5,vardenafil,nitroglycerin,hypotension
+anticoagulant,warfarin,ibuprofen,bleeding; the row IX-00002
+anticoagulant,warfarin,aspirin,bleeding
+anticoagulant,warfarin,apixaban,dual anticoagulation
+anticoagulant,warfarin,amiodarone,INR rise
+anticoagulant,warfarin,metronidazole,INR rise
+anticoagulant,warfarin,fluconazole,INR rise
+anticoagulant,warfarin,trimethoprim,INR rise
+anticoagulant,warfarin,clarithromycin,INR rise
+anticoagulant,warfarin,rifampicin,INR fall
+anticoagulant,warfarin,paracetamol,INR rise with regular use
+anticoagulant,warfarin,levofloxacin,INR rise
+anticoagulant,warfarin,erythromycin,INR rise
+anticoagulant,warfarin,ketoconazole,INR rise
+serotonergic,tramadol,sertraline,serotonin syndrome
+serotonergic,tramadol,fluoxetine,serotonin syndrome
+serotonergic,linezolid,sertraline,serotonin syndrome
+serotonergic,linezolid,fluoxetine,serotonin syndrome
+serotonergic,amitriptyline,tranylcypromine,serotonin syndrome
+serotonergic,citalopram,tramadol,QT and serotonin
+serotonergic,sumatriptan,sertraline,serotonin syndrome
+serotonergic,venlafaxine,tramadol,serotonin syndrome
+qt_prolongation,ondansetron,amiodarone,QT
+qt_prolongation,citalopram,amiodarone,QT
+qt_prolongation,haloperidol,amiodarone,QT
+qt_prolongation,azithromycin,amiodarone,QT
+qt_prolongation,moxifloxacin,amiodarone,QT
+qt_prolongation,domperidone,clarithromycin,QT
+qt_prolongation,hydroxychloroquine,azithromycin,QT
+qt_prolongation,methadone,ondansetron,QT
+statin_cyp3a4,simvastatin,clarithromycin,rhabdomyolysis
+statin_cyp3a4,simvastatin,itraconazole,rhabdomyolysis
+statin_cyp3a4,simvastatin,ritonavir,rhabdomyolysis
+statin_cyp3a4,simvastatin,gemfibrozil,rhabdomyolysis
+statin_cyp3a4,atorvastatin,clarithromycin,rhabdomyolysis
+statin_cyp3a4,atorvastatin,itraconazole,rhabdomyolysis
+statin_cyp3a4,atorvastatin,cyclosporine,rhabdomyolysis
+statin_cyp3a4,simvastatin,amiodarone,rhabdomyolysis
+statin_cyp3a4,simvastatin,diltiazem,rhabdomyolysis
+statin_cyp3a4,lovastatin,clarithromycin,rhabdomyolysis
+methotrexate,methotrexate,trimethoprim,marrow suppression; spec 3(b)
+methotrexate,methotrexate,sulfamethoxazole,marrow suppression; spec 3(b)
+methotrexate,methotrexate,ibuprofen,renal clearance
+methotrexate,methotrexate,aspirin,renal clearance
+methotrexate,methotrexate,ketoprofen,renal clearance
+potassium,lisinopril,spironolactone,hyperkalaemia
+potassium,lisinopril,potassium chloride,hyperkalaemia
+potassium,valsartan,spironolactone,hyperkalaemia
+potassium,ramipril,trimethoprim,hyperkalaemia
+potassium,losartan,potassium chloride,hyperkalaemia
+lithium,lithium,ibuprofen,lithium toxicity
+lithium,lithium,hydrochlorothiazide,lithium toxicity
+lithium,lithium,ramipril,lithium toxicity
+lithium,lithium,indomethacin,lithium toxicity
+maoi,tranylcypromine,pethidine,serotonin syndrome
+digoxin,digoxin,amiodarone,digoxin toxicity
+digoxin,digoxin,verapamil,digoxin toxicity
+digoxin,digoxin,clarithromycin,digoxin toxicity
+digoxin,digoxin,furosemide,hypokalaemia
+clopidogrel_ppi,clopidogrel,omeprazole,reduced activation
+clopidogrel_ppi,clopidogrel,esomeprazole,reduced activation
+fluoroquinolone,ciprofloxacin,tizanidine,CNS depression
+fluoroquinolone,levofloxacin,tizanidine,CNS depression
+ergot,ergotamine,clarithromycin,ergotism
+ergot,ergotamine,ritonavir,ergotism
+nsaid_ace,ibuprofen,lisinopril,renal function
+nsaid_ace,diclofenac,ramipril,renal function
+nsaid_ace,ketorolac,ibuprofen,duplication and bleeding
+nsaid_ace,ketorolac,methotrexate,renal clearance

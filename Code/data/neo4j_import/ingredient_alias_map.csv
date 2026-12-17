@@ -1,0 +1,57 @@
+alias,canonical,alias_product_count,decision
+n-acetyl cysteine,acetylcysteine,31,merge
+n-acetyl l-cysteine,acetylcysteine,15,merge
+aloe barbadensis extract,aloe barbadensis leaf extract,2,merge
+alpha tocopherol,alpha-tocopherol,2,merge
+l-ascorbic acid,ascorbic acid,19,merge
+ashwaganda,ashwagandha,3,merge
+avocado soya bean,avocado soybean,2,merge
+chamomil extract,chamomile extract,2,merge
+chlorohexidine,chlorhexidine,4,merge
+cyclopiroxolamine,ciclopirox olamine,2,merge
+cineol,cineole,4,merge
+collagen type ii,collagen type 2,2,merge
+cyanocobalamine,cyanocobalamin,5,merge
+dexapanthenol,dexpanthenol,7,merge
+dimethicon,dimethicone,4,merge
+echinaceae purpurea,echinacea purpurea,7,merge
+ferrous glycine complex,ferrous-glycine complex,3,merge
+follic acid,folic acid,9,merge
+fucidic acid,fusidic acid,12,merge
+ginger roots,ginger root,2,merge
+glucosamin,glucosamine,3,merge
+l-glutathione,glutathione,4,merge
+green coffee beans,green coffee bean,2,merge
+grindelia herb extract,grindelia herba extract,2,merge
+hesperdin,hesperidin,4,merge
+iron glycinate,iron bisglycinate,2,merge
+methionine,l-methionine,7,merge
+lactobacillus reutri,lactobacillus reuteri,3,merge
+licorice roots,licorice root,2,merge
+menthol crystal,menthol crystals,9,merge
+methyl sulphonyl methane,methyl sulfonyl methane,22,merge
+methylcobalamine,methylcobalamin,7,merge
+multivitamin,multivitamins,5,merge
+omega-3 fatty acid,omega-3 fatty acids,3,merge
+omega fish oil,omega-3 fish oil,6,merge
+p-aminobenzoic acid,para-aminobenzoic acid,2,merge
+phenylepherine,phenylephrine,11,merge
+phosphorous,phosphorus,4,merge
+phthalyl sulphathiazole,phthalyl sulfathiazole,3,merge
+phytomenadione,phytonadione,2,merge
+probiotic,probiotics,13,merge
+quercetine,quercetin,2,merge
+raspberry ketones,raspberry ketone,3,merge
+rutosid,rutoside,8,merge
+soy isoflavone,soy isoflavones,2,merge
+soya lecithin,soy lecithin,2,merge
+soya bean oil,soybean oil,10,merge
+tea trea extract,tea tree extract,2,merge
+tea trea oil,tea tree oil,2,merge
+tee tree oil,tea tree oil,3,merge
+thiamin,thiamine,6,merge
+thyme liquid extract,thyme fluid extract,10,merge
+traxerutin,troxerutin,2,merge
+tumeric extract,turmeric extract,2,merge
+terpentine oil,turpentine oil,3,merge
+ethinylestradiol,ethinyl estradiol,0,"R305: the ATC group name and the common spelling are ""ethinylestradiol""; the node name is the spaced form with 38 products. No product string in the data uses the unspaced form, so this maps the spelling rather than a row."

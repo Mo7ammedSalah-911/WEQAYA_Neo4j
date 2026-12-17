@@ -1,0 +1,10 @@
+F5 near-duplicate check
+
+OK   avocado soybean unsaponifiables | avocado-soybean unsaponifiables alias        interaction rows: none
+OK   ferrous glycine sulfate complex | ferrous-glycine sulfate complex decision     interaction rows: ferrous glycine sulfate complex, ferrous-glycine sulfate complex
+OK   hemi cellulase | hemicellulase                             alias        interaction rows: none
+OK   myo inositol | myo-inositol                                alias        interaction rows: none
+OK   omega 3 | omega-3                                          alias        interaction rows: none
+
+5 pairs differing only by punctuation or spacing, 0 unrecorded
+A pair with no interaction row improves product search and ingredient lookup only; it does not change interaction reach, and that is measured above rather than assumed.

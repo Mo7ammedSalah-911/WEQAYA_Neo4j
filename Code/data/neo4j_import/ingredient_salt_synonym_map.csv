@@ -1,0 +1,392 @@
+alias,canonical,kind,resolve_rows,alias_product_count,canonical_product_count,basis,review
+chlorpheniramine maleate,chlorpheniramine,salt,move,2,95,manual review of the product ingredient names against the graph ingredients (R120),ok
+hydroxyzine hydrochloride,hydroxyzine,salt,move,2,1,manual review of the product ingredient names against the graph ingredients (R120),ok
+pheniramine maleate,pheniramine,salt,move,1,6,manual review of the product ingredient names against the graph ingredients (R120),ok
+rupatadine fumarate,rupatadine,salt,move,1,10,manual review of the product ingredient names against the graph ingredients (R120),ok
+meclizine hydrochloride,meclizine,salt,move,2,11,manual review of the product ingredient names against the graph ingredients (R120),ok
+metoprolol succinate,metoprolol,salt,move,4,1,manual review of the product ingredient names against the graph ingredients (R120),ok
+metoprolol tartrate,metoprolol,salt,move,3,1,manual review of the product ingredient names against the graph ingredients (R120),ok
+bisoprolol fumarate,bisoprolol,salt,move,53,3,manual review of the product ingredient names against the graph ingredients (R120),ok
+nebivolol hydrochloride,nebivolol,salt,move,25,4,manual review of the product ingredient names against the graph ingredients (R120),ok
+metformin hydrochloride,metformin,salt,move,65,148,manual review of the product ingredient names against the graph ingredients (R120),ok
+epinephrine,adrenaline,INN_vs_USAN_synonym,move,4,15,manual review of the product ingredient names against the graph ingredients (R120),ok
+divalproex sodium,valproic acid,salt,move,3,15,manual review of the product ingredient names against the graph ingredients (R120),ok
+sodium valproate,valproic acid,salt,move,24,15,manual review of the product ingredient names against the graph ingredients (R120),ok
+sodium fusidate,fusidic acid,salt,move,11,52,manual review of the product ingredient names against the graph ingredients (R120),ok
+hydrocortisone acetate,hydrocortisone,salt_ester,move,11,39,manual review of the product ingredient names against the graph ingredients (R120),ok
+hydrocortisone sodium succinate,hydrocortisone,salt_ester,move,3,39,manual review of the product ingredient names against the graph ingredients (R120),ok
+hydrocortisone butyrate,hydrocortisone,salt_ester,move,2,39,manual review of the product ingredient names against the graph ingredients (R120),ok
+betamethasone dipropionate,betamethasone,salt_ester,move,10,90,manual review of the product ingredient names against the graph ingredients (R120),ok
+betamethasone sodium phosphate,betamethasone,salt,move,7,90,manual review of the product ingredient names against the graph ingredients (R120),ok
+betamethasone disodium phosphate,betamethasone,salt,move,1,90,manual review of the product ingredient names against the graph ingredients (R120),ok
+dexamethasone sodium phosphate,dexamethasone,salt,move,11,74,manual review of the product ingredient names against the graph ingredients (R120),ok
+dexamethasone acetate,dexamethasone,salt_ester,move,1,74,manual review of the product ingredient names against the graph ingredients (R120),ok
+methylprednisolone sodium succinate,methylprednisolone,salt,move,6,5,manual review of the product ingredient names against the graph ingredients (R120),ok
+methylprednisolone acetate,methylprednisolone,salt_ester,move,4,5,manual review of the product ingredient names against the graph ingredients (R120),ok
+methylprednisolone aceponate,methylprednisolone,salt_ester,move,1,5,manual review of the product ingredient names against the graph ingredients (R120),ok
+mometasone furoate,mometasone,salt_ester,move,30,17,manual review of the product ingredient names against the graph ingredients (R120),ok
+fluticasone propionate,fluticasone,salt_ester,move,24,22,manual review of the product ingredient names against the graph ingredients (R120),ok
+beclomethasone dipropionate,beclomethasone,salt_ester,move,6,5,manual review of the product ingredient names against the graph ingredients (R120),ok
+diflucortolone valerate,diflucortolone,salt_ester,move,4,5,manual review of the product ingredient names against the graph ingredients (R120),ok
+clobetasone butyrate,clobetasone,salt_ester,move,1,2,manual review of the product ingredient names against the graph ingredients (R120),ok
+solifenacin succinate,solifenacin,salt,move,19,7,manual review of the product ingredient names against the graph ingredients (R120),ok
+formoterol fumarate,formoterol,salt,move,11,13,manual review of the product ingredient names against the graph ingredients (R120),ok
+sildenafil citrate,sildenafil,salt,move,2,2,manual review of the product ingredient names against the graph ingredients (R120),ok
+brimonidine tartrate,brimonidine,salt,move,9,12,manual review of the product ingredient names against the graph ingredients (R120),ok
+articaine hydrochloride,articaine,salt,move,2,6,manual review of the product ingredient names against the graph ingredients (R120),ok
+dapoxetine hydrochloride,dapoxetine,salt,move,2,33,manual review of the product ingredient names against the graph ingredients (R120),ok
+econazole nitrate,econazole,salt,move,2,15,manual review of the product ingredient names against the graph ingredients (R120),ok
+bromhexine hydrochloride,bromhexine,salt,move,1,20,manual review of the product ingredient names against the graph ingredients (R120),ok
+phenazopyridine hydrochloride,phenazopyridine,salt,move,1,2,manual review of the product ingredient names against the graph ingredients (R120),ok
+tetryzoline hydrochloride,tetrahydrozoline,salt,move,1,3,manual review of the product ingredient names against the graph ingredients (R120) (R221 collapsed the chain to the terminal canonical),ok
+betaine hydrochloride,betaine,salt,move,1,7,manual review of the product ingredient names against the graph ingredients (R120),ok
+l-arginine hydrochloride,l-arginine,salt,move,1,9,manual review of the product ingredient names against the graph ingredients (R120),ok
+l-histidine hydrochloride,l-histidine,salt,move,1,12,manual review of the product ingredient names against the graph ingredients (R120),ok
+l-carnitine tartrate,l-carnitine,salt,move,1,15,manual review of the product ingredient names against the graph ingredients (R120),ok
+l-lysine acetate,l-lysine,salt,move,4,9,manual review of the product ingredient names against the graph ingredients (R120),ok
+testosterone enanthate,testosterone,salt_ester,move,1,4,manual review of the product ingredient names against the graph ingredients (R120),ok
+testosterone propionate,testosterone,salt_ester,move,1,4,manual review of the product ingredient names against the graph ingredients (R120),ok
+nandrolone decanoate,nandrolone,salt_ester,move,5,1,manual review of the product ingredient names against the graph ingredients (R120),ok
+cefadroxil monohydrate,cefadroxil,hydrate,move,1,40,manual review of the product ingredient names against the graph ingredients (R120),ok
+citric acid monohydrate,citric acid,hydrate,move,1,35,manual review of the product ingredient names against the graph ingredients (R120),ok
+lactose monohydrate,lactose,hydrate,move,1,1,manual review of the product ingredient names against the graph ingredients (R120),ok
+rutoside trihydrate,rutoside,hydrate,move,2,29,manual review of the product ingredient names against the graph ingredients (R120),ok
+hyaluronic acid sodium salt,hyaluronic acid,salt,move,5,55,manual review of the product ingredient names against the graph ingredients (R120),ok
+sodium hyaluronate,hyaluronic acid,salt,move,94,55,manual review of the product ingredient names against the graph ingredients (R120),ok
+chondroitin sulfate,chondroitin,synonym,move,29,56,manual review of the product ingredient names against the graph ingredients (R120),ok
+chondroitin sulfate sodium,chondroitin,salt,move,1,56,manual review of the product ingredient names against the graph ingredients (R120),ok
+glucosamine sulfate,glucosamine,salt,move,22,76,manual review of the product ingredient names against the graph ingredients (R120),ok
+glucosamine hydrochloride,glucosamine,salt,move,10,76,manual review of the product ingredient names against the graph ingredients (R120),ok
+chlorhexidine gluconate,chlorhexidine,salt,move,27,159,manual review of the product ingredient names against the graph ingredients (R120),ok
+chlorhexidine acetate,chlorhexidine,salt,move,1,159,manual review of the product ingredient names against the graph ingredients (R120),ok
+saccharin sodium,saccharin,salt,move,11,3,manual review of the product ingredient names against the graph ingredients (R120),ok
+cromolyn sodium,cromolyn,salt,move,1,1,manual review of the product ingredient names against the graph ingredients (R120),ok
+piperazine citrate,piperazine,salt,move,3,13,manual review of the product ingredient names against the graph ingredients (R120),ok
+ascorbic acid,vitamin c,synonym,move,19,246,manual review of the product ingredient names against the graph ingredients (R120),ok
+sodium ascorbate,vitamin c,salt,move,6,246,manual review of the product ingredient names against the graph ingredients (R120),ok
+calcium ascorbate,vitamin c,salt,move,1,246,manual review of the product ingredient names against the graph ingredients (R120),ok
+cyanocobalamin,vitamin b12,synonym,move,8,104,"manual review of the product ingredient names against the graph ingredients (R120) R229g: withdrawn on main's ruling of 10 December - a group label is not a substance. Vitamin B12 is the group of cobalamins and cyanocobalamin is one member, so aliasing the member to the group is the error R228c rejects, the same shape as writing metformin for biguanides. The edge that stays is the specific-to-specific one, b12 to cyanocobalamin, with the declared composition that justifies it. The cost is recorded in the coverage rows: cyanocobalamin and b12 reached the graph only through this edge, so both return to unaccounted until a label names them.",wrong
+methylcobalamin,vitamin b12,vitamer,move,48,104,"manual review of the product ingredient names against the graph ingredients (R120) R228g: withdrawn under the R228c identity rule - WHO gives this name its own level-5 code (B03BA05) while vitamin b12 is cyanocobalamin B03BA01, so a kind label (""vitamer"") is the only thing joining them, and the merge put methylcobalamin b12 two hops from its target (V117).",wrong
+hydroxocobalamin,vitamin b12,vitamer,move,14,104,"manual review of the product ingredient names against the graph ingredients (R120) R228g: withdrawn under the R228c identity rule - WHO gives this name its own level-5 code (B03BA03) while vitamin b12 is cyanocobalamin B03BA01, so a kind label (""vitamer"") is the only thing joining them, and the merge put methylcobalamin b12 two hops from its target (V117).",wrong
+pyridoxine hydrochloride,vitamin b6,salt,move,6,12,manual review of the product ingredient names against the graph ingredients (R120) (R221 collapsed the chain to the terminal canonical),ok
+pyridoxal 5-phosphate,vitamin b6,vitamer,move,3,114,manual review of the product ingredient names against the graph ingredients (R120),ok
+thiamine,vitamin b1,synonym,move,2,67,manual review of the product ingredient names against the graph ingredients (R120),ok
+thiamine hydrochloride,vitamin b1,salt,move,2,67,manual review of the product ingredient names against the graph ingredients (R120),ok
+riboflavin,vitamin b2,synonym,move,5,31,manual review of the product ingredient names against the graph ingredients (R120),ok
+riboflavin sodium phosphate,vitamin b2,salt,move,1,31,manual review of the product ingredient names against the graph ingredients (R120),ok
+retinol,vitamin a,synonym,move,9,31,manual review of the product ingredient names against the graph ingredients (R120),ok
+vitamin a palmitate,vitamin a,salt_ester,move,2,31,manual review of the product ingredient names against the graph ingredients (R120),ok
+cholecalciferol,vitamin d3,synonym,move,15,62,manual review of the product ingredient names against the graph ingredients (R120),ok
+ergocalciferol,vitamin d2,synonym,move,3,1,manual review of the product ingredient names against the graph ingredients (R120),ok
+tocopherol,vitamin e,synonym,move,17,114,manual review of the product ingredient names against the graph ingredients (R120),ok
+d-alpha tocopherol,vitamin e,synonym,move,1,114,manual review of the product ingredient names against the graph ingredients (R120),ok
+dl-alpha tocopherol,vitamin e,synonym,move,1,114,manual review of the product ingredient names against the graph ingredients (R120),ok
+vitamin e acetate,vitamin e,salt_ester,move,1,114,manual review of the product ingredient names against the graph ingredients (R120),ok
+levosalbutamol,salbutamol,active_enantiomer,move,1,53,manual review of the product ingredient names against the graph ingredients (R120),ok
+calcium carbonate,calcium,element_salt,product_only,38,33,manual review of the product ingredient names against the graph ingredients (R120),ok
+calcium chloride,calcium,element_salt,product_only,55,33,manual review of the product ingredient names against the graph ingredients (R120),ok
+calcium gluconate,calcium,element_salt,product_only,5,33,manual review of the product ingredient names against the graph ingredients (R120),ok
+calcium citrate,calcium,element_salt,product_only,3,33,manual review of the product ingredient names against the graph ingredients (R120),ok
+calcium lactate,calcium,element_salt,product_only,1,33,manual review of the product ingredient names against the graph ingredients (R120),ok
+calcium levulinate,calcium,element_salt,product_only,3,33,manual review of the product ingredient names against the graph ingredients (R120),ok
+calcium phosphate,calcium,element_salt,product_only,1,33,manual review of the product ingredient names against the graph ingredients (R120),ok
+calcium hydroxide,calcium,element_salt,product_only,3,33,manual review of the product ingredient names against the graph ingredients (R120),ok
+zinc sulfate,zinc,element_salt,product_only,11,72,manual review of the product ingredient names against the graph ingredients (R120),ok
+zinc gluconate,zinc,element_salt,product_only,7,72,manual review of the product ingredient names against the graph ingredients (R120),ok
+zinc acetate,zinc,element_salt,product_only,4,72,manual review of the product ingredient names against the graph ingredients (R120),ok
+zinc chloride,zinc,element_salt,product_only,3,72,manual review of the product ingredient names against the graph ingredients (R120),ok
+zinc bisglycinate,zinc,element_salt,product_only,1,72,manual review of the product ingredient names against the graph ingredients (R120),ok
+magnesium oxide,magnesium,element_salt,product_only,9,29,manual review of the product ingredient names against the graph ingredients (R120),ok
+magnesium hydroxide,magnesium,element_salt,product_only,22,29,manual review of the product ingredient names against the graph ingredients (R120),ok
+magnesium carbonate,magnesium,element_salt,product_only,7,29,manual review of the product ingredient names against the graph ingredients (R120),ok
+magnesium citrate,magnesium,element_salt,product_only,6,29,manual review of the product ingredient names against the graph ingredients (R120),ok
+magnesium sulfate,magnesium,element_salt,product_only,5,29,manual review of the product ingredient names against the graph ingredients (R120),ok
+magnesium chloride,magnesium,element_salt,product_only,10,29,manual review of the product ingredient names against the graph ingredients (R120),ok
+ferrous sulfate,iron,element_salt,product_only,2,61,manual review of the product ingredient names against the graph ingredients (R120),ok
+ferrous fumarate,iron,element_salt,product_only,12,61,manual review of the product ingredient names against the graph ingredients (R120),ok
+ferrous bisglycinate,iron,element_salt,product_only,7,61,manual review of the product ingredient names against the graph ingredients (R120),ok
+iron bisglycinate,iron,element_salt,product_only,5,61,manual review of the product ingredient names against the graph ingredients (R120),ok
+potassium chloride,potassium,element_salt,product_only,92,15,manual review of the product ingredient names against the graph ingredients (R120),ok
+sodium chloride,sodium,element_salt,product_only,194,9,manual review of the product ingredient names against the graph ingredients (R120),ok
+sodium bicarbonte,sodium,spelling,product_only,14,75,"manual review of the product ingredient names against the graph ingredients (R120) (R221 collapsed the chain to the terminal canonical) the dataset carries both spellings as separate nodes and sodium bicarbonate is the correct one (sodium bicarbonate). The name is kept as it is in his data; this row is what makes a query on either spelling answer (R229o, main's ruling: do not correct the data, let the map carry the spelling) [R229o: pointed at the terminal canonical rather than at another alias, so no alias points at an alias]",ok
+sodium flouride,sodium fluoride,spelling,product_only,2,26,manual review of the product ingredient names against the graph ingredients (R120),ok
+sodium monoflourophosphate,sodium monofluorophosphate,spelling,product_only,1,6,manual review of the product ingredient names against the graph ingredients (R120),ok
+sodium monoflurophosphate,sodium monofluorophosphate,spelling,product_only,1,6,manual review of the product ingredient names against the graph ingredients (R120),ok
+pescesomeprazole,esomeprazole,spelling,product_only,3,95,manual review of the product ingredient names against the graph ingredients (R120),ok
+citicoline sodium,citicoline,salt,move,5,60,"the dataset carries citicoline sodium as its own node with 5 products; the salt resolves to the base substance, R145",ok
+aloe vera extract,aloe vera,preparation_variant,move,34,49,"preparation form of the same substance; the interaction and condition data sit on the canonical node (R152, name normalisation over the form words extract, dry extract, tincture, powder, oil, root, leaf, leaves, seed, fruit, herb, decoction, infusion, juice, concentrate)",ok
+aloe vera leaf extract,aloe vera,preparation_variant,move,1,49,"preparation form of the same substance; the interaction and condition data sit on the canonical node (R152, name normalisation over the form words extract, dry extract, tincture, powder, oil, root, leaf, leaves, seed, fruit, herb, decoction, infusion, juice, concentrate)",ok
+aloe vera oil,aloe vera,preparation_variant,move,1,49,"preparation form of the same substance; the interaction and condition data sit on the canonical node (R152, name normalisation over the form words extract, dry extract, tincture, powder, oil, root, leaf, leaves, seed, fruit, herb, decoction, infusion, juice, concentrate)",ok
+chamomile extract,chamomile,preparation_variant,move,48,67,"preparation form of the same substance; the interaction and condition data sit on the canonical node (R152, name normalisation over the form words extract, dry extract, tincture, powder, oil, root, leaf, leaves, seed, fruit, herb, decoction, infusion, juice, concentrate)",ok
+chamomile oil,chamomile,preparation_variant,move,14,67,"preparation form of the same substance; the interaction and condition data sit on the canonical node (R152, name normalisation over the form words extract, dry extract, tincture, powder, oil, root, leaf, leaves, seed, fruit, herb, decoction, infusion, juice, concentrate)",ok
+clove extract,clove oil,preparation_variant,move,12,50,"preparation form of the same substance; the interaction and condition data sit on the canonical node (R152, name normalisation over the form words extract, dry extract, tincture, powder, oil, root, leaf, leaves, seed, fruit, herb, decoction, infusion, juice, concentrate)",ok
+licorice extract,licorice,preparation_variant,move,37,47,"preparation form of the same substance; the interaction and condition data sit on the canonical node (R152, name normalisation over the form words extract, dry extract, tincture, powder, oil, root, leaf, leaves, seed, fruit, herb, decoction, infusion, juice, concentrate)",ok
+licorice powder,licorice,preparation_variant,move,1,47,"preparation form of the same substance; the interaction and condition data sit on the canonical node (R152, name normalisation over the form words extract, dry extract, tincture, powder, oil, root, leaf, leaves, seed, fruit, herb, decoction, infusion, juice, concentrate)",ok
+licorice root,licorice,preparation_variant,move,3,47,"preparation form of the same substance; the interaction and condition data sit on the canonical node (R152, name normalisation over the form words extract, dry extract, tincture, powder, oil, root, leaf, leaves, seed, fruit, herb, decoction, infusion, juice, concentrate)",ok
+licorice root dry extract powder,licorice,preparation_variant,move,1,47,"preparation form of the same substance; the interaction and condition data sit on the canonical node (R152, name normalisation over the form words extract, dry extract, tincture, powder, oil, root, leaf, leaves, seed, fruit, herb, decoction, infusion, juice, concentrate)",ok
+licorice root extract,licorice,preparation_variant,move,10,47,"preparation form of the same substance; the interaction and condition data sit on the canonical node (R152, name normalisation over the form words extract, dry extract, tincture, powder, oil, root, leaf, leaves, seed, fruit, herb, decoction, infusion, juice, concentrate)",ok
+menthol oil,menthol,preparation_variant,move,8,149,"preparation form of the same substance; the interaction and condition data sit on the canonical node (R152, name normalisation over the form words extract, dry extract, tincture, powder, oil, root, leaf, leaves, seed, fruit, herb, decoction, infusion, juice, concentrate)",ok
+senna extract,senna,preparation_variant,move,2,4,"preparation form of the same substance; the interaction and condition data sit on the canonical node (R152, name normalisation over the form words extract, dry extract, tincture, powder, oil, root, leaf, leaves, seed, fruit, herb, decoction, infusion, juice, concentrate)",ok
+tea tree extract,tea tree oil,preparation_variant,move,6,84,"preparation form of the same substance; the interaction and condition data sit on the canonical node (R152, name normalisation over the form words extract, dry extract, tincture, powder, oil, root, leaf, leaves, seed, fruit, herb, decoction, infusion, juice, concentrate)",ok
+thyme extract,thyme,preparation_variant,move,37,88,"preparation form of the same substance; the interaction and condition data sit on the canonical node (R152, name normalisation over the form words extract, dry extract, tincture, powder, oil, root, leaf, leaves, seed, fruit, herb, decoction, infusion, juice, concentrate)",ok
+thyme extract powder,thyme,preparation_variant,move,1,88,"preparation form of the same substance; the interaction and condition data sit on the canonical node (R152, name normalisation over the form words extract, dry extract, tincture, powder, oil, root, leaf, leaves, seed, fruit, herb, decoction, infusion, juice, concentrate)",ok
+thyme fluid extract,thyme,preparation_variant,move,21,88,"preparation form of the same substance; the interaction and condition data sit on the canonical node (R152, name normalisation over the form words extract, dry extract, tincture, powder, oil, root, leaf, leaves, seed, fruit, herb, decoction, infusion, juice, concentrate)",ok
+thyme herb,thyme,preparation_variant,move,1,88,"preparation form of the same substance; the interaction and condition data sit on the canonical node (R152, name normalisation over the form words extract, dry extract, tincture, powder, oil, root, leaf, leaves, seed, fruit, herb, decoction, infusion, juice, concentrate)",ok
+thyme herb extract,thyme,preparation_variant,move,3,88,"preparation form of the same substance; the interaction and condition data sit on the canonical node (R152, name normalisation over the form words extract, dry extract, tincture, powder, oil, root, leaf, leaves, seed, fruit, herb, decoction, infusion, juice, concentrate)",ok
+thyme leaf extract,thyme,preparation_variant,move,9,88,"preparation form of the same substance; the interaction and condition data sit on the canonical node (R152, name normalisation over the form words extract, dry extract, tincture, powder, oil, root, leaf, leaves, seed, fruit, herb, decoction, infusion, juice, concentrate)",ok
+thyme leaves,thyme,preparation_variant,move,5,88,"preparation form of the same substance; the interaction and condition data sit on the canonical node (R152, name normalisation over the form words extract, dry extract, tincture, powder, oil, root, leaf, leaves, seed, fruit, herb, decoction, infusion, juice, concentrate)",ok
+thyme leaves fluid extract,thyme,preparation_variant,move,1,88,"preparation form of the same substance; the interaction and condition data sit on the canonical node (R152, name normalisation over the form words extract, dry extract, tincture, powder, oil, root, leaf, leaves, seed, fruit, herb, decoction, infusion, juice, concentrate)",ok
+thyme oil,thyme,preparation_variant,move,20,88,"preparation form of the same substance; the interaction and condition data sit on the canonical node (R152, name normalisation over the form words extract, dry extract, tincture, powder, oil, root, leaf, leaves, seed, fruit, herb, decoction, infusion, juice, concentrate)",ok
+ivy dry leaves extract,ivy leaf extract,preparation_variant,move,1,38,"preparation form of the same substance (R152). Both ivy nodes carry the same twelve condition rows from S296, so an extract name resolves to the extract node and reaches identical data",ok
+ivy extract,ivy leaf extract,preparation_variant,move,16,38,"preparation form of the same substance (R152). Both ivy nodes carry the same twelve condition rows from S296, so an extract name resolves to the extract node and reaches identical data",ok
+ivy leaf,ivy leaf extract,preparation_variant,move,16,38,"preparation form of the same substance (R152). Both ivy nodes carry the same twelve condition rows from S296, so an extract name resolves to the extract node and reaches identical data",ok
+ivy leaf dry extract,ivy leaf extract,preparation_variant,move,3,38,"preparation form of the same substance (R152). Both ivy nodes carry the same twelve condition rows from S296, so an extract name resolves to the extract node and reaches identical data",ok
+ivy leaf extract powder,ivy leaf extract,preparation_variant,move,1,38,"preparation form of the same substance (R152). Both ivy nodes carry the same twelve condition rows from S296, so an extract name resolves to the extract node and reaches identical data",ok
+ivy leaf powder extract,ivy leaf extract,preparation_variant,move,2,38,"preparation form of the same substance (R152). Both ivy nodes carry the same twelve condition rows from S296, so an extract name resolves to the extract node and reaches identical data",ok
+ivy leaves extract,ivy leaf extract,preparation_variant,move,9,38,"preparation form of the same substance (R152). Both ivy nodes carry the same twelve condition rows from S296, so an extract name resolves to the extract node and reaches identical data",ok
+ivy powder,ivy leaf extract,preparation_variant,move,1,38,"preparation form of the same substance (R152). Both ivy nodes carry the same twelve condition rows from S296, so an extract name resolves to the extract node and reaches identical data",ok
+ivy powder extract,ivy leaf extract,preparation_variant,move,1,38,"preparation form of the same substance (R152). Both ivy nodes carry the same twelve condition rows from S296, so an extract name resolves to the extract node and reaches identical data",ok
+methyl sulfonyl methane,msm,synonym,move,36,39,"same substance: MSM is methyl sulfonyl methane, and the source data carries both names (R155)",ok
+eucalyptus,eucalyptus oil,synonym,move,32,33,"the 32 products carrying the bare name are syrups, gels, mouthwashes, sprays and a vaginal wash, none of them a comminuted leaf or tea preparation, so the name is the oil; Eucalypti folium is a separate monograph and covers the leaf (R157)",ok
+menthol crystals,menthol,synonym,move,32,149,"menthol crystals is the physical form of menthol, which is already a graphed node with rows from S303 and S323 (R157)",ok
+alpha lipoic acid,thioctic acid,synonym,move,11,50,"alpha lipoic acid is the common name of thioctic acid, which is already a graphed node with rows from R148; the 11 products are oral capsules and ampoules of the same substance (R168)",ok
+folate,folic acid,vitamer,move,7,79,"folate is the vitamin name for folic acid, the same substance the graph already carries; the interaction and condition data sit on the canonical node (R180)",ok
+propolis extract,propolis,preparation_variant,move,8,31,extract form of the same bee product; the interaction and condition data sit on the canonical node (R180),ok
+aloe barbadensis leaf extract,aloe vera,synonym,move,6,49,"Aloe barbadensis is the botanical synonym of Aloe vera, and this is its INCI name; the data sit on the canonical node (R180)",ok
+ginkgo biloba leaf extract,ginkgo biloba,synonym,move,5,22,Ginkgo biloba leaf extract is the leaf preparation of the same species; the data sit on the canonical node (R183),ok
+thymus vulgaris,thyme,synonym,move,5,88,Thymus vulgaris is the botanical name of thyme; the data sit on the canonical node (R183),ok
+tea tree,tea tree oil,synonym,move,6,84,Tea tree is the short form of the oil; the data sit on the canonical node (R183),ok
+guava,guava leaves,synonym,move,3,21,Guava is the short form of the same leaf drug; the Egyptian monograph rows sit on the canonical guava leaves node (R184),ok
+guava extract,guava leaves,synonym,move,3,21,Guava extract is the same leaf preparation; the rows sit on the canonical guava leaves node (R184),ok
+guava leaves extract,guava leaves,synonym,move,4,21,Guava leaves extract is the same leaf preparation; the rows sit on the canonical guava leaves node (R184),ok
+tilia,tilia flower,synonym,move,2,16,Tilia is the short form of the same flower drug; the Egyptian monograph rows sit on the canonical tilia flower node (R184),ok
+tilia extract,tilia flower,synonym,move,3,16,Tilia extract is the same flower preparation; the rows sit on the canonical tilia flower node (R184),ok
+tilia flower extract,tilia flower,synonym,move,4,16,Tilia flower extract is the same flower preparation; the rows sit on the canonical tilia flower node (R184),ok
+chamomile flower extract,chamomile,preparation_variant,move,1,67,Preparation form of the same drug; the rows sit on the canonical chamomile node (R186),ok
+chamomile flowers,chamomile,preparation_variant,move,1,67,Preparation form of the same drug; the rows sit on the canonical chamomile node (R186),ok
+chamomilla recutita,chamomile,synonym,move,3,67,Botanical or short synonym of the same drug; the rows sit on the canonical chamomile node (R186),ok
+chamomilla recutita extract,chamomile,preparation_variant,move,2,67,Preparation form of the same drug; the rows sit on the canonical chamomile node (R186),ok
+chamomilla recutita flower extract,chamomile,preparation_variant,move,1,67,Preparation form of the same drug; the rows sit on the canonical chamomile node (R186),ok
+german chamomile,chamomile,synonym,move,1,67,Botanical or short synonym of the same drug; the rows sit on the canonical chamomile node (R186),ok
+fennel fruits,fennel,preparation_variant,move,2,17,Preparation form of the same drug; the rows sit on the canonical fennel node (R186),ok
+fennel seed extract,fennel,preparation_variant,move,2,17,Preparation form of the same drug; the rows sit on the canonical fennel node (R186),ok
+fennel seed extracts,fennel,preparation_variant,move,1,17,Preparation form of the same drug; the rows sit on the canonical fennel node (R186),ok
+fennel seeds,fennel,preparation_variant,move,1,17,Preparation form of the same drug; the rows sit on the canonical fennel node (R186),ok
+cinnamon bark extract,cinnamon,preparation_variant,move,2,6,Preparation form of the same drug; the rows sit on the canonical cinnamon node (R186),ok
+cinnamon bark oil,cinnamon,preparation_variant,move,2,6,Preparation form of the same drug; the rows sit on the canonical cinnamon node (R186),ok
+cinnamon extract,cinnamon,preparation_variant,move,2,6,Preparation form of the same drug; the rows sit on the canonical cinnamon node (R186),ok
+anise extract,anise,preparation_variant,move,4,14,Preparation form of the same drug; the rows sit on the canonical anise node (R186),ok
+anise seed,anise,preparation_variant,move,1,14,Preparation form of the same drug; the rows sit on the canonical anise node (R186),ok
+anise seed extract,anise,preparation_variant,move,1,14,Preparation form of the same drug; the rows sit on the canonical anise node (R186),ok
+anise seeds,anise,preparation_variant,move,1,14,Preparation form of the same drug; the rows sit on the canonical anise node (R186),ok
+green anise extract,anise,preparation_variant,move,1,14,Preparation form of the same drug; the rows sit on the canonical anise node (R186),ok
+caraway extract,caraway,preparation_variant,move,1,6,Preparation form of the same drug; the rows sit on the canonical caraway node (R186),ok
+caraway seed,caraway,preparation_variant,move,2,6,Preparation form of the same drug; the rows sit on the canonical caraway node (R186),ok
+caraway seed oil,caraway,preparation_variant,move,1,6,Preparation form of the same drug; the rows sit on the canonical caraway node (R186),ok
+eugenia caryophyllus,clove,synonym,move,1,12,Botanical or short synonym of the same drug; the rows sit on the canonical clove node (R186),ok
+eugenia caryophyllus bud extract,clove,preparation_variant,move,2,12,Preparation form of the same drug; the rows sit on the canonical clove node (R186),ok
+eugenia caryophyllus bud oil,clove,preparation_variant,move,1,12,Preparation form of the same drug; the rows sit on the canonical clove node (R186),ok
+dried ivyleaf extract,ivy,preparation_variant,move,2,21,Preparation form of the same drug; the rows sit on the canonical ivy node (R186),ok
+english ivy leaf extract,ivy,preparation_variant,move,1,21,Preparation form of the same drug; the rows sit on the canonical ivy node (R186),ok
+fresh ivy powder,ivy,preparation_variant,move,1,21,Preparation form of the same drug; the rows sit on the canonical ivy node (R186),ok
+hedera helix,ivy,synonym,move,2,21,Botanical or short synonym of the same drug; the rows sit on the canonical ivy node (R186),ok
+ivy hedra helix extract,ivy,preparation_variant,move,1,21,Preparation form of the same drug; the rows sit on the canonical ivy node (R186),ok
+ivy leav extract powder,ivy,preparation_variant,move,1,21,"Preparation form of the same drug; the rows sit on the canonical ivy node (R186) R442: this spelling was listed twice with two different canonicals; 'ivy leaf extract' is the one whose own basis names this spelling, so this row is held uncertain and no edge is loaded from it.",uncertain
+calendula extract,calendula,preparation_variant,move,4,10,Preparation form of the same drug; the rows sit on the canonical calendula node (R186),ok
+calendula officinalis extract,calendula,preparation_variant,move,2,10,Preparation form of the same drug; the rows sit on the canonical calendula node (R186),ok
+calendula officinalis flower extract,calendula,preparation_variant,move,1,10,Preparation form of the same drug; the rows sit on the canonical calendula node (R186),ok
+calendula oil,calendula,preparation_variant,move,3,10,Preparation form of the same drug; the rows sit on the canonical calendula node (R186),ok
+boswellia dry extract,boswellia,preparation_variant,move,1,6,Preparation form of the same drug; the rows sit on the canonical boswellia node (R186),ok
+boswellia extract,boswellia,preparation_variant,move,2,6,Preparation form of the same drug; the rows sit on the canonical boswellia node (R186),ok
+boswellia serrata,boswellia,synonym,move,2,6,Botanical or short synonym of the same drug; the rows sit on the canonical boswellia node (R186),ok
+boswellia serrata extract,boswellia,preparation_variant,move,3,6,Preparation form of the same drug; the rows sit on the canonical boswellia node (R186),ok
+ginger extract,ginger,preparation_variant,move,4,13,Preparation form of the same drug; the rows sit on the canonical ginger node (R186),ok
+ginger root,ginger,preparation_variant,move,3,13,Preparation form of the same drug; the rows sit on the canonical ginger node (R186),ok
+ginger root extract,ginger,preparation_variant,move,3,13,Preparation form of the same drug; the rows sit on the canonical ginger node (R186),ok
+zingiber officinale,ginger,synonym,move,1,13,Botanical or short synonym of the same drug; the rows sit on the canonical ginger node (R186),ok
+fresh thyme liquid,thyme,preparation_variant,move,1,88,Preparation form of the same drug; the rows sit on the canonical thyme node (R186),ok
+organic thyme extract,thyme,preparation_variant,move,1,88,Preparation form of the same drug; the rows sit on the canonical thyme node (R186),ok
+thyme liquid,thyme,preparation_variant,move,1,88,Preparation form of the same drug; the rows sit on the canonical thyme node (R186),ok
+thymus vulgaris extract,thyme,preparation_variant,move,2,88,Preparation form of the same drug; the rows sit on the canonical thyme node (R186),ok
+thymus vulgaris flower,thyme,preparation_variant,move,1,88,Preparation form of the same drug; the rows sit on the canonical thyme node (R186),ok
+thymus vulgaris oil,thyme,preparation_variant,move,4,88,Preparation form of the same drug; the rows sit on the canonical thyme node (R186),ok
+turmeric extract,turmeric,preparation_variant,move,2,8,Preparation form of the same drug; the rows sit on the canonical turmeric node (R186),ok
+turmeric root extract,turmeric,preparation_variant,move,1,8,Preparation form of the same drug; the rows sit on the canonical turmeric node (R186),ok
+rosemary extract,rosemary,preparation_variant,move,3,9,Preparation form of the same drug; the rows sit on the canonical rosemary node (R186),ok
+rosmarinus officinalis,rosemary,synonym,move,1,9,Botanical or short synonym of the same drug; the rows sit on the canonical rosemary node (R186),ok
+ashwagandha extract,ashwagandha,preparation_variant,move,1,2,Preparation form of the same drug; the rows sit on the canonical ashwagandha node (R186),ok
+ashwagandha root extract,ashwagandha,preparation_variant,move,1,2,Preparation form of the same drug; the rows sit on the canonical ashwagandha node (R186),ok
+bearberry extract,bearberry,preparation_variant,move,1,2,Preparation form of the same drug; the rows sit on the canonical bearberry node (R186),ok
+black seed extract,black seed,preparation_variant,move,1,1,Preparation form of the same drug; the rows sit on the canonical black seed node (R186),ok
+black seed oil,black seed,preparation_variant,move,2,1,Preparation form of the same drug; the rows sit on the canonical black seed node (R186),ok
+psyllium husk powder,psyllium husk,preparation_variant,move,4,2,Preparation form of the same drug; the rows sit on the canonical psyllium husk node (R186),ok
+black elderberry,elderberry,synonym,move,1,1,Botanical or short synonym of the same drug; the rows sit on the canonical elderberry node (R186),ok
+echinacea dry extract,echinacea,preparation_variant,move,1,1,Preparation form of the same drug; the rows sit on the canonical echinacea node (R186),ok
+altheae radicis extract,marshmallow,preparation_variant,move,1,1,Preparation form of the same drug; the rows sit on the canonical marshmallow node (R186),ok
+vitamin b5,pantothenic acid,synonym,move,5,6,synonym of the same vitamin; the rows sit on the canonical pantothenic acid node (R188),ok
+vitamin b9,folic acid,synonym,move,3,79,synonym of the same vitamin; the rows sit on the canonical folic acid node (R195),ok
+tetryzoline,tetrahydrozoline,synonym,move,3,11,synonym of the same substance; the rows sit on the canonical tetrahydrozoline node (R197),ok
+alpha chymotrypsin,chymotrypsin,synonym,move,4,27,synonym of the same substance; the rows sit on the canonical chymotrypsin node (R197),ok
+lavender,lavender oil,preparation_variant,move,4,9,synonym of the same substance; the rows sit on the canonical lavender oil node (R197),ok
+rose oil,rose,preparation_variant,move,3,3,synonym of the same substance; the rows sit on the canonical rose node (R197),ok
+grindelia extract,grindelia herba extract,preparation_variant,move,2,4,synonym of the same substance; the rows sit on the canonical grindelia herba extract node (R197),ok
+borax,sodium borate,synonym,move,2,2,synonym of the same substance; the rows sit on the canonical sodium borate node (R197),ok
+aleo vera,aloe vera,synonym,move,2,49,spelling or salt variant of the same substance; the rows resolve onto the canonical aloe vera node (R215),ok
+azelic acid,azelaic acid,synonym,move,1,8,spelling or salt variant of the same substance; the rows resolve onto the canonical azelaic acid node (R215),ok
+belladona,belladonna,synonym,move,1,6,spelling or salt variant of the same substance; the rows resolve onto the canonical belladonna node (R215),ok
+caster oil,castor oil,synonym,move,1,7,spelling or salt variant of the same substance; the rows resolve onto the canonical castor oil node (R215),ok
+cetramide,cetrimide,synonym,move,1,36,spelling or salt variant of the same substance; the rows resolve onto the canonical cetrimide node (R215),ok
+chlorohexidine digluconate,chlorhexidine,synonym,move,1,21,"spelling or salt variant of the same substance; the rows resolve onto the canonical chlorhexidine digluconate node (R215) (R221 collapsed the chain to the terminal canonical) the dataset carries both spellings as separate nodes and chlorhexidine digluconate is the correct one (chlorhexidine, the INN). The name is kept as it is in his data; this row is what makes a query on either spelling answer (R229o, main's ruling: do not correct the data, let the map carry the spelling) [R229o: pointed at the terminal canonical rather than at another alias, so no alias points at an alias]",ok
+escin,aescin,synonym,move,1,16,spelling or salt variant of the same substance; the rows resolve onto the canonical aescin node (R215),ok
+framycetine,framycetin,synonym,move,1,6,spelling or salt variant of the same substance; the rows resolve onto the canonical framycetin node (R215),ok
+hyalorunic acid,hyaluronic acid,synonym,move,1,55,spelling or salt variant of the same substance; the rows resolve onto the canonical hyaluronic acid node (R215),ok
+lvy leaf,ivy leaf extract,synonym,move,1,38,"spelling or salt variant of the same substance; the rows resolve onto the canonical ivy leaf extract node (R215) the dataset carries both spellings as separate nodes and ivy leaf is the correct one (ivy leaf). The name is kept as it is in his data; this row is what makes a query on either spelling answer (R229o, main's ruling: do not correct the data, let the map carry the spelling) [R229o: pointed at the terminal canonical rather than at another alias, so no alias points at an alias]",ok
+oxeladine,oxeladin,synonym,move,1,5,spelling or salt variant of the same substance; the rows resolve onto the canonical oxeladin node (R215),ok
+primula root fluid ectract,primula root fluid extract,synonym,move,1,7,spelling or salt variant of the same substance; the rows resolve onto the canonical primula root fluid extract node (R215),ok
+toleterodine tartrate,tolterodine l tartarate,salt,move,1,16,spelling or salt variant of the same substance; the rows resolve onto the canonical tolterodine l tartarate node (R215),ok
+trifluperazine,trifluoperazine,synonym,move,2,1,spelling or salt variant of the same substance; the rows resolve onto the canonical trifluoperazine node (R215),ok
+methyl folate dfe,methyl folate,synonym,move,1,9,spelling or salt variant of the same substance; the rows resolve onto the canonical methyl folate node (R215),ok
+methylcobalamin b12,methylcobalamin,vitamer,move,1,48,"Mecobalamin is the same substance as methylcobalamin; WHO level-5 code B03BA05 on both names. The alias previously pointed at vitamin b12 (cyanocobalamin, B03BA01), which is a different substance (R228c)",ok
+zincm,zinc,synonym,move,1,72,spelling or salt variant of the same substance; the rows resolve onto the canonical zinc node (R215),ok
+arginine,l-arginine,synonym,move,1,9,spelling or salt variant of the same substance; the rows resolve onto the canonical l-arginine node (R215),ok
+histidine,l-histidine,synonym,move,1,12,spelling or salt variant of the same substance; the rows resolve onto the canonical l-histidine node (R215),ok
+tyrosine,l-tyrosine,synonym,move,1,11,spelling or salt variant of the same substance; the rows resolve onto the canonical l-tyrosine node (R215),ok
+licorice extract 15:1,licorice,preparation_variant,move,1,47,spelling or salt variant of the same substance; the rows resolve onto the canonical licorice node (R215),ok
+l leocine,l-leucine,synonym,move,1,32,spelling or salt variant of the same substance; the rows resolve onto the canonical l-leucine node (R216),ok
+l-methylfolate,methyl folate,synonym,move,2,9,spelling or salt variant of the same substance; the rows resolve onto the canonical methyl folate node (R216),ok
+l-methyfolate,methyl folate,synonym,move,1,9,"spelling or salt variant of the same substance; the rows resolve onto the canonical methyl folate node (R216) the dataset carries both spellings as separate nodes and l-methylfolate is the correct one (l-methylfolate, the INN spelling). The name is kept as it is in his data; this row is what makes a query on either spelling answer (R229o, main's ruling: do not correct the data, let the map carry the spelling) [R229o: pointed at the terminal canonical rather than at another alias, so no alias points at an alias]",ok
+hylornic acid,hyaluronic acid,synonym,move,1,55,spelling or salt variant of the same substance; the rows resolve onto the canonical hyaluronic acid node (R216),ok
+hyaluronate acid,hyaluronic acid,synonym,move,1,55,spelling or salt variant of the same substance; the rows resolve onto the canonical hyaluronic acid node (R216),ok
+alpha amailse,alpha amylase,synonym,move,1,55,spelling or salt variant of the same substance; the rows resolve onto the canonical alpha amylase node (R216),ok
+bromalin,bromelain,synonym,move,2,84,spelling or salt variant of the same substance; the rows resolve onto the canonical bromelain node (R216),ok
+bromlyin,bromelain,synonym,move,1,84,spelling or salt variant of the same substance; the rows resolve onto the canonical bromelain node (R216),ok
+papian,papain,synonym,move,1,35,spelling or salt variant of the same substance; the rows resolve onto the canonical papain node (R216),ok
+chodriotine,chondroitin,synonym,move,1,56,spelling or salt variant of the same substance; the rows resolve onto the canonical chondroitin node (R216),ok
+dimethicone 350,dimethicone,preparation_variant,move,1,31,spelling or salt variant of the same substance; the rows resolve onto the canonical dimethicone node (R216),ok
+carboxymethyl cellulose,sodium carboxymethylcellulose,salt,move,1,17,spelling or salt variant of the same substance; the rows resolve onto the canonical sodium carboxymethylcellulose node (R216),ok
+activated coconut charcoal,activated charcoal,preparation_variant,move,2,16,spelling or salt variant of the same substance; the rows resolve onto the canonical activated charcoal node (R216),ok
+d-alpha-tocopheryl acetate,tocopheryl acetate,salt,move,1,6,spelling or salt variant of the same substance; the rows resolve onto the canonical tocopheryl acetate node (R216),ok
+climazole,clotrimazole,synonym,move,1,39,"spelling or salt variant of the same substance; the rows resolve onto the canonical clotrimazole node (R216) | R440 F4: climazole is a brand name for clotrimazole. Sources read 2026-12-15: WHO ATC/DDD index (atcddd.fhi.no, A01AB18 = clotrimazole - the ATC this ingredient carries in ingredients.csv) and a product composition listing for Climazole 1% Dusting Powder (apollopharmacy.in) stating CLOTRIMAZOLE 1% W/W. | R440 F4: review set to uncertain. The alias climazole could not be tied to a specific active ingredient by a Tier 1 or Tier 3 document naming this alias in its jurisdiction and product scope. What was read on 2026-12-15: the WHO ATC/DDD index (atcddd.fhi.no, A01AB18 = clotrimazole) confirms clotrimazole exists and is the ATC this ingredient row carries, and a retail product page (apollopharmacy.in, Climazole 1% Dusting Powder) states the active is clotrimazole 1% w/w; that page is not a Tier 1 or Tier 3 source and does not establish the alias for the Egyptian products in this dataset. Neither row is therefore promoted: both directions are recorded as uncertain, no ALIAS_OF edge is built, and the question is carried in Documents/PHARMACIST_REVIEW.csv and OPEN_ISSUES.md.",uncertain
+leuprolide acetate,leuprorelin,salt,move,4,3,salt of the same substance; the rows resolve onto the leuprorelin node (R216 correction),ok
+gylcrine,glycerin,synonym,move,1,135,spelling variant of the same substance; the rows resolve onto the glycerin node (R217),ok
+glycyrrhiza,licorice,synonym,move,1,47,the herb is the same drug as the canonical node; the rows resolve onto the licorice node (R218),ok
+sage,salvia officinalis extract,synonym,move,2,1,the herb is the same drug as the canonical node; the rows resolve onto the salvia officinalis extract node (R219),ok
+sage leaves,salvia officinalis extract,synonym,move,1,1,the herb is the same drug as the canonical node; the rows resolve onto the salvia officinalis extract node (R219),ok
+indian senna leaves,senna,synonym,move,2,4,the herb is the same drug as the canonical node; the rows resolve onto the senna node (R219),ok
+licorice liquid,licorice,preparation_variant,move,1,47,the herb is the same drug as the canonical node; the rows resolve onto the licorice node (R219),ok
+atropine sulfate,atropine,salt,keep_rows,,,sulphate ester of atropine; the base is the active moiety and is a graph node,ok
+bupropion hydrochloride,bupropion,salt,keep_rows,,,hydrochloride of bupropion; same active moiety,ok
+cetylpyridinium chloride,cetylpyridinium,salt,keep_rows,,,chloride salt of cetylpyridinium; same antiseptic moiety,ok
+ephedrine hydrochloride,ephedrine,salt,keep_rows,,,hydrochloride of ephedrine,ok
+estradiol hemihydrate,estradiol,hydrate,keep_rows,,,"hemihydrate of estradiol, the same substance",ok
+estradiol valerate,estradiol,salt_ester,keep_rows,,,"valerate ester of estradiol, which is hydrolysed to estradiol",ok
+heparin calcium,heparin,salt,keep_rows,,,calcium salt of heparin,ok
+heparin sodium,heparin,salt,keep_rows,,,sodium salt of heparin,ok
+hyoscyamine sulfate,hyoscyamine,salt,move,,,sulphate of hyoscyamine,ok
+lidocaine hydrochloride,lidocaine,salt,keep_rows,,,hydrochloride of lidocaine,ok
+neomycin sulfate,neomycin,salt,keep_rows,,,sulphate of neomycin,ok
+pancuronium bromide,pancuronium,salt,keep_rows,,,bromide of pancuronium,ok
+phenylephrine hydrochloride,phenylephrine,salt,keep_rows,,,hydrochloride of phenylephrine,ok
+testosterone undecanoate,testosterone,salt_ester,keep_rows,,,undecanoate ester of testosterone,ok
+vortioxetine hydrobromide,vortioxetine,salt,keep_rows,,,hydrobromide of vortioxetine,ok
+chlorhexidine digluconate,chlorhexidine,salt,keep_rows,,,digluconate of chlorhexidine,ok
+chlorhexidine diacetate,chlorhexidine,salt,move,,,diacetate of chlorhexidine,ok
+triamcinolone acetonide,triamcinolone,salt_ester,keep_rows,,,"acetonide of triamcinolone, the form used in every topical and inhaled product",ok
+adenosine triphosphate disodium,adenosine triphosphate,salt,move,,,disodium salt of adenosine triphosphate,ok
+sodium chloride anhydrous,sodium,hydrate,move,,,the anhydrous form of sodium chloride (R221 collapsed the chain to the terminal canonical),ok
+nitroglycerin,glyceryl trinitrate,synonym,keep_rows,,,"USAN name of glyceryl trinitrate; same substance, same ATC code C01DA02",ok
+lignocaine,lidocaine,synonym,move,,,lignocaine is the INN used in the UK and Australia for lidocaine,ok
+capsacin,capsaicin,spelling,move,,,misspelling of capsaicin,ok
+back seed extract,black seed,spelling,move,,,misspelling of black seed extract (R221 collapsed the chain to the terminal canonical),ok
+benfotiamine,vitamin b1,vitamer,move,,,"benfotiamine is a thiamine (vitamin B1) derivative R229g: withdrawn on main's ruling of 10 December - benfotiamine is a derivative of thiamine, not thiamine, so it cannot resolve onto the vitamin b1 group label. The edge that stays is the spelling edge benfotiamine vit b1 to benfotiamine. Benfotiamine reached the graph only through this edge, so it returns to unaccounted until a label names it.",wrong
+pyridoxine,vitamin b6,vitamer,keep_rows,,,"pyridoxine is vitamin B6 R229g: withdrawn on main's ruling of 10 December - a group label is not a substance. Vitamin B6 is the group and pyridoxine is one member; the edge pyridoxine to vitamin b6 asserted the group as pyridoxine's identity. The edge that stays is b6 to pyridoxine. Pyridoxine keeps its in_graph state on its own rows (S424), and vitamin b6 keeps it on its own rows.",wrong
+calcium pantothenate,pantothenic acid,salt,move,,,"calcium salt of pantothenic acid (vitamin B5), the active moiety",ok
+zinc oxide,zinc,element_salt,keep_rows,,,"zinc oxide, the zinc salt used in topical products",ok
+potassium bicarbonate,potassium,element_salt,keep_rows,,,"potassium salt, consistent with the calcium carbonate and sodium chloride rows",ok
+potassium citrate,potassium,element_salt,keep_rows,,,potassium salt used for potassium replacement,ok
+potassium nitrate,potassium,element_salt,move,,,potassium salt,ok
+sodium acetate,sodium,element_salt,keep_rows,,,sodium salt used as an electrolyte,ok
+sodium citrate,sodium,element_salt,keep_rows,,,sodium salt used as an alkalinising electrolyte,ok
+sodium lactate,sodium,element_salt,keep_rows,,,sodium salt of lactic acid in parenteral fluids,ok
+sodium sulfate,sodium,element_salt,move,,,sodium salt,ok
+sodium bicarbonate,sodium,element_salt,keep_rows,,,"sodium salt, consistent with the calcium carbonate row already in the map",ok
+citric acid anhydrous,citric acid,hydrate,move,,,"the anhydrous form of citric acid, whose monohydrate is already in the map",ok
+sodium carbonate,sodium,element_salt,move,,,"sodium salt, consistent with the calcium carbonate row already in the map",ok
+sodium pantothenate,pantothenic acid,salt,move,,,"sodium salt of pantothenic acid (vitamin B5), the active moiety",ok
+metamizole,dipyrone,synonym,move,0,18,"metamizole is the common name of dipyrone, the dataset spelling, and the ATC pass maps dipyrone to N02BB02 metamizole sodium; the Spasmopyralgin-M leaflet names metamizole",ok
+gtn,glyceryl trinitrate,synonym,keep_rows,4,7,"abbreviation of glyceryl trinitrate, the same substance under the same ATC code C01DA02; the node carries its own rows, so the rows stay and the alias makes them reachable from either name",ok
+aloe barbadenisis leaf extract,aloe vera,misspelling,move,1,49,"the dataset misspells barbadensis; Aloe barbadensis is Aloe vera (R228) the dataset carries both spellings as separate nodes and aloe barbadensis leaf extract is the correct one (Aloe barbadensis, the species epithet). The name is kept as it is in his data; this row is what makes a query on either spelling answer (R229o, main's ruling: do not correct the data, let the map carry the spelling) [R229o: pointed at the terminal canonical rather than at another alias, so no alias points at an alias]",ok
+aloe barbdensis,aloe vera,misspelling,move,1,49,a second misspelling of the same species name in the same composition field (R228),ok
+aloe vera gel,aloe vera,preparation,move,1,49,"the gel is a preparation of the same leaf, not a different substance (R228)",ok
+allium cepa bulb extract,onion extract,synonym,move,1,4,Allium cepa is the onion; the dataset already carries onion extract as a separate name (R228),ok
+alpha amylase enzyme,alpha amylase,synonym,move,1,55,the same enzyme under a longer dataset spelling (R228),ok
+hydroxypropyl methylcellulose,hypromellose,synonym,move,10,6,"the same cellulose polymer under its INN and its chemical name, same ATC S01KA02 (R228)",ok
+hpmc,hypromellose,synonym,move,2,6,the abbreviation of hydroxypropyl methylcellulose (R228),ok
+confronting sulfate,chondroitin,synonym,move,1,29,"Review: wrong. a corrupted ingredient string with no substance identity: it matches no monograph and no ATC code, and the alias onto chondroitin rested on the word 'sulfate' alone. Nothing has searched the name",wrong
+pimpinella radix extract,anise,preparation_variant,move,2,14,"Review: wrong. Pimpinella radix is the root while anise is the fruit of Pimpinella anisum (Ph. Eur. anisi fructus); root and fruit are different articles with separate monographs, so the merge is not justified and no label has been read for the root",wrong
+pimpinella root extract,anise,preparation_variant,move,2,14,"Review: wrong. the same article as pimpinella radix: the root of Pimpinella anisum, not its fruit. Anise holds the fruit monograph, so the merge is not justified and no label has been read",wrong
+eugenia caryophyllus stem oil,clove,preparation_variant,move,1,12,"Review: wrong. clove is the dried flower bud and its oil is caryophylli floris aetheroleum; the stem oil is a separate commercial article from a different plant part, so the merge is not justified and no label has been read for it",wrong
+psyllium seed,psyllium husk,preparation_variant,move,1,2,"Review: wrong. Ph. Eur. carries ispaghula semen (seed) and ispaghula testa (husk) as separate monographs; the shared A06AC01 code is WHO's single entry for the species, not evidence that seed and husk are one article, and our own A06AC01 row contradicts the merge",wrong
+elder flowers,elderberry,preparation_variant,move,3,1,"Review: wrong. elderberry is the fruit (sambuci fructus) while the flower is sambuci flos, a different drug with its own monograph; no label has been read for the flower",wrong
+tilia leaves,tilia flower,synonym,move,2,16,"Review: wrong. the Tilia monograph drug is the flower (Tiliae flos); the leaf is a different plant part and a different article, and no label has been read for it",wrong
+echinaceae angustifolia extract,echinacea,preparation_variant,move,1,1,"Review: wrong. Echinacea angustifolia carries its own EMA monograph (radix) and is a different species from E. purpurea; a merge onto a generic echinacea node erases the species, so it stays open until a label names the species",wrong
+bitter fennel fruit oil,fennel,preparation_variant,move,1,17,"Review: wrong. bitter fennel (Foeniculum vulgare subsp. vulgare var. vulgare) and sweet fennel (var. dulce) are separate Ph. Eur. drugs, and the essential oil is a preparation rather than the fruit drug; variety and preparation both differ",wrong
+thyme linalool,thyme,synonym,move,1,88,"Review: wrong. 'thyme linalool' names a chemotype of the essential oil, not the Thymus vulgaris herb drug (thymi herba) that the node carries",wrong
+thyme oil white,thyme,preparation_variant,move,1,88,"Review: wrong. 'white thyme oil' is a rectified distillation grade of the oil, a different preparation from the herb drug the node carries",wrong
+curcumin oil,turmeric,preparation_variant,move,1,8,"Review: wrong. curcumin is an isolated constituent of turmeric, which is the rhizome drug (curcumae longae rhizoma); a constituent is not the drug",wrong
+fluticasone furoate,fluticasone,salt_ester,move,5,22,"Review: wrong. WHO separates the two substances: fluticasone furoate is R01AD12 and fluticasone (propionate) is D07AC17, so different level-5 codes mean different substances and the alias was a name-prefix match",wrong
+aloe,aloe vera,synonym,move,5,49,"Review wrong: left open, and the node is not split: a split would create a new node whose rows nobody has evidence for, which is the same error as the merge in the opposite direction. If the register nasal spray's aloe is the gel and the laxative combination's is the latex, neither is necessarily the aloe vera leaf-gel monograph drug, so the open question is not which node they belong to but whether either has an interaction section at all (R228f)",wrong
+aloe barbadensis leaf juice,aloe vera,preparation_variant,move,1,49,"Review uncertain: left open, and the node is not split: a split would create a new node whose rows nobody has evidence for, which is the same error as the merge in the opposite direction. If the register nasal spray's aloe is the gel and the laxative combination's is the latex, neither is necessarily the aloe vera leaf-gel monograph drug, so the open question is not which node they belong to but whether either has an interaction section at all (R228f)",uncertain
+boswellia carterii,boswellia,synonym,move,1,6,"Review uncertain: The only boswellia article in the register is B. serrata; does any product composition name B. carterii, and if not, on what basis would the merge rest?",uncertain
+chamomilla recutita oil,chamomile,preparation_variant,move,1,67,Review uncertain: Matricaria recutita and Chamaemelum nobile are different drugs and the oil is a preparation of the flower; which species and which preparation does the register composition name?,uncertain
+cinnamomum extract,cinnamon,preparation_variant,move,1,6,Review uncertain: The register carries only the oil and never states the species; which species and which preparation does the composition name?,uncertain
+curcuma,turmeric,synonym,move,1,8,"Review ok: 8 of 9 herbal register rows name Curcuma longa rhizomes, which is the turmeric drug (EDA register composition audit)",ok
+echinacea root extract,echinacea,preparation_variant,move,1,1,Review uncertain: No register product states root or herb; which species and which part does the composition name?,uncertain
+eugenia caryophyllus oil,clove,preparation_variant,move,1,12,Review uncertain: The register names clove oil but not the plant part; is it the bud oil the monograph carries or a stem or leaf oil?,uncertain
+ginger oil,ginger,preparation_variant,move,8,13,Review uncertain: The register states the rhizome drug and the oil as different preparations; which does the composition name?,uncertain
+rosemary oil,rosemary,preparation_variant,move,4,9,Review uncertain: The register states the leaf drug and the oil as different preparations; which does the composition name?,uncertain
+peppermint,peppermint oil,synonym,move,24,34,"Review uncertain: The register writes PEPPERMINT OIL and ""Peppermint Dry extract"" as strings distinct from the bare drug; which article does the composition name?",uncertain
+peppermint extract,peppermint oil,preparation_variant,move,4,46,"Review uncertain: The register writes PEPPERMINT OIL and ""Peppermint Dry extract"" as strings distinct from the bare drug; which article does the composition name?",uncertain
+peppermint oil extract,peppermint oil,preparation_variant,move,1,46,"Review uncertain: The register writes PEPPERMINT OIL and ""Peppermint Dry extract"" as separate strings; which of the two does the composition name?",uncertain
+ment oil,menthol,synonym,move,1,149,"Review ok: the register carries ""MENTHOL oil"" and treats ""PEPPERMINT OIL"" as a separate string, so the register itself distinguishes the two (EDA register composition audit)",ok
+mentol oil,menthol,synonym,move,1,149,"Review ok: the register carries ""MENTHOL oil"" and treats ""PEPPERMINT OIL"" as a separate string, so the register itself distinguishes the two (EDA register composition audit) the dataset carries both spellings as separate nodes and menthol oil is the correct one (menthol). The name is kept as it is in his data; this row is what makes a query on either spelling answer (R229o, main's ruling: do not correct the data, let the map carry the spelling) [R229o: pointed at the terminal canonical rather than at another alias, so no alias points at an alias]",ok
+thymus extract,thyme,preparation_variant,move,3,88,"Review ok: the register rows for ""thymus"" are all the plant Thymus vulgaris and no glandular product exists anywhere, so the animal-tissue risk is excluded (EDA register composition audit, 2026-10-12)",ok
+pimpinella extract,anise,preparation_variant,move,1,14,Review uncertain: The register spells it PIMPINELA and names the genus only; which species and which part does the composition name?,uncertain
+zn bisglycinate,zinc,synonym,move,1,72,"Review wrong: no bisglycinate string exists in the register at all; register zinc is elemental, sulphate or gluconate, so the merge asserts a preparation the register does not carry (EDA register composition audit)",wrong
+copper gluconate,copper,salt,move,1,37,"Review wrong: ""gluconate"" returns 8 register rows and none of them is copper; register copper is elemental, sulphate or cupric chloride (EDA register composition audit)",wrong
+manganese sulfate,manganese,salt,keep_rows,1,25,"Review ok: the register carries ""MANGANESE SULPHATE"" as its own article, distinct from elemental ""MANGANESE"" and from manganese chloride, so the merge holds at salt level: the salt keeps its own node and rows (EDA register composition audit)",ok
+alphchemotrysin,chymotrypsin,synonym,move,1,27,"the dataset spelling of chymotrypsin; EDA sweep 3 read the Alphachymotrypsin leaflet (chymotrypsin 20 mg, S1189) and its contraindication sits on the canonical node (R229)",ok
+analgine,dipyrone,synonym,move,1,18,"the Migranil leaflet (S1191) states analgin (metamizole) 200 mg per tablet; metamizole already resolves to dipyrone, and analgine is that substance under its Egyptian trade name (R229b)",ok
+benfotiamine vit b1,benfotiamine,spelling,move,1,1,the dataset writes the vitamer suffix into the name; benfotiamine is the substance (R229d),ok
+b12,cyanocobalamin,spelling,move,1,1,"the dataset writes the vitamin number; cyanocobalamin is the substance the label and the register name (R229d). Withdrawn the same day pending evidence, restored on it: Cyanorang (Human Pharmaceutical register record) declares CYANOCOBALAMIN 1 mg as its own active ingredient, and Medvitazen declares its active ingredient as ""Cyanocobalamin (vitamin B12)"", which binds the two names in one declaration line (R229e)",ok
+b6,pyridoxine,spelling,move,1,1,"the dataset writes the vitamin number; pyridoxine is the substance the label and the register name (R229d). Withdrawn the same day pending evidence, restored on it: Narizma declares ""Pyridoxine Hydrochloride (vitamin B6) 10 mg"" as its own active ingredient, and Medvitazen declares ""Pyridoxine Hydrochloride (vitamin B6)"", which binds the two names in one declaration line (R229e)",ok
+tianeptine sodium salt,tianeptine,salt,move,2,0,"the Stablon 12.5 mg SmPC (S1311) declares tianeptine sodium, and the interaction row IX-06937 the leaflet produced names tianeptine, the base and the active moiety. The sodium salt counts as the substance, the same construction as every other salt row here (R229m, main's salt rule)",ok
+capsicium oleoresin,capsicum oleoresin,spelling,keep,1,1,"the dataset carries both spellings as separate nodes and capsicum oleoresin is the correct one (capsicum, the botanical genus). The name is kept as it is in his data; this row is what makes a query on either spelling answer (R229o, main's ruling: do not correct the data, let the map carry the spelling)",ok
+climazole,climbazole,spelling,keep,1,7,"the dataset carries both spellings as separate nodes and climbazole is the correct one (climbazole, the INN). The name is kept as it is in his data; this row is what makes a query on either spelling answer (R229o, main's ruling: do not correct the data, let the map carry the spelling) | R440 F4: climazole is a brand name for clotrimazole. Sources read 2026-12-15: WHO ATC/DDD index (atcddd.fhi.no, A01AB18 = clotrimazole - the ATC this ingredient carries in ingredients.csv) and a product composition listing for Climazole 1% Dusting Powder (apollopharmacy.in) stating CLOTRIMAZOLE 1% W/W. Climbazole is a different substance (its own INN, a cosmetic antifungal), so this row created an ALIAS_OF edge between two different drugs. review=wrong keeps the record and stops the edge. | R440 F4: review set to uncertain. The alias climazole could not be tied to a specific active ingredient by a Tier 1 or Tier 3 document naming this alias in its jurisdiction and product scope. What was read on 2026-12-15: the WHO ATC/DDD index (atcddd.fhi.no, A01AB18 = clotrimazole) confirms clotrimazole exists and is the ATC this ingredient row carries, and a retail product page (apollopharmacy.in, Climazole 1% Dusting Powder) states the active is clotrimazole 1% w/w; that page is not a Tier 1 or Tier 3 source and does not establish the alias for the Egyptian products in this dataset. Neither row is therefore promoted: both directions are recorded as uncertain, no ALIAS_OF edge is built, and the question is carried in Documents/PHARMACIST_REVIEW.csv and OPEN_ISSUES.md.",uncertain
+cyclopentasiloxan,cyclopentasiloxane,spelling,keep,1,9,"the dataset carries both spellings as separate nodes and cyclopentasiloxane is the correct one (cyclopentasiloxane, the INCI name). The name is kept as it is in his data; this row is what makes a query on either spelling answer (R229o, main's ruling: do not correct the data, let the map carry the spelling)",ok
+ergotamin,ergotamine,spelling,keep,1,4,"the dataset carries both spellings as separate nodes and ergotamine is the correct one (ergotamine, the INN). The name is kept as it is in his data; this row is what makes a query on either spelling answer (R229o, main's ruling: do not correct the data, let the map carry the spelling)",ok
+hony,honey,spelling,keep,1,38,"the dataset carries both spellings as separate nodes and honey is the correct one (honey). The name is kept as it is in his data; this row is what makes a query on either spelling answer (R229o, main's ruling: do not correct the data, let the map carry the spelling)",ok
+ichtammol,ichthammol,spelling,keep,3,1,"the dataset carries both spellings as separate nodes and ichthammol is the correct one (ichthammol, the INN). The name is kept as it is in his data; this row is what makes a query on either spelling answer (R229o, main's ruling: do not correct the data, let the map carry the spelling)",ok
+levosulpride,levosulpiride,spelling,keep,1,1,"the dataset carries both spellings as separate nodes and levosulpiride is the correct one (levosulpiride, the INN). The name is kept as it is in his data; this row is what makes a query on either spelling answer (R229o, main's ruling: do not correct the data, let the map carry the spelling)",ok
+lupinous albus,lupinus albus,spelling,keep,1,1,"the dataset carries both spellings as separate nodes and lupinus albus is the correct one (Lupinus albus, the species name). The name is kept as it is in his data; this row is what makes a query on either spelling answer (R229o, main's ruling: do not correct the data, let the map carry the spelling)",ok
+olea europea fruit oil,olea europaea fruit oil,spelling,keep,1,1,"the dataset carries both spellings as separate nodes and olea europaea fruit oil is the correct one (Olea europaea, the species epithet). The name is kept as it is in his data; this row is what makes a query on either spelling answer (R229o, main's ruling: do not correct the data, let the map carry the spelling)",ok
+pramipexole,pramipexol,spelling,keep,9,0,"the dataset carries both spellings as separate nodes and pramipexole is the correct one (pramipexole, the INN). The name is kept as it is in his data; this row is what makes a query on either spelling answer (R229o, main's ruling: do not correct the data, let the map carry the spelling) R321: this row is now applied by the route resolver (build/vchecks.py), so a query on pramipexole sees the nine oral products the register files under pramipexol. The node names are still not changed. R322: the direction is flipped because the member rows now carry pramipexol, the spelling the product data uses; the INN spelling remains reachable through this row.",ok
+quercitin,quercetin,spelling,keep,1,5,"the dataset carries both spellings as separate nodes and quercetin is the correct one (quercetin, the INN). The name is kept as it is in his data; this row is what makes a query on either spelling answer (R229o, main's ruling: do not correct the data, let the map carry the spelling)",ok
+retenol,vitamin a,spelling,keep,1,9,"the dataset carries both spellings as separate nodes and retinol is the correct one (retinol, the INN). The name is kept as it is in his data; this row is what makes a query on either spelling answer (R229o, main's ruling: do not correct the data, let the map carry the spelling) [R229o: pointed at the terminal canonical rather than at another alias, so no alias points at an alias]",ok
+saccharine,saccharin,spelling,keep,1,3,"the dataset carries both spellings as separate nodes and saccharin is the correct one (saccharin, the INN). The name is kept as it is in his data; this row is what makes a query on either spelling answer (R229o, main's ruling: do not correct the data, let the map carry the spelling)",ok
+sodium delenite,sodium selenite,spelling,keep,1,3,"the dataset carries both spellings as separate nodes and sodium selenite is the correct one (sodium selenite). The name is kept as it is in his data; this row is what makes a query on either spelling answer (R229o, main's ruling: do not correct the data, let the map carry the spelling)",ok
+sulfer,sulfur,spelling,keep,1,25,"the dataset carries both spellings as separate nodes and sulfur is the correct one (sulfur). The name is kept as it is in his data; this row is what makes a query on either spelling answer (R229o, main's ruling: do not correct the data, let the map carry the spelling)",ok
+ivy leav extract powder,ivy leaf extract,spelling,keep,1,1,"the dataset carries both spellings as separate nodes and ivy leaf extract powder is the correct one (ivy leaf). The name is kept as it is in his data; this row is what makes a query on either spelling answer (R229o, main's ruling: do not correct the data, let the map carry the spelling) [R229o: pointed at the terminal canonical rather than at another alias, so no alias points at an alias]",ok
+algac extract,algae extract,spelling,keep,1,2,"R229o: the dataset spells this substance algac extract on this node and algae extract on another; algae, the botanical word is the standard spelling. His name is left exactly as it is and this row is what makes a query on either spelling answer",ok
+essential olis,essential oils,spelling,keep,1,1,R229o: the dataset spells this substance essential olis on this node and essential oils on another; oils is the standard spelling. His name is left exactly as it is and this row is what makes a query on either spelling answer,ok
+fenchonel,fenchone,spelling,keep,2,2,"R229o: the dataset spells this substance fenchonel on this node and fenchone on another; fenchone, the substance name is the standard spelling. His name is left exactly as it is and this row is what makes a query on either spelling answer",ok
+haemophilus influenza type b,haemophilus influenzae type b,spelling,keep,1,1,"R229o: the dataset spells this substance haemophilus influenza type b on this node and haemophilus influenzae type b on another; Haemophilus influenzae, the species epithet is the standard spelling. His name is left exactly as it is and this row is what makes a query on either spelling answer",ok
+hemi cellulase,hemicellulase,spelling,keep,2,1,"R229o: the dataset spells this substance hemi cellulase on this node and hemicellulase on another; hemicellulase, the enzyme name is the standard spelling. His name is left exactly as it is and this row is what makes a query on either spelling answer",ok
+olea european fruit oil,olea europaea fruit oil,spelling,keep,1,1,"R229o: the dataset spells this substance olea european fruit oil on this node and olea europaea fruit oil on another; Olea europaea, the species epithet is the standard spelling. His name is left exactly as it is and this row is what makes a query on either spelling answer",ok
+parsely,parsley,spelling,keep,1,1,R229o: the dataset spells this substance parsely on this node and parsley on another; parsley is the standard spelling. His name is left exactly as it is and this row is what makes a query on either spelling answer,ok
+saga oil,sage oil,spelling,keep,2,2,R229o: the dataset spells this substance saga oil on this node and sage oil on another; sage is the standard spelling. His name is left exactly as it is and this row is what makes a query on either spelling answer,ok
+tumeric root extract,turmeric,spelling,keep,1,1,R229o: the dataset spells this substance tumeric root extract on this node and turmeric root extract on another; turmeric is the standard spelling. His name is left exactly as it is and this row is what makes a query on either spelling answer,ok
+sodium lauryl ether sulfate,sodium laureth sulfate,synonym,move,1,4,"R273: INCI name (sodium laureth sulfate) and chemical name (sodium lauryl ether sulfate) of one substance, per Main's ruling; the alias holds no interaction rows",ok
+omega-3,omega 3,spelling,move,4,123,"R440 F5: the same substance spelled with and without the hyphen; 4 products against 123, so the form with more products is the canonical. Recorded rather than merged destructively: both nodes stay and ALIAS_OF resolves them.",ok
+myo inositol,myo-inositol,spelling,move,1,21,"R440 F5: hyphen-only variant; 1 product against 21, so the hyphenated form is the canonical.",ok
+avocado soybean unsaponifiables,avocado-soybean unsaponifiables,spelling,move,1,2,"R440 F5: hyphen-only variant; 1 product against 2, so the hyphenated form is the canonical.",ok

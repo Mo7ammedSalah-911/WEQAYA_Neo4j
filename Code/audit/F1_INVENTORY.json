@@ -1,0 +1,122 @@
+[
+ {
+  "query": "Q1",
+  "file": "cypher/neo4j_schema_and_load.cypher",
+  "reads": "Interaction",
+  "filter": true,
+  "column": true,
+  "state": "done"
+ },
+ {
+  "query": "Q1b",
+  "file": "cypher/neo4j_schema_and_load.cypher",
+  "reads": "ClassRule",
+  "filter": false,
+  "column": false,
+  "state": "out of F1 scope: ClassRule rows, no claim-row state"
+ },
+ {
+  "query": "Q2a",
+  "file": "cypher/neo4j_schema_and_load.cypher",
+  "reads": "Interaction+INTERACTS_WITH",
+  "filter": true,
+  "column": true,
+  "state": "done"
+ },
+ {
+  "query": "Q2b",
+  "file": "cypher/neo4j_schema_and_load.cypher",
+  "reads": "ClassRule",
+  "filter": false,
+  "column": false,
+  "state": "out of F1 scope: ClassRule rows, no claim-row state"
+ },
+ {
+  "query": "Q2c",
+  "file": "cypher/neo4j_schema_and_load.cypher",
+  "reads": "Interaction",
+  "filter": true,
+  "column": true,
+  "state": "done"
+ },
+ {
+  "query": "Q3",
+  "file": "cypher/neo4j_schema_and_load.cypher",
+  "reads": "Interaction+INTERACTS_WITH",
+  "filter": true,
+  "column": true,
+  "state": "done"
+ },
+ {
+  "query": "Q5a",
+  "file": "cypher/neo4j_schema_and_load.cypher",
+  "reads": "Interaction+INTERACTS_WITH",
+  "filter": true,
+  "column": true,
+  "state": "done"
+ },
+ {
+  "query": "Q5b",
+  "file": "cypher/neo4j_schema_and_load.cypher",
+  "reads": "ClassRule",
+  "filter": false,
+  "column": false,
+  "state": "pointer to another query, no body of its own"
+ },
+ {
+  "query": "Q6",
+  "file": "cypher/neo4j_schema_and_load.cypher",
+  "reads": "Interaction+INTERACTS_WITH",
+  "filter": true,
+  "column": true,
+  "state": "done"
+ },
+ {
+  "query": "Q7a",
+  "file": "cypher/neo4j_schema_and_load.cypher",
+  "reads": "condition edge+ConditionRow",
+  "filter": true,
+  "column": true,
+  "state": "done"
+ },
+ {
+  "query": "Q7b",
+  "file": "cypher/neo4j_schema_and_load.cypher",
+  "reads": "condition edge+ConditionRow",
+  "filter": true,
+  "column": true,
+  "state": "done"
+ },
+ {
+  "query": "Q7c",
+  "file": "cypher/neo4j_schema_and_load.cypher",
+  "reads": "condition edge+ConditionRow",
+  "filter": true,
+  "column": true,
+  "state": "done"
+ },
+ {
+  "query": "Q7d",
+  "file": "cypher/neo4j_schema_and_load.cypher",
+  "reads": "condition edge+ConditionRow",
+  "filter": true,
+  "column": true,
+  "state": "done"
+ },
+ {
+  "query": "Q8",
+  "file": "cypher/neo4j_schema_and_load.cypher",
+  "reads": "Interaction",
+  "filter": true,
+  "column": true,
+  "state": "done"
+ },
+ {
+  "query": "Q9",
+  "file": "cypher/neo4j_schema_and_load.cypher",
+  "reads": "Interaction",
+  "filter": true,
+  "column": true,
+  "state": "done"
+ }
+]

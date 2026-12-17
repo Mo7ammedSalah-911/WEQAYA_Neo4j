@@ -1,0 +1,957 @@
+name,category,scope,is_composite
+AV Block / Sick Sinus Syndrome,Cardiovascular,patient_population,no
+Active Bladder Cancer,Oncological,patient_population,no
+Active Hypoglycemia,Endocrine,patient_population,no
+Active Pathological Bleeding,Haematological,label_specific,no
+Active Systemic Infection,Infectious,patient_population,no
+Acute Myocardial Infarction,Cardiovascular,patient_population,no
+Acute Pancreatitis History,Gastrointestinal,label_specific,no
+Acute Porphyria,Metabolic,patient_population,no
+Acute/Severe Asthma (unmonitored),Respiratory,patient_population,no
+Adrenal Insufficiency,Endocrine,patient_population,no
+Amisulpride Hypersensitivity,Immunological,drug_specific,no
+Amoebiasis / Strongyloidiasis Risk,Infectious,label_specific,no
+Angioedema History,Immunological,patient_population,no
+Anuria,Renal,patient_population,no
+Aortic Aneurysm,Cardiovascular,patient_population,no
+Aspirin-Sensitive Asthma,Respiratory,patient_population,no
+Asthma / Bronchospastic Disease,Respiratory,patient_population,no
+Autoimmune Disease,Immunological,patient_population,no
+Beta-lactam Hypersensitivity,Immunological,drug_specific,no
+Betamethasone Hypersensitivity,Drug-specific,drug_specific,no
+Bilastine Hypersensitivity,Drug-specific,drug_specific,no
+Biliary Disease / Biliary Tract Obstruction,Hepatic,label_specific,no
+Breast Cancer,Oncological,patient_population,no
+Breastfeeding,Reproductive,patient_population,no
+CABG Surgery (perioperative),Surgical,patient_population,no
+CYP2C19 Poor Metabolizer,Genetic,label_specific,no
+Carcinoid Syndrome,Endocrine,patient_population,no
+Cardiogenic Shock,Cardiovascular,patient_population,no
+Cetirizine Hypersensitivity,Drug-specific,drug_specific,no
+Children under 6 years,Age group,label_specific,no
+Chronic Alcoholism / Malnutrition (glutathione depletion),Metabolic,label_specific,no
+Colitis / Inflammatory Bowel Disease (history),Gastrointestinal,patient_population,no
+Coma / Severe CNS Depression,Neurological,label_specific,no
+Corneal Disease / Dry Eye,Ophthalmic,label_specific,no
+Coronary Artery Disease,Cardiovascular,patient_population,no
+Cyanocobalamin Hypersensitivity,Drug-specific,drug_specific,no
+Dementia with Lewy Bodies,Neurological,patient_population,no
+Depression,Psychiatric,patient_population,no
+Desloratadine Hypersensitivity,Drug-specific,drug_specific,no
+Diabetes,Metabolic,patient_population,no
+Diabetic Retinopathy,Ophthalmic,patient_population,no
+Diphenhydramine Hypersensitivity,Drug-specific,drug_specific,no
+Diverticulitis,Gastrointestinal,patient_population,no
+Edema / Fluid Retention,Cardiovascular,patient_population,no
+Elderly,Age group,patient_population,no
+End-Stage Renal Disease (eGFR below 15),Renal,label_specific,no
+Epilepsy,Neurological,patient_population,no
+Fexofenadine Hypersensitivity,Drug-specific,drug_specific,no
+Folate Deficiency,Haematological,patient_population,no
+Fresh Intestinal Anastomosis,Gastrointestinal,label_specific,no
+Fusidic Acid Hypersensitivity,Drug-specific,drug_specific,no
+G6PD Deficiency,Genetic,patient_population,no
+GI Obstruction / Dysphagia,Gastrointestinal,patient_population,no
+GI Obstruction / Paralytic Ileus,Gastrointestinal,patient_population,no
+Gabapentin Hypersensitivity,Drug-specific,drug_specific,no
+Glaucoma (angle-closure),Ophthalmic,patient_population,no
+Gout / Hyperuricemia,Metabolic,patient_population,no
+Guaifenesin Hypersensitivity,Drug-specific,drug_specific,no
+Haloperidol Hypersensitivity,Immunological,drug_specific,no
+Heart Failure,Cardiovascular,patient_population,no
+Hepatic Cirrhosis / Ascites,Hepatic,patient_population,no
+Hepatic Impairment,Hepatic,patient_population,no
+Herpes Simplex Keratitis,Ophthalmic,label_specific,no
+History of Seizures,Neurological,patient_population,no
+Hydrocortisone Hypersensitivity,Drug-specific,drug_specific,no
+Hyperbilirubinemic Neonate,Age group,label_specific,no
+Hyperoxaluria,Renal,patient_population,no
+Hypertension,Cardiovascular,patient_population,no
+Hypokalemia,Metabolic,patient_population,no
+Hypomagnesemia / Hypocalcemia (risk),Metabolic,patient_population,no
+Hypothyroidism,Endocrine,patient_population,no
+Hypovolemia,Cardiovascular,patient_population,no
+Immunocompromised State,Immunological,label_specific,no
+Impaired Vitamin K Synthesis / Low Vitamin K Stores,Haematological,label_specific,no
+Infectious Mononucleosis,Infectious,patient_population,no
+Ketotifen Hypersensitivity,Drug-specific,drug_specific,no
+Levetiracetam Hypersensitivity,Drug-specific,drug_specific,no
+Levocetirizine Hypersensitivity,Drug-specific,drug_specific,no
+Live Vaccine Administration,Prevention,label_specific,no
+Loratadine Hypersensitivity,Drug-specific,drug_specific,no
+Medullary Thyroid Carcinoma / MEN 2 (history),Endocrine,patient_population,no
+Metabolic Acidosis / Ketoacidosis,Metabolic,label_specific,no
+Myasthenia Gravis,Neuromuscular,patient_population,no
+Myelosuppression,Haematological,patient_population,no
+Neonate Requiring Calcium-Containing IV Solutions,Age group,label_specific,no
+Osteoporosis / Fracture Risk,Musculoskeletal,patient_population,no
+Paliperidone Hypersensitivity,Immunological,drug_specific,no
+Parkinson's Disease,Neurological,patient_population,no
+Pediatric,Age group,patient_population,no
+Peptic Ulcer / GI Bleeding,Gastrointestinal,patient_population,no
+Peripheral Vascular / Ischemic Bowel Disease,Cardiovascular,patient_population,no
+Pheochromocytoma,Endocrine,patient_population,no
+Pre-coma States,Neurological,label_specific,no
+Pregnancy,Reproductive,patient_population,no
+Premature Neonate (postmenstrual age under 41 weeks),Age group,label_specific,no
+Previous Steroid Myopathy,Musculoskeletal,label_specific,no
+Prior Amoxicillin-Clavulanate Hepatic Dysfunction,Hepatic,patient_population,no
+Prior Ampicillin Cholestatic Jaundice / Hepatic Dysfunction,Hepatic,patient_population,no
+Prior Azithromycin Hepatic Dysfunction,Hepatic,patient_population,no
+Prior Clarithromycin Hepatic Dysfunction,Hepatic,patient_population,no
+Prior Flucloxacillin Hepatic Dysfunction / Jaundice,Hepatic,patient_population,no
+Prolactinoma / Pituitary Tumour,Endocrine,patient_population,no
+Promethazine Hypersensitivity,Drug-specific,drug_specific,no
+Prostatic Hypertrophy (BPH),Genitourinary,patient_population,no
+Psoriasis,Dermatological,patient_population,no
+Pyridoxine Hypersensitivity,Drug-specific,drug_specific,no
+QT Prolongation,Cardiovascular,patient_population,no
+Recent Hemorrhagic Stroke,Neurological,patient_population,no
+Renal Impairment,Renal,patient_population,no
+Respiratory Impairment,Respiratory,patient_population,no
+Rosacea / Acne Vulgaris / Perioral Dermatitis,Dermatological,label_specific,no
+Rupatadine Hypersensitivity,Drug-specific,drug_specific,no
+Severe Bradycardia,Cardiovascular,patient_population,no
+Severe Chronic Obstructive Pulmonary Disease,Respiratory,patient_population,no
+Severe Gastroparesis,Gastrointestinal,patient_population,no
+Severe Hepatic Impairment / Active Liver Disease,Hepatic,patient_population,no
+Significant Respiratory Depression,Respiratory,label_specific,no
+"Skin Infection (bacterial, viral or fungal)",Dermatological,label_specific,no
+Stenosing Peptic Ulcer / Pyloroduodenal Obstruction,Gastrointestinal,label_specific,no
+Stroke / TIA / Hemiplegic Migraine History,Neurological,patient_population,no
+Sulfonamide Hypersensitivity,Immunological,drug_specific,no
+Sulpiride Hypersensitivity,Immunological,drug_specific,no
+Systemic Fungal Infection,Infectious,patient_population,no
+Systemic Lupus Erythematosus,Immunological,patient_population,no
+Thromboembolic Tendencies / VTE Risk,Cardiovascular,patient_population,no
+Thrombophlebitis,Cardiovascular,label_specific,no
+Thyroid Dysfunction,Endocrine,patient_population,no
+Thyrotoxicosis,Endocrine,patient_population,no
+Timolol Hypersensitivity,Drug-specific,drug_specific,no
+Tuberculosis (history),Infectious,patient_population,no
+Type 1 Diabetes,Metabolic,patient_population,no
+Untreated Cutaneous Infection,Infectious,label_specific,no
+Urinary Retention,Genitourinary,patient_population,no
+Varicella or Measles Exposure,Infectious,label_specific,no
+Ventricular Fibrillation,Cardiovascular,patient_population,no
+Vitamin C Hypersensitivity,Drug-specific,drug_specific,no
+Wolff-Parkinson-White / Accessory Pathway,Cardiovascular,patient_population,no
+Zuclopenthixol Hypersensitivity,Immunological,drug_specific,no
+Galactose Intolerance / Lactose Excipient,Genetic,patient_population,no
+Confusion / Delirium (elderly),Neurological,patient_population,no
+Agranulocytosis History,Haematological,patient_population,no
+Bronchiectasis,Respiratory,patient_population,no
+Bladder Neck Obstruction,Genitourinary,patient_population,no
+Reye's Syndrome Risk (children and adolescents),Neurological,patient_population,no
+Cardiovascular Disease (history),Cardiovascular,patient_population,no
+Contact Lens Wear (benzalkonium chloride),Ophthalmic,patient_population,no
+Children under 2 years,Age group,patient_population,no
+Arrhythmia History,Cardiovascular,patient_population,no
+Acute Myocardial Ischemia (ongoing),Cardiovascular,patient_population,no
+Cyproheptadine Hypersensitivity,Drug-specific,drug_specific,no
+Clemastine Hypersensitivity,Drug-specific,drug_specific,no
+Hydroxyzine Hypersensitivity,Drug-specific,drug_specific,no
+Doxylamine Hypersensitivity,Drug-specific,drug_specific,no
+Dimenhydrinate Hypersensitivity,Drug-specific,drug_specific,no
+Meclizine Hypersensitivity,Drug-specific,drug_specific,no
+Triprolidine Hypersensitivity,Drug-specific,drug_specific,no
+Brompheniramine Hypersensitivity,Drug-specific,drug_specific,no
+Pheniramine Hypersensitivity,Drug-specific,drug_specific,no
+Carbinoxamine Hypersensitivity,Drug-specific,drug_specific,no
+Cyclizine Hypersensitivity,Drug-specific,drug_specific,no
+Azelastine Hypersensitivity,Drug-specific,drug_specific,no
+Olopatadine Hypersensitivity,Drug-specific,drug_specific,no
+Elderly or Debilitated Patients,Age group,patient_population,no
+Neonates and Premature Infants,Age group,patient_population,no
+Children under 1 year,Age group,patient_population,no
+Children under 12 years,Age group,patient_population,no
+Increased Intraocular Pressure,Ophthalmic,patient_population,no
+Dementia (any cause),Neurological,patient_population,no
+Acute Alcohol Intoxication,Metabolic,patient_population,no
+Sulfite Sensitivity,Immunological,patient_population,no
+Clotrimazole Hypersensitivity,Drug-specific,drug_specific,no
+Contact Dermatitis (topical excipients),Dermatological,patient_population,no
+Mupirocin Hypersensitivity,Drug-specific,drug_specific,no
+Nystatin Hypersensitivity,Drug-specific,drug_specific,no
+Fructose Intolerance / Glucose-Galactose Malabsorption / Sucrase-Isomaltase Insufficiency,Genetic,patient_population,no
+Paraben Hypersensitivity,Immunological,patient_population,no
+Chloramphenicol Hypersensitivity,Drug-specific,drug_specific,no
+Previous Myelosuppression (chloramphenicol exposure),Haematological,label_specific,no
+Blood Dyscrasias / Aplastic Anaemia (personal or family history),Haematological,patient_population,no
+Povidone-Iodine Hypersensitivity,Drug-specific,drug_specific,no
+Renal Impairment (GFR below 60),Renal,label_specific,no
+Vitamin D Hypersensitivity,Drug-specific,drug_specific,no
+Hypervitaminosis D,Metabolic,patient_population,no
+Nephrolithiasis,Renal,patient_population,no
+Nephrocalcinosis,Renal,patient_population,no
+Hypercalcaemia,Metabolic,patient_population,no
+Severe Renal Impairment,Renal,label_specific,no
+Pseudohypoparathyroidism,Endocrine,patient_population,no
+Sarcoidosis,Respiratory,patient_population,no
+Primary Hyperparathyroidism,Endocrine,patient_population,no
+Glucosamine Hypersensitivity,Drug-specific,drug_specific,no
+Shellfish Allergy,Immunological,patient_population,no
+Phenylketonuria,Genetic,patient_population,no
+Hyperhydration / Fluid Overload,Cardiovascular,patient_population,no
+Hypernatraemia,Metabolic,patient_population,no
+Hyperchloraemia,Metabolic,patient_population,no
+Pulmonary Oedema,Cardiovascular,patient_population,no
+Eclampsia,Reproductive,patient_population,no
+Chlorhexidine Hypersensitivity,Drug-specific,drug_specific,no
+Leg Ulcer / Stasis Dermatitis,Dermatological,patient_population,no
+Broken or Irritated Skin,Dermatological,patient_population,no
+Salicylate Hypersensitivity,Immunological,patient_population,no
+Hyperglycaemia (uncontrolled),Metabolic,patient_population,no
+Lactic Acidosis,Metabolic,patient_population,no
+Hyponatraemia,Metabolic,patient_population,no
+Thiamine (Vitamin B1) Deficiency,Metabolic,patient_population,no
+Acute Ischaemic Stroke,Neurological,patient_population,no
+Glycerin Hypersensitivity,Drug-specific,drug_specific,no
+Vitamin E Hypersensitivity,Drug-specific,drug_specific,no
+Soya or Peanut Allergy,Immunological,patient_population,no
+Panthenol Hypersensitivity,Drug-specific,drug_specific,no
+Sodium Hyaluronate Hypersensitivity,Drug-specific,drug_specific,no
+Thyme or Lamiaceae Hypersensitivity,Immunological,drug_specific,no
+Hereditary Fructose Intolerance,Metabolic,patient_population,no
+Bromelain or Pineapple Hypersensitivity,Immunological,drug_specific,no
+Coagulation Disorder / Bleeding Diathesis,Haematological,patient_population,no
+Tea Tree Oil Hypersensitivity,Immunological,drug_specific,no
+Colophony (Rosin) Hypersensitivity,Immunological,drug_specific,no
+Zinc Oxide Hypersensitivity,Drug-specific,drug_specific,no
+Radioiodine Therapy,Oncological,label_specific,no
+Dermatitis Herpetiformis (Duhring),Dermatological,patient_population,no
+Pre-pubertal Children,Age group,patient_population,no
+Citicoline Hypersensitivity,Drug-specific,drug_specific,no
+Parasympathetic Nervous System Hypertonia,Neurological,patient_population,no
+Chondroitin Sulfate Hypersensitivity,Drug-specific,drug_specific,no
+Hyaluronic Acid Hypersensitivity,Drug-specific,drug_specific,no
+Avian Protein Allergy,Immunological,patient_population,no
+Thiamine Hypersensitivity,Drug-specific,drug_specific,no
+Asteraceae (Compositae) Hypersensitivity,Immunological,patient_population,no
+Thioctic Acid Hypersensitivity,Drug-specific,drug_specific,no
+Licorice Hypersensitivity,Drug-specific,drug_specific,no
+Hypokalaemia,Metabolic,patient_population,no
+Ivy or Araliaceae Hypersensitivity,Immunological,drug_specific,no
+Gastritis or Gastric Ulcer,Gastrointestinal,patient_population,no
+Alpha-Amylase Hypersensitivity,Immunological,drug_specific,no
+Peppermint Oil or Menthol Hypersensitivity,Immunological,drug_specific,no
+"Liver, Biliary or Achlorhydric Disorder",Gastrointestinal,patient_population,no
+Children under 8 years,Age group,patient_population,no
+Heartburn or Hiatal Hernia,Gastrointestinal,patient_population,no
+Simethicone Hypersensitivity,Drug-specific,drug_specific,no
+Camphor Hypersensitivity,Drug-specific,drug_specific,no
+Children under 3 months,Age group,patient_population,no
+Wilson's Disease,Metabolic,patient_population,no
+Cetrimide Hypersensitivity,Drug-specific,drug_specific,no
+Triclosan Hypersensitivity,Drug-specific,drug_specific,no
+Allantoin Hypersensitivity,Drug-specific,drug_specific,no
+Papain Hypersensitivity,Drug-specific,drug_specific,no
+Polymyxin Hypersensitivity,Drug-specific,drug_specific,no
+Ambroxol Hypersensitivity,Drug-specific,drug_specific,no
+Eucalyptus Oil Hypersensitivity,Drug-specific,drug_specific,no
+History of Mania or Severe Depression,Psychiatric,patient_population,no
+History of Syncope,Cardiovascular,patient_population,no
+Budesonide Hypersensitivity,Drug-specific,drug_specific,no
+Piracetam Hypersensitivity,Drug-specific,drug_specific,no
+Cerebral Haemorrhage,Neurological,patient_population,no
+Huntington's Chorea,Neurological,patient_population,no
+Disturbances of Amino Acid Metabolism,Metabolic,patient_population,no
+Dimethicone Hypersensitivity,Drug-specific,drug_specific,no
+Allergy to Bee Products,Immunological,patient_population,no
+Vitamin A Hypersensitivity,Drug-specific,drug_specific,no
+Menthol Hypersensitivity,Drug-specific,drug_specific,no
+Riboflavin Hypersensitivity,Drug-specific,drug_specific,no
+Alendronate Hypersensitivity,Drug-specific,drug_specific,no
+Hypocalcaemia,Metabolic,patient_population,no
+Oesophageal Disorder or Delayed Oesophageal Emptying,Gastrointestinal,patient_population,no
+Alfacalcidol Hypersensitivity,Drug-specific,drug_specific,no
+Nitazoxanide Hypersensitivity,Drug-specific,drug_specific,no
+Rutoside Hypersensitivity,Drug-specific,drug_specific,no
+Triamcinolone Hypersensitivity,Drug-specific,drug_specific,no
+Memantine Hypersensitivity,Drug-specific,drug_specific,no
+Mebeverine Hypersensitivity,Drug-specific,drug_specific,no
+Minoxidil Hypersensitivity,Drug-specific,drug_specific,no
+Nifuroxazide Hypersensitivity,Drug-specific,drug_specific,no
+Rifaximin Hypersensitivity,Drug-specific,drug_specific,no
+Fennel Oil Hypersensitivity (Apiaceae or Anethole),Drug-specific,drug_specific,no
+Immunoglobulin Hypersensitivity,Drug-specific,drug_specific,no
+Selective IgA Deficiency,Immunological,patient_population,no
+Sodium Fluoride Hypersensitivity,Drug-specific,drug_specific,no
+Children and Adolescents under 18 years,Age group,patient_population,no
+Bacitracin Hypersensitivity,Drug-specific,drug_specific,no
+Ribavirin Hypersensitivity,Drug-specific,drug_specific,no
+Isotretinoin Hypersensitivity,Drug-specific,drug_specific,no
+Hyperlactataemia,Metabolic,patient_population,no
+Hyperhydration,Metabolic,patient_population,no
+Calcipotriol Hypersensitivity,Drug-specific,drug_specific,no
+Disorders of Calcium Metabolism,Metabolic,patient_population,no
+Dorzolamide Hypersensitivity,Drug-specific,drug_specific,no
+Hyperchloraemic Acidosis,Metabolic,patient_population,no
+Fluticasone Hypersensitivity,Drug-specific,drug_specific,no
+Ginkgo Hypersensitivity,Drug-specific,drug_specific,no
+Carbidopa Hypersensitivity,Drug-specific,drug_specific,no
+Malignant Melanoma,Oncological,patient_population,no
+Undiagnosed Skin Lesions,Dermatological,patient_population,no
+Severe Psychosis,Psychiatric,patient_population,no
+Clioquinol Hypersensitivity,Drug-specific,drug_specific,no
+Iodine Hypersensitivity,Drug-specific,drug_specific,no
+Gramicidin Hypersensitivity,Drug-specific,drug_specific,no
+Pancreatin Hypersensitivity,Drug-specific,drug_specific,no
+Bromhexine Hypersensitivity,Drug-specific,drug_specific,no
+Trimethoprim Hypersensitivity,Drug-specific,drug_specific,no
+Tamsulosin Hypersensitivity,Drug-specific,drug_specific,no
+Orthostatic Hypotension (history),Cardiovascular,patient_population,no
+Diosmin or Hesperidin Hypersensitivity,Drug-specific,drug_specific,no
+Hyoscine Butylbromide Hypersensitivity,Drug-specific,drug_specific,no
+Megacolon,Gastrointestinal,patient_population,no
+Tranexamic Acid Hypersensitivity,Drug-specific,drug_specific,no
+Subarachnoid Haemorrhage,Neurological,patient_population,no
+Lactulose Hypersensitivity,Drug-specific,drug_specific,no
+Galactosaemia,Metabolic,patient_population,no
+Granisetron Hypersensitivity,Drug-specific,drug_specific,no
+Entecavir Hypersensitivity,Drug-specific,drug_specific,no
+Tinidazole Hypersensitivity,Drug-specific,drug_specific,no
+Organic Neurological Disorders,Neurological,patient_population,no
+Dipyrone (Metamizole) Hypersensitivity,Drug-specific,drug_specific,no
+Mometasone Hypersensitivity,Drug-specific,drug_specific,no
+Untreated Localised Nasal Infection,Infectious,patient_population,no
+Recent Nasal Surgery or Trauma,Surgical,patient_population,no
+Clobetasol Propionate Hypersensitivity,Drug-specific,drug_specific,no
+Calcium Folinate Hypersensitivity,Drug-specific,drug_specific,no
+Vitamin B12 Deficiency,Haematological,patient_population,no
+Ethamsylate Hypersensitivity,Drug-specific,drug_specific,no
+Wheat Allergy,Allergic,patient_population,no
+Anise Oil Hypersensitivity,Drug-specific,drug_specific,no
+Apiaceae (Umbelliferae) Hypersensitivity,Allergic,patient_population,no
+Caraway Oil Hypersensitivity,Drug-specific,drug_specific,no
+Mugwort Pollen Allergy,Allergic,patient_population,no
+Tioconazole Hypersensitivity,Drug-specific,drug_specific,no
+Imidazole Antifungal Hypersensitivity,Drug-specific,drug_specific,no
+Blood Coagulation Factor VIII Hypersensitivity,Drug-specific,drug_specific,no
+Erythropoietin Hypersensitivity,Drug-specific,drug_specific,no
+Pure Red Cell Aplasia After Erythropoietin,Haematological,patient_population,no
+Aescin Hypersensitivity,Drug-specific,drug_specific,no
+Anise Hypersensitivity,Drug-specific,drug_specific,no
+Tilia Flower Hypersensitivity,Drug-specific,drug_specific,no
+Loperamide Hypersensitivity,Drug-specific,drug_specific,no
+Children under 4 years,Age group,patient_population,no
+Carbocisteine Hypersensitivity,Drug-specific,drug_specific,no
+Trimebutine Hypersensitivity,Drug-specific,drug_specific,no
+Naphazoline Hypersensitivity,Drug-specific,drug_specific,no
+Travoprost Hypersensitivity,Drug-specific,drug_specific,no
+Tolterodine Hypersensitivity,Drug-specific,drug_specific,no
+Adapalene Hypersensitivity,Drug-specific,drug_specific,no
+Women Planning Pregnancy,Reproductive,patient_population,no
+Finasteride Hypersensitivity,Drug-specific,drug_specific,no
+Women (any age),Reproductive,patient_population,no
+Oxaliplatin Hypersensitivity,Drug-specific,drug_specific,no
+Peripheral Sensory Neuropathy,Neurological,patient_population,no
+Cytarabine Hypersensitivity,Drug-specific,drug_specific,no
+Non-Malignant Bone Marrow Failure,Haematological,patient_population,no
+Toxic Encephalopathy,Neurological,patient_population,no
+Lenalidomide Hypersensitivity,Drug-specific,drug_specific,no
+Leflunomide Hypersensitivity,Drug-specific,drug_specific,no
+Severe Immunodeficiency,Immunological,patient_population,no
+Mesalazine Hypersensitivity,Drug-specific,drug_specific,no
+Silodosin Hypersensitivity,Drug-specific,drug_specific,no
+Ipratropium Hypersensitivity,Drug-specific,drug_specific,no
+Atropine Derivative Hypersensitivity,Drug-specific,drug_specific,no
+Oxomemazine Hypersensitivity,Drug-specific,drug_specific,no
+Isosorbide Mononitrate Hypersensitivity,Drug-specific,drug_specific,no
+Acute Circulatory Failure,Cardiovascular,patient_population,no
+Calcitonin Hypersensitivity,Drug-specific,drug_specific,no
+Docetaxel Hypersensitivity,Drug-specific,drug_specific,no
+Baseline Neutropenia,Haematological,patient_population,no
+Epirubicin Hypersensitivity,Drug-specific,drug_specific,no
+Anthracycline Hypersensitivity,Drug-specific,drug_specific,no
+Severe Myocardial Insufficiency,Cardiovascular,patient_population,no
+Recent Myocardial Infarction,Cardiovascular,patient_population,no
+Severe Arrhythmias,Cardiovascular,patient_population,no
+Prior Maximum Anthracycline Dose,Oncological,patient_population,no
+Unstable Angina Pectoris,Cardiovascular,patient_population,no
+Cardiomyopathy,Cardiovascular,patient_population,no
+Urinary Tract Infection,Infectious,patient_population,no
+Invasive Bladder Tumour,Oncological,patient_population,no
+Catheterisation Problems,Genitourinary,patient_population,no
+Bladder Inflammation,Genitourinary,patient_population,no
+Haematuria,Genitourinary,patient_population,no
+Palonosetron Hypersensitivity,Drug-specific,drug_specific,no
+Vortioxetine Hypersensitivity,Drug-specific,drug_specific,no
+MAOI Therapy (concomitant),Drug-specific,drug_specific,no
+Baricitinib Hypersensitivity,Drug-specific,drug_specific,no
+Poorly Controlled Hypertension,Cardiovascular,patient_population,no
+Azathioprine Hypersensitivity,Drug-specific,drug_specific,no
+Mercaptopurine Hypersensitivity,Drug-specific,drug_specific,no
+Cinnarizine Hypersensitivity,Drug-specific,drug_specific,no
+Sertaconazole Hypersensitivity,Drug-specific,drug_specific,no
+Urea Hypersensitivity,Drug-specific,drug_specific,no
+Oxymetazoline Hypersensitivity,Drug-specific,drug_specific,no
+Nasal Mucosal Inflammation or Lesions,Respiratory,patient_population,no
+Brimonidine Hypersensitivity,Drug-specific,drug_specific,no
+Nicotine Hypersensitivity,Drug-specific,drug_specific,no
+Severe Ulcerative Colitis,Gastrointestinal,patient_population,no
+Toxic Megacolon,Gastrointestinal,patient_population,no
+Tiemonium Hypersensitivity,Drug-specific,drug_specific,no
+Gluten Allergy / Coeliac Disease,Allergic,patient_population,no
+Darbepoetin Alfa Hypersensitivity,Drug-specific,drug_specific,no
+Benzoyl Peroxide Hypersensitivity,Drug-specific,drug_specific,no
+Vitamin K1 Hypersensitivity,Drug-specific,drug_specific,no
+Amino Acid Solution Hypersensitivity,Drug-specific,drug_specific,no
+L-Histidine Hypersensitivity,Drug-specific,drug_specific,no
+L-Methionine Hypersensitivity,Drug-specific,drug_specific,no
+Pituitary or Hypothalamic Tumour,Oncological,patient_population,no
+"Ovarian, Uterine or Mammary Cancer",Oncological,patient_population,no
+Gynaecological Haemorrhage of Unknown Aetiology,Reproductive,patient_population,no
+Ovarian Cysts,Reproductive,patient_population,no
+Primary Ovarian Failure,Reproductive,patient_population,no
+Sexual Organ Malformation Incompatible with Pregnancy,Reproductive,patient_population,no
+Uterine Fibroids Incompatible with Pregnancy,Reproductive,patient_population,no
+Carmellose Sodium Hypersensitivity,Drug-specific,drug_specific,no
+Lactic Acid Hypersensitivity,Drug-specific,drug_specific,no
+Troxerutin Hypersensitivity,Drug-specific,drug_specific,no
+Dexpanthenol Hypersensitivity,Drug-specific,drug_specific,no
+Levocarnitine Hypersensitivity,Drug-specific,drug_specific,no
+Diloxanide Furoate Hypersensitivity,Drug-specific,drug_specific,no
+Follicle-Stimulating Hormone Hypersensitivity,Drug-specific,drug_specific,no
+Luteinizing Hormone Hypersensitivity,Drug-specific,drug_specific,no
+Gemcitabine Hypersensitivity,Drug-specific,drug_specific,no
+Trastuzumab Hypersensitivity,Drug-specific,drug_specific,no
+Murine Protein Hypersensitivity,Drug-specific,drug_specific,no
+Severe Dyspnoea at Rest,Respiratory,patient_population,no
+Etoposide Hypersensitivity,Drug-specific,drug_specific,no
+Ivermectin Hypersensitivity,Drug-specific,drug_specific,no
+Permethrin Hypersensitivity,Drug-specific,drug_specific,no
+Pyrethrin or Chrysanthemum Hypersensitivity,Allergic,patient_population,no
+Tazarotene Hypersensitivity,Drug-specific,drug_specific,no
+Terazosin Hypersensitivity,Drug-specific,drug_specific,no
+Quinazoline Hypersensitivity,Drug-specific,drug_specific,no
+Micturition Syncope (history),Cardiovascular,patient_population,no
+Prucalopride Hypersensitivity,Drug-specific,drug_specific,no
+Renal Impairment Requiring Dialysis,Renal,patient_population,no
+Intestinal Perforation,Gastrointestinal,patient_population,no
+Severe Inflammatory Bowel Disease (active),Gastrointestinal,patient_population,no
+Xylometazoline Hypersensitivity,Drug-specific,drug_specific,no
+Trans-Sphenoidal Hypophysectomy,Surgical,patient_population,no
+Acute Coronary Disease,Cardiovascular,patient_population,no
+Hyperthyroidism,Endocrine,patient_population,no
+Rhinitis Sicca or Atrophic Rhinitis,Respiratory,patient_population,no
+Entacapone Hypersensitivity,Drug-specific,drug_specific,no
+Phaeochromocytoma,Endocrine,patient_population,no
+History of Neuroleptic Malignant Syndrome or Rhabdomyolysis,Neurological,patient_population,no
+Human Albumin Hypersensitivity,Drug-specific,drug_specific,no
+Tetrahydrozoline Hypersensitivity,Drug-specific,drug_specific,no
+L-Threonine Hypersensitivity,Drug-specific,drug_specific,no
+L-Tyrosine Hypersensitivity,Drug-specific,drug_specific,no
+Ginger Hypersensitivity,Drug-specific,drug_specific,no
+Clove Hypersensitivity,Drug-specific,drug_specific,no
+Cinnamon Oil Hypersensitivity,Drug-specific,drug_specific,no
+Peru Balsam Hypersensitivity,Drug-specific,drug_specific,no
+Calendula Hypersensitivity,Drug-specific,drug_specific,no
+Diethylamine Salicylate Hypersensitivity,Drug-specific,drug_specific,no
+Sodium Citrate Hypersensitivity,Drug-specific,drug_specific,no
+Appendicitis,Gastrointestinal,patient_population,no
+Undiagnosed Rectal Bleeding,Gastrointestinal,patient_population,no
+Bevacizumab Hypersensitivity,Drug-specific,drug_specific,no
+CHO Cell Product or Recombinant Antibody Hypersensitivity,Drug-specific,drug_specific,no
+Daclatasvir Hypersensitivity,Drug-specific,drug_specific,no
+Unexplained Jaundice or Pyrexia After Halothane Exposure,Hepatic,patient_population,no
+Malignant Hyperthermia Susceptibility,Genetic,patient_population,no
+Dental Anaesthesia Outside Hospital in Children,Age group,patient_population,no
+Indacaterol Hypersensitivity,Drug-specific,drug_specific,no
+Adalimumab Hypersensitivity,Drug-specific,drug_specific,no
+Active Tuberculosis or Severe Infection,Infectious,patient_population,no
+Cinacalcet Hypersensitivity,Drug-specific,drug_specific,no
+Temozolomide Hypersensitivity,Drug-specific,drug_specific,no
+Dacarbazine Hypersensitivity,Drug-specific,drug_specific,no
+Bisphosphonate Hypersensitivity,Drug-specific,drug_specific,no
+Breast-feeding,Reproductive,patient_population,no
+Hexamine Hypersensitivity,Drug-specific,drug_specific,no
+Severe Dehydration,Metabolic,patient_population,no
+Sodium Cromoglycate Hypersensitivity,Drug-specific,drug_specific,no
+Letrozole Hypersensitivity,Drug-specific,drug_specific,no
+Premenopausal Endocrine Status,Reproductive,patient_population,no
+Filgrastim Hypersensitivity,Drug-specific,drug_specific,no
+Latanoprost Hypersensitivity,Drug-specific,drug_specific,no
+Mebendazole Hypersensitivity,Drug-specific,drug_specific,no
+Isoconazole Hypersensitivity,Drug-specific,drug_specific,no
+Secnidazole or Nitroimidazole Hypersensitivity,Drug-specific,drug_specific,no
+Itopride Hypersensitivity,Drug-specific,drug_specific,no
+GI Haemorrhage or Perforation,Gastrointestinal,patient_population,no
+Alverine Hypersensitivity,Drug-specific,drug_specific,no
+Penicillin Hypersensitivity,Drug-specific,drug_specific,no
+Nicorandil Hypersensitivity,Drug-specific,drug_specific,no
+Hypotension,Cardiovascular,patient_population,no
+Left Ventricular Failure with Low Filling Pressures,Cardiovascular,patient_population,no
+Tropicamide Hypersensitivity,Drug-specific,drug_specific,no
+Narrow-Angle Glaucoma,Ophthalmic,patient_population,no
+Azelaic Acid Hypersensitivity,Drug-specific,drug_specific,no
+Diacerein Hypersensitivity,Drug-specific,drug_specific,no
+Undetermined Abdominal Pain,Gastrointestinal,patient_population,no
+Docusate Hypersensitivity,Drug-specific,drug_specific,no
+"Acute Abdominal Pain, Nausea or Vomiting",Gastrointestinal,patient_population,no
+Cephalosporin Hypersensitivity,Drug-specific,drug_specific,no
+Vinpocetine Hypersensitivity,Drug-specific,drug_specific,no
+Severe Ischaemic Heart Disease or Cardiac Arrhythmia,Cardiovascular,patient_population,no
+CNS Bleeding,Neurological,patient_population,no
+Lubiprostone Hypersensitivity,Drug-specific,drug_specific,no
+Green Tea Hypersensitivity,Drug-specific,drug_specific,no
+Cardiac Arrhythmia,Cardiovascular,patient_population,no
+Terconazole Hypersensitivity,Drug-specific,drug_specific,no
+Epinastine Hypersensitivity,Drug-specific,drug_specific,no
+Pramipexole Hypersensitivity,Drug-specific,drug_specific,no
+Selexipag Hypersensitivity,Drug-specific,drug_specific,no
+Severe Coronary Heart Disease or Unstable Angina,Cardiovascular,patient_population,no
+Decompensated Cardiac Failure,Cardiovascular,patient_population,no
+Severe Cardiac Arrhythmia,Cardiovascular,patient_population,no
+Cerebrovascular Event within 3 Months,Neurological,patient_population,no
+Valvular Defect with Myocardial Function Disorder,Cardiovascular,patient_population,no
+Mirogabalin Hypersensitivity,Drug-specific,drug_specific,no
+Cetylpyridinium Hypersensitivity,Drug-specific,drug_specific,no
+Polymyxin B Hypersensitivity,Drug-specific,drug_specific,no
+Amylmetacresol Hypersensitivity,Drug-specific,drug_specific,no
+Cyclopentolate Hypersensitivity,Drug-specific,drug_specific,no
+Eflornithine Hypersensitivity,Drug-specific,drug_specific,no
+Lavender Oil Hypersensitivity,Drug-specific,drug_specific,no
+Sorbitol Hypersensitivity,Drug-specific,drug_specific,no
+Acute Abdominal Pain or Undiagnosed Abdominal Symptoms,Gastrointestinal,patient_population,no
+Sodium Acetate Hypersensitivity,Drug-specific,drug_specific,no
+Ammonium Chloride Hypersensitivity,Drug-specific,drug_specific,no
+Serratiopeptidase Hypersensitivity,Drug-specific,drug_specific,no
+Infants and Young Children,Age group,patient_population,no
+Favipiravir Hypersensitivity,Drug-specific,drug_specific,no
+Policresulen Hypersensitivity,Drug-specific,drug_specific,no
+Acitretin Hypersensitivity,Drug-specific,drug_specific,no
+Chronic Abnormally Elevated Blood Lipids,Metabolic,patient_population,no
+Butenafine Hypersensitivity,Drug-specific,drug_specific,no
+Dimethyl Fumarate Hypersensitivity,Drug-specific,drug_specific,no
+Progressive Multifocal Leukoencephalopathy,Neurological,patient_population,no
+Erdosteine Hypersensitivity,Drug-specific,drug_specific,no
+Fluorometholone Hypersensitivity,Drug-specific,drug_specific,no
+"Viral Ocular Disease (Vaccinia, Varicella)",Ophthalmic,patient_population,no
+Mycobacterial or Untreated Bacterial Ocular Infection,Ophthalmic,patient_population,no
+Fungal Ocular Disease,Ophthalmic,patient_population,no
+Undiagnosed Red Eye,Ophthalmic,patient_population,no
+Glaucoma (any type),Ophthalmic,patient_population,no
+Follitropin Hypersensitivity,Drug-specific,drug_specific,no
+Primary Testicular Insufficiency,Reproductive,patient_population,no
+Glycopyrronium Hypersensitivity,Drug-specific,drug_specific,no
+Molnupiravir Hypersensitivity,Drug-specific,drug_specific,no
+Etilefrine Hypersensitivity,Drug-specific,drug_specific,no
+Coronary Heart Failure,Cardiovascular,patient_population,no
+Hypertrophic Obstructive Cardiomyopathy,Cardiovascular,patient_population,no
+Hypotensive Dysregulation,Cardiovascular,patient_population,no
+Heart Valve or Central Artery Stenosis,Cardiovascular,patient_population,no
+Heptaminol Hypersensitivity,Drug-specific,drug_specific,no
+Severe Hypertension,Cardiovascular,patient_population,no
+Alcohol Detoxification (disulfiram reaction risk),Toxicologic,patient_population,no
+Children under 15 years,Age group,patient_population,no
+Ginkgo Biloba Hypersensitivity,Drug-specific,drug_specific,no
+Rosemary Hypersensitivity,Drug-specific,drug_specific,no
+"Hypersensitivity to Egg, Soya or Peanut Protein",Allergic,patient_population,no
+Severe Fat Metabolism Disorder,Metabolic,patient_population,no
+Haemophagocytotic Syndrome,Haematological,patient_population,no
+Lactase Hypersensitivity,Drug-specific,drug_specific,no
+Cellulase Hypersensitivity,Drug-specific,drug_specific,no
+Benzalkonium Hypersensitivity,Drug-specific,drug_specific,no
+Arginine Hypersensitivity,Drug-specific,drug_specific,no
+Severe Acidosis,Metabolic,patient_population,no
+Nitric Oxide Pathway Disorder,Cardiovascular,patient_population,no
+Congenital Amino Acid Synthesis Defect,Metabolic,patient_population,no
+Shock,Cardiovascular,patient_population,no
+Hypoxia,Respiratory,patient_population,no
+Renal Insufficiency without Dialysis,Renal,patient_population,no
+Methylfolate Hypersensitivity,Drug-specific,drug_specific,no
+Propolis Hypersensitivity,Drug-specific,drug_specific,no
+Open Wounds,Dermatological,patient_population,no
+Sensitivity to Benzoate Preservatives,Allergic,patient_population,no
+Ethanol Hypersensitivity,Drug-specific,drug_specific,no
+Dichlorophenylcarbinol Hypersensitivity,Drug-specific,drug_specific,no
+Ornidazole Hypersensitivity,Drug-specific,drug_specific,no
+Oseltamivir Hypersensitivity,Drug-specific,drug_specific,no
+Racecadotril Hypersensitivity,Drug-specific,drug_specific,no
+Sacubitril Hypersensitivity,Drug-specific,drug_specific,no
+Angioedema Related to ACE Inhibitor or ARB Therapy,Allergic,patient_population,no
+Hereditary or Idiopathic Angioedema,Allergic,patient_population,no
+Sodium Picosulphate Hypersensitivity,Drug-specific,drug_specific,no
+Sulbutiamine Hypersensitivity,Drug-specific,drug_specific,no
+Trimetazidine Hypersensitivity,Drug-specific,drug_specific,no
+Restless Leg Syndrome or Movement Disorder,Neurological,patient_population,no
+Ursodeoxycholic Acid Hypersensitivity,Drug-specific,drug_specific,no
+Acute Cholecystitis or Cholangitis,Gastrointestinal,patient_population,no
+Repeated Biliary Colic,Gastrointestinal,patient_population,no
+Radio-opaque Calcified Gallstones,Gastrointestinal,patient_population,no
+Impaired Gallbladder Contractility,Gastrointestinal,patient_population,no
+Hepatitis B Vaccine Hypersensitivity,Drug-specific,drug_specific,no
+Severe Febrile Illness,Infectious,patient_population,no
+Alfuzosin Hypersensitivity,Drug-specific,drug_specific,no
+Alpha1-Blocker Therapy (concomitant),Drug-specific,drug_specific,no
+Bempedoic Acid Hypersensitivity,Drug-specific,drug_specific,no
+Bimatoprost Hypersensitivity,Drug-specific,drug_specific,no
+Previous Adverse Reaction to Benzalkonium Chloride,Allergic,patient_population,no
+Pemetrexed Hypersensitivity,Drug-specific,drug_specific,no
+Rituximab Hypersensitivity,Drug-specific,drug_specific,no
+Active Severe Infection,Infectious,patient_population,no
+Severely Immunocompromised State,Immunological,patient_population,no
+Severe Heart Failure (NYHA IV),Cardiovascular,patient_population,no
+Vinorelbine Hypersensitivity,Drug-specific,drug_specific,no
+Neutrophil Count below 1500 per mm3,Haematological,patient_population,no
+Platelet Count below 100000 per mm3,Haematological,patient_population,no
+Calcium Dobesilate Hypersensitivity,Drug-specific,drug_specific,no
+Human Chorionic Gonadotrophin Hypersensitivity,Drug-specific,drug_specific,no
+Hypothalamic or Pituitary Tumour,Neoplastic,patient_population,no
+Ovarian Enlargement or Cyst Unrelated to PCOS,Reproductive,patient_population,no
+"Ovarian, Uterine or Mammary Carcinoma",Neoplastic,patient_population,no
+Sexual Organ Malformation,Reproductive,patient_population,no
+Uterine Fibroids,Reproductive,patient_population,no
+Postmenopausal Women,Reproductive,patient_population,no
+Naftidrofuryl Hypersensitivity,Drug-specific,drug_specific,no
+Hyperoxaluria or Recurrent Calcium Kidney Stones,Metabolic,patient_population,no
+Pinaverium Bromide Hypersensitivity,Drug-specific,drug_specific,no
+Strontium Ranelate Hypersensitivity,Drug-specific,drug_specific,no
+Temporary or Permanent Immobilisation,Musculoskeletal,patient_population,no
+"Ischaemic Heart Disease, Peripheral Arterial Disease or Cerebrovascular Disease",Cardiovascular,patient_population,no
+Desonide Hypersensitivity,Drug-specific,drug_specific,no
+Ulcerated Skin Lesions,Dermatological,patient_population,no
+Acne and Rosacea,Dermatological,patient_population,no
+Tolnaftate Hypersensitivity,Drug-specific,drug_specific,no
+Sodium Alginate Hypersensitivity,Drug-specific,drug_specific,no
+Potassium Citrate Hypersensitivity,Drug-specific,drug_specific,no
+Renal Impairment (GFR 44 ml/min or below),Renal,patient_population,no
+Urinary Tract Obstruction,Urologic,patient_population,no
+Hyperkalaemia,Metabolic,patient_population,no
+Severe Myocardial Injury,Cardiovascular,patient_population,no
+Uncontrolled Diabetes Mellitus,Endocrine,patient_population,no
+Metabolic or Respiratory Alkalosis,Metabolic,patient_population,no
+Delayed Gastric Emptying,Gastrointestinal,patient_population,no
+Intestinal Obstruction,Gastrointestinal,patient_population,no
+Betaine Hypersensitivity,Drug-specific,drug_specific,no
+L-Ornithine L-Aspartate Hypersensitivity,Drug-specific,drug_specific,no
+Primula Root Hypersensitivity,Drug-specific,drug_specific,no
+Castor Oil Hypersensitivity,Drug-specific,drug_specific,no
+Inflammatory Disease of the Gastrointestinal Tract,Gastrointestinal,patient_population,no
+Chloroxylenol Hypersensitivity,Drug-specific,drug_specific,no
+Eczema,Dermatological,patient_population,no
+Valacyclovir Hypersensitivity,Drug-specific,drug_specific,no
+Tamoxifen Hypersensitivity,Drug-specific,drug_specific,no
+Anastrozole Hypersensitivity,Drug-specific,drug_specific,no
+Naltrexone Hypersensitivity,Drug-specific,drug_specific,no
+Severe Hepatic Impairment,Hepatic,patient_population,no
+Acute Hepatitis,Hepatic,patient_population,no
+Opioid Dependence,Psychiatric,patient_population,no
+Triamcinolone Acetonide Hypersensitivity,Drug-specific,drug_specific,no
+Tuberculosis,Infectious,patient_population,no
+Acute Psychosis,Psychiatric,patient_population,no
+Deflazacort Hypersensitivity,Drug-specific,drug_specific,no
+Systemic Infection without Specific Anti-infective Therapy,Infectious,patient_population,no
+Brinzolamide Hypersensitivity,Drug-specific,drug_specific,no
+Tiotropium Hypersensitivity,Drug-specific,drug_specific,no
+Atropine Hypersensitivity,Drug-specific,drug_specific,no
+Agomelatine Hypersensitivity,Drug-specific,drug_specific,no
+Transaminases above 3 Times the Upper Limit of Normal,Hepatic,patient_population,no
+Bortezomib Hypersensitivity,Drug-specific,drug_specific,no
+Boron Hypersensitivity,Allergic,patient_population,no
+Acute Diffuse Infiltrative Pulmonary and Pericardial Disease,Respiratory,patient_population,no
+Caspofungin Hypersensitivity,Drug-specific,drug_specific,no
+Dutasteride Hypersensitivity,Drug-specific,drug_specific,no
+Darifenacin Hypersensitivity,Drug-specific,drug_specific,no
+Gastric Retention,Gastrointestinal,patient_population,no
+Uncontrolled Narrow-Angle Glaucoma,Ophthalmic,patient_population,no
+Nepafenac Hypersensitivity,Drug-specific,drug_specific,no
+NSAID Hypersensitivity,Allergic,patient_population,no
+"Aspirin or NSAID Precipitated Asthma, Urticaria or Rhinitis",Allergic,patient_population,no
+Sunitinib Hypersensitivity,Drug-specific,drug_specific,no
+Dobutamine Hypersensitivity,Drug-specific,drug_specific,no
+Marked Mechanical Obstruction to Ventricular Filling or Outflow,Cardiovascular,patient_population,no
+Hypovolaemia,Cardiovascular,patient_population,no
+Chronic Heart Failure,Cardiovascular,patient_population,no
+Ibandronic Acid Hypersensitivity,Drug-specific,drug_specific,no
+Oesophageal Abnormality Delaying Emptying,Gastrointestinal,patient_population,no
+Inability to Stand or Sit Upright for 60 Minutes,Musculoskeletal,patient_population,no
+Remdesivir Hypersensitivity,Drug-specific,drug_specific,no
+Trospium Chloride Hypersensitivity,Drug-specific,drug_specific,no
+Tachyarrhythmia,Cardiovascular,patient_population,no
+Benzydamine Hypersensitivity,Drug-specific,drug_specific,no
+Capsaicin Hypersensitivity,Drug-specific,drug_specific,no
+Follitropin Alfa Hypersensitivity,Drug-specific,drug_specific,no
+Dextran Hypersensitivity,Drug-specific,drug_specific,no
+Thrombocytopenia,Haematological,patient_population,no
+Congestive Heart Failure,Cardiovascular,patient_population,no
+Herpetiform Dermatitis (Duhring's Disease),Dermatological,patient_population,no
+Radioiodine Application,Endocrine,patient_population,no
+Tannic Acid Hypersensitivity,Drug-specific,drug_specific,no
+Children under 5 years,Age group,patient_population,no
+Orphenadrine Hypersensitivity,Drug-specific,drug_specific,no
+Prostatic Hypertrophy,Urologic,patient_population,no
+Tardive Dyskinesia,Neurological,patient_population,no
+Porphyria,Metabolic,patient_population,no
+Paralytic Ileus,Gastrointestinal,patient_population,no
+Pyloric Stenosis,Gastrointestinal,patient_population,no
+Butoconazole Hypersensitivity,Drug-specific,drug_specific,no
+Ambrisentan Hypersensitivity,Drug-specific,drug_specific,no
+Idiopathic Pulmonary Fibrosis,Respiratory,patient_population,no
+Fingolimod Hypersensitivity,Drug-specific,drug_specific,no
+Immunodeficiency Syndrome,Immunological,patient_population,no
+Increased Risk of Opportunistic Infections,Infectious,patient_population,no
+Severe Active or Chronic Infection,Infectious,patient_population,no
+Active Malignancy,Neoplastic,patient_population,no
+"Recent Myocardial Infarction, Stroke or Decompensated Heart Failure",Cardiovascular,patient_population,no
+Raloxifene Hypersensitivity,Drug-specific,drug_specific,no
+Women with Child-bearing Potential,Reproductive,patient_population,no
+Unexplained Uterine Bleeding,Reproductive,patient_population,no
+Varenicline Hypersensitivity,Drug-specific,drug_specific,no
+Clobetasone Hypersensitivity,Drug-specific,drug_specific,no
+Rosacea,Dermatological,patient_population,no
+Acne Vulgaris,Dermatological,patient_population,no
+Perioral Dermatitis,Dermatological,patient_population,no
+Pruritus without Inflammation,Dermatological,patient_population,no
+Carbimazole Hypersensitivity,Drug-specific,drug_specific,no
+Serious Pre-existing Haematological Conditions,Haematological,patient_population,no
+History of Acute Pancreatitis after Carbimazole or Thiamazole,Gastrointestinal,patient_population,no
+Active Liver Disease,Hepatic,patient_population,no
+Palbociclib Hypersensitivity,Drug-specific,drug_specific,no
+St John's Wort Use,Drug-specific,drug_specific,no
+Abiraterone Hypersensitivity,Drug-specific,drug_specific,no
+Alclometasone Hypersensitivity,Drug-specific,drug_specific,no
+Alprostadil Hypersensitivity,Drug-specific,drug_specific,no
+Orthostatic Hypotension,Cardiovascular,patient_population,no
+Sickle Cell Anaemia or Trait,Haematological,patient_population,no
+Thrombocythemia or Polycythemia,Haematological,patient_population,no
+Multiple Myeloma,Neoplastic,patient_population,no
+Leukaemia,Neoplastic,patient_population,no
+Abnormal Penile Anatomy,Urologic,patient_population,no
+Urethritis and Balanitis,Urologic,patient_population,no
+Anagrelide Hypersensitivity,Drug-specific,drug_specific,no
+Moderate or Severe Hepatic Impairment,Hepatic,patient_population,no
+Moderate or Severe Renal Impairment,Renal,patient_population,no
+Atosiban Hypersensitivity,Drug-specific,drug_specific,no
+Gestational Age below 24 or above 33 Weeks,Reproductive,patient_population,no
+Premature Rupture of Membranes over 30 Weeks,Reproductive,patient_population,no
+Abnormal Foetal Heart Rate,Reproductive,patient_population,no
+Antepartum Uterine Haemorrhage,Reproductive,patient_population,no
+Eclampsia or Severe Pre-eclampsia,Reproductive,patient_population,no
+Intrauterine Foetal Death,Reproductive,patient_population,no
+Suspected Intrauterine Infection,Infectious,patient_population,no
+Placenta Praevia or Abruptio Placenta,Reproductive,patient_population,no
+Aztreonam Hypersensitivity,Drug-specific,drug_specific,no
+Benztropine Hypersensitivity,Drug-specific,drug_specific,no
+Children under 3 years,Age group,patient_population,no
+Bifonazole Hypersensitivity,Drug-specific,drug_specific,no
+Crotamiton Hypersensitivity,Drug-specific,drug_specific,no
+Acute Exudative Dermatoses,Dermatological,patient_population,no
+Dinoprostone Hypersensitivity,Drug-specific,drug_specific,no
+Labour Already Started,Reproductive,patient_population,no
+Oxytocic Drugs Being Given,Drug-specific,drug_specific,no
+Previous Major Uterine Surgery,Reproductive,patient_population,no
+Cephalopelvic Disproportion,Reproductive,patient_population,no
+Fetal Malpresentation,Reproductive,patient_population,no
+Dothiepin Hypersensitivity,Drug-specific,drug_specific,no
+Heart Block or Cardiac Arrhythmia,Cardiovascular,patient_population,no
+Mania,Psychiatric,patient_population,no
+Severe Liver Disease,Hepatic,patient_population,no
+Felbinac Hypersensitivity,Drug-specific,drug_specific,no
+Occlusive Dressings,Dermatological,patient_population,no
+Midodrine Hypersensitivity,Drug-specific,drug_specific,no
+Severe Organic Heart Disease or Congestive Heart Failure,Cardiovascular,patient_population,no
+Acute Nephritis,Renal,patient_population,no
+Severe Renal Insufficiency,Renal,patient_population,no
+Prostatic Hypertrophy with Residual Urine,Urologic,patient_population,no
+Misoprostol Hypersensitivity,Drug-specific,drug_specific,no
+Pregnancy Not Excluded or Planned,Reproductive,patient_population,no
+Nefopam Hypersensitivity,Drug-specific,drug_specific,no
+History of Convulsive Disorders,Neurological,patient_population,no
+Monoamine Oxidase Inhibitor Use,Drug-specific,drug_specific,no
+Ciclesonide Hypersensitivity,Drug-specific,drug_specific,no
+Dicloxacillin Hypersensitivity,Drug-specific,drug_specific,no
+Drotaverine Hypersensitivity,Drug-specific,drug_specific,no
+Cardiac Insufficiency (Low Output Syndrome),Cardiovascular,patient_population,no
+Interferon Alfa-2a Hypersensitivity,Drug-specific,drug_specific,no
+Severe Pre-existing Cardiac Disease or History of Cardiac Illness,Cardiovascular,patient_population,no
+Severe Myeloid Dysfunction,Haematological,patient_population,no
+Uncontrolled Seizure Disorders or Compromised CNS Function,Neurological,patient_population,no
+Chronic Hepatitis with Advanced Decompensated Hepatic Disease or Cirrhosis,Hepatic,patient_population,no
+Recent Immunosuppressive Treatment for Chronic Hepatitis,Immunological,patient_population,no
+Intestinal Atony in Premature Infants,Gastrointestinal,patient_population,no
+Intestinal Dysmotility (Cystic Fibrosis or Hirschsprung Disease),Gastrointestinal,patient_population,no
+Lactoferrin Hypersensitivity,Drug-specific,drug_specific,no
+Milk Protein Hypersensitivity,Immunological,patient_population,no
+Haemosiderosis or Haemochromatosis,Haematological,patient_population,no
+Anaemia Not Due to Iron Deficiency,Haematological,patient_population,no
+Pancreatitis or Hepatic Cirrhosis due to Haemochromatosis,Hepatic,patient_population,no
+Benzoic Acid Hypersensitivity,Drug-specific,drug_specific,no
+Turmeric Hypersensitivity,Drug-specific,drug_specific,no
+Fennel Hypersensitivity,Drug-specific,drug_specific,no
+Anethole Hypersensitivity,Drug-specific,drug_specific,no
+Caraway Hypersensitivity,Drug-specific,drug_specific,no
+Birch Pollen Allergy,Immunological,patient_population,no
+Cinnamon Hypersensitivity,Drug-specific,drug_specific,no
+Cimicifuga Racemosa Hypersensitivity,Drug-specific,drug_specific,no
+Boswellia Hypersensitivity,Drug-specific,drug_specific,no
+Pre-existing Gastritis,Gastrointestinal,patient_population,no
+Aloe Vera Hypersensitivity,Drug-specific,drug_specific,no
+Cranberry Hypersensitivity,Drug-specific,drug_specific,no
+Grape Seed Hypersensitivity,Drug-specific,drug_specific,no
+Evening Primrose Oil Hypersensitivity,Drug-specific,drug_specific,no
+Oliguria or Anuria,Renal,patient_population,no
+Intestinal Atony,Gastrointestinal,patient_population,no
+Lincomycin Hypersensitivity,Drug-specific,drug_specific,no
+Clindamycin Hypersensitivity,Drug-specific,drug_specific,no
+Beclomethasone Hypersensitivity,Drug-specific,drug_specific,no
+Tibolone Hypersensitivity,Drug-specific,drug_specific,no
+Venous Thromboembolism,Cardiovascular,patient_population,no
+Thrombophilic Disorder,Haematological,patient_population,no
+Arterial Thromboembolic Disease,Cardiovascular,patient_population,no
+Acute Liver Disease,Hepatic,patient_population,no
+Undiagnosed Genital Bleeding,Reproductive,patient_population,no
+Untreated Endometrial Hyperplasia,Reproductive,patient_population,no
+Estrogen-Dependent Malignant Tumours,Neoplastic,patient_population,no
+Ethambutol Hypersensitivity,Drug-specific,drug_specific,no
+Optic Neuritis or Poor Vision,Ophthalmic,patient_population,no
+Benzyl Benzoate Hypersensitivity,Drug-specific,drug_specific,no
+Lamivudine Hypersensitivity,Drug-specific,drug_specific,no
+Buflomedil Hypersensitivity,Drug-specific,drug_specific,no
+Haemodialysis,Renal,patient_population,no
+Stavudine Hypersensitivity,Drug-specific,drug_specific,no
+Tenofovir Hypersensitivity,Drug-specific,drug_specific,no
+Mesterolone Hypersensitivity,Drug-specific,drug_specific,no
+Carcinoma of the Prostate,Neoplastic,patient_population,no
+Liver Tumours,Hepatic,patient_population,no
+Fenoterol Hypersensitivity,Drug-specific,drug_specific,no
+Beta2-Sympathomimetic Hypersensitivity,Drug-specific,drug_specific,no
+Myocarditis,Cardiovascular,patient_population,no
+Mitral Valve Disease,Cardiovascular,patient_population,no
+Inferior Vena Cava Compression Syndrome,Cardiovascular,patient_population,no
+Fetal Developmental Defect,Reproductive,patient_population,no
+Severe Vaginal Bleeding,Reproductive,patient_population,no
+Amniotic Infection,Infectious,patient_population,no
+Pulmonary Hypertension,Respiratory,patient_population,no
+Ciclopirox Hypersensitivity,Drug-specific,drug_specific,no
+Methyl Nicotinate Hypersensitivity,Drug-specific,drug_specific,no
+Oxeladin Hypersensitivity,Drug-specific,drug_specific,no
+Potassium Iodide Hypersensitivity,Drug-specific,drug_specific,no
+Hypocomplementaemic Urticarial Vasculitis,Allergic,patient_population,no
+Oxiconazole Hypersensitivity,Drug-specific,drug_specific,no
+Resorcinol Hypersensitivity,Drug-specific,drug_specific,no
+Damaged or Inflamed Skin,Dermatological,patient_population,no
+Potassium Sodium Hydrogen Citrate Hypersensitivity,Drug-specific,drug_specific,no
+Cloperastine Hypersensitivity,Drug-specific,drug_specific,no
+Antihistamine Hypersensitivity,Drug-specific,drug_specific,no
+Infected Dermatosis,Dermatological,patient_population,no
+Guava Hypersensitivity,Drug-specific,drug_specific,no
+Tilia Hypersensitivity,Drug-specific,drug_specific,no
+Interferon Alfa Hypersensitivity,Drug-specific,drug_specific,no
+Severe Cardiac Disease,Cardiovascular,patient_population,no
+Decompensated Liver Cirrhosis,Hepatic,patient_population,no
+Recombinant Hirudin Hypersensitivity,Drug-specific,drug_specific,no
+Active Bleeding or Bleeding Tendency,Haematological,patient_population,no
+Severe Uncontrolled Hypertension,Cardiovascular,patient_population,no
+Bacterial Endocarditis,Infectious,patient_population,no
+Haemorrhagic Diathesis,Haematological,patient_population,no
+Recent Cerebrovascular Accident or Intracerebral Surgery,Neurological,patient_population,no
+Recent Puncture of Large Vessels or Organ Biopsy,Haematological,patient_population,no
+Vascular or Organ Anomaly,Cardiovascular,patient_population,no
+Pyridostigmin Hypersensitivity,Drug-specific,drug_specific,no
+Bromide Hypersensitivity,Drug-specific,drug_specific,no
+Mechanical Gastrointestinal or Urinary Obstruction,Gastrointestinal,patient_population,no
+Diflucortolone Hypersensitivity,Drug-specific,drug_specific,no
+Undiagnosed Perianal or Genital Pruritus,Dermatological,patient_population,no
+Napkin Eruptions,Dermatological,patient_population,no
+Viral Skin Infections,Dermatological,patient_population,no
+Primary Bacterial or Fungal Skin Infections,Dermatological,patient_population,no
+Secondary Skin Infection without Anti-infective Therapy,Dermatological,patient_population,no
+Post-Vaccination Skin Reactions,Dermatological,patient_population,no
+Dimetindene Hypersensitivity,Drug-specific,drug_specific,no
+Neonates under 1 month,Age group,patient_population,no
+Hepatitis A Vaccine Hypersensitivity,Drug-specific,drug_specific,no
+Neomycin Hypersensitivity,Drug-specific,drug_specific,no
+Formaldehyde Hypersensitivity,Drug-specific,drug_specific,no
+Tetanus Vaccine Hypersensitivity,Drug-specific,drug_specific,no
+Arnica Hypersensitivity,Drug-specific,drug_specific,no
+Artemisia Hypersensitivity,Drug-specific,drug_specific,no
+Colocynth Hypersensitivity,Drug-specific,drug_specific,no
+Echinacea Hypersensitivity,Drug-specific,drug_specific,no
+Ginseng Hypersensitivity,Drug-specific,drug_specific,no
+Horse Chestnut Hypersensitivity,Drug-specific,drug_specific,no
+Maca Hypersensitivity,Drug-specific,drug_specific,no
+Marshmallow Hypersensitivity,Drug-specific,drug_specific,no
+Moringa Hypersensitivity,Drug-specific,drug_specific,no
+Olive Hypersensitivity,Drug-specific,drug_specific,no
+Pomegranate Hypersensitivity,Drug-specific,drug_specific,no
+Saw Palmetto Hypersensitivity,Drug-specific,drug_specific,no
+Collagen Disease,Immunological,patient_population,no
+Immunodeficiency,Immunological,patient_population,no
+Progressive Systemic Disorder,Immunological,patient_population,no
+Hormone-Sensitive Conditions,Reproductive,patient_population,no
+Gallstones or Biliary Disorders,Gastrointestinal,patient_population,no
+Ashwagandha Hypersensitivity,Drug-specific,drug_specific,no
+Bearberry Hypersensitivity,Drug-specific,drug_specific,no
+Black Seed Hypersensitivity,Drug-specific,drug_specific,no
+Children under 18 years,Age group,patient_population,no
+Fenugreek Hypersensitivity,Drug-specific,drug_specific,no
+Asteraceae Hypersensitivity,Drug-specific,drug_specific,no
+Valerian Hypersensitivity,Drug-specific,drug_specific,no
+Psyllium Hypersensitivity,Drug-specific,drug_specific,no
+Hawthorn Hypersensitivity,Drug-specific,drug_specific,no
+Elderberry Hypersensitivity,Drug-specific,drug_specific,no
+Garlic Hypersensitivity,Drug-specific,drug_specific,no
+Feverfew Hypersensitivity,Drug-specific,drug_specific,no
+Salicylate or NSAID Intolerance,Allergic,patient_population,no
+Devil's Claw Hypersensitivity,Drug-specific,drug_specific,no
+Cholecystitis,Gastrointestinal,patient_population,no
+Bacopa Hypersensitivity,Drug-specific,drug_specific,no
+Fish Oil Hypersensitivity,Drug-specific,drug_specific,no
+Recent Myocardial Infarction or Stroke,Cardiovascular,patient_population,no
+Meningococcal Vaccine Hypersensitivity,Drug-specific,drug_specific,no
+Life-Threatening Reaction to a Previous Vaccine,Allergic,patient_population,no
+Pertussis Vaccine Hypersensitivity,Drug-specific,drug_specific,no
+Encephalopathy after Pertussis Vaccination,Neurological,patient_population,no
+Sulphacetamide Hypersensitivity,Drug-specific,drug_specific,no
+Vitamin K Deficiency,Haematological,patient_population,no
+Peanut or Soya Allergy,Allergic,patient_population,no
+Pyrazinamide Hypersensitivity,Drug-specific,drug_specific,no
+Dicyclomine Hypersensitivity,Drug-specific,drug_specific,no
+Pantothenic Acid Hypersensitivity,Drug-specific,drug_specific,no
+Children under 2 months,Age group,patient_population,no
+Eardrum Perforation,Ear,drug_specific,no
+Hypervitaminosis A,Metabolic,drug_specific,no
+Hyperacidity / Excessive Gastric Secretion,Gastrointestinal,drug_specific,no
+Addison's Disease,Endocrine,drug_specific,no
+Hypophosphataemia,Metabolic,drug_specific,no
+Long QT Syndrome,Cardiovascular,drug_specific,no
+Severe Hypotension,Cardiovascular,drug_specific,no
+Intraocular Inflammation,Ophthalmic,drug_specific,no
+Pre-existing Ischaemic Heart Disease,Cardiovascular,patient_population,no
+Cerebral Tumour with Intracranial Hypertension,Neurological,label_specific,no
+Severe Hyperlipidaemia,Metabolic,patient_population,no
+Heart disease,Cardiovascular,patient_population,no
+Asthma,Respiratory,patient_population,no
+Peptic ulcer,Gastrointestinal,patient_population,no
+Glaucoma,Ophthalmic,patient_population,no
+Alizapride Hypersensitivity,Immunological,drug_specific,no
+Activated Dimeticone Hypersensitivity,Immunological,drug_specific,no
+Cardiovascular collapse,Cardiovascular,patient_population,no
+Alpha Ketoanalogue of Amino Acids Hypersensitivity,Immunological,drug_specific,no
+Amidotrizoic Acid Hypersensitivity,Drug-specific,drug_specific,no
+Aminoacridine Hypersensitivity,Drug-specific,drug_specific,no
+Chymotrypsin Hypersensitivity,Drug-specific,drug_specific,no
+Acute Intermittent Hepatic Porphyria,Drug-specific,patient_population,no
+Analgesic Asthma Syndrome or NSAID Intolerance,Drug-specific,patient_population,no
+Glucose-6-Phosphate Dehydrogenase Deficiency,Drug-specific,patient_population,no
+History of Agranulocytosis Induced by Metamizole or Pyrazolones,Drug-specific,patient_population,no
+Hypersensitivity to Pyrazolones or Pyrazolidines,Drug-specific,patient_population,no
+Impaired Bone Marrow Function or Haematopoietic Disorder,Drug-specific,patient_population,no
+Acute Pulmonary Insufficiency,Drug-specific,patient_population,no
+Coma,Drug-specific,patient_population,no
+Hypersensitivity to Ergotamine,Drug-specific,patient_population,no
+Peripheral Arterial Disease,Drug-specific,patient_population,no
+Respiratory Depression,Drug-specific,patient_population,no
+Sepsis,Drug-specific,patient_population,no
+Sleep Apnoea,Drug-specific,patient_population,no
+Sugar intolerance,Metabolic,patient_population,no
+Acute Surgical Abdomen,Gastrointestinal,patient_population,no
+Abnormal Constrictions of the Gastrointestinal Tract,Gastrointestinal,patient_population,no
+Atonic Bowel,Gastrointestinal,patient_population,no
+Inflammatory Bowel Disease,Gastrointestinal,patient_population,no
+Abdominal Pain of Unknown Origin,Gastrointestinal,patient_population,no
+Acute liver failure or decompensated cirrhosis,Hepatobiliary,patient_population,yes
+Halfa Bar Extract Hypersensitivity,Immunological,drug_specific,no
+Hirudin Hypersensitivity,Immunological,drug_specific,no

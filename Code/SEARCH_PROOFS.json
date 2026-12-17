@@ -1,0 +1,354 @@
+[
+ {
+  "query": "nodes total",
+  "cypher": "MATCH (n) RETURN count(n) AS n",
+  "exit": 0,
+  "result": [
+   "n",
+   "44460"
+  ],
+  "error": "Picked up JAVA_TOOL_OPTIONS: -Dfile.encoding=UTF-8"
+ },
+ {
+  "query": "product nodes",
+  "cypher": "MATCH (p:Product) RETURN count(p) AS n",
+  "exit": 0,
+  "result": [
+   "n",
+   "25061"
+  ],
+  "error": "Picked up JAVA_TOOL_OPTIONS: -Dfile.encoding=UTF-8"
+ },
+ {
+  "query": "products from the delivered file",
+  "cypher": "MATCH (p:Product) WHERE p.from_delivered_file RETURN count(p) AS n",
+  "exit": 0,
+  "result": [
+   "n",
+   "25061"
+  ],
+  "error": "Picked up JAVA_TOOL_OPTIONS: -Dfile.encoding=UTF-8"
+ },
+ {
+  "query": "products carrying the R435 property name_en",
+  "cypher": "MATCH (p:Product) WHERE p.name_en IS NOT NULL RETURN count(p) AS n",
+  "exit": 0,
+  "result": [
+   "n",
+   "15116"
+  ],
+  "error": "Picked up JAVA_TOOL_OPTIONS: -Dfile.encoding=UTF-8"
+ },
+ {
+  "query": "products carrying product_name_en",
+  "cypher": "MATCH (p:Product) WHERE p.product_name_en IS NOT NULL RETURN count(p) AS n",
+  "exit": 0,
+  "result": [
+   "n",
+   "25061"
+  ],
+  "error": "Picked up JAVA_TOOL_OPTIONS: -Dfile.encoding=UTF-8"
+ },
+ {
+  "query": "products by is_medicine",
+  "cypher": "MATCH (p:Product) RETURN p.is_medicine AS is_medicine, count(p) AS n ORDER BY n DESC",
+  "exit": 0,
+  "result": [
+   "is_medicine, n",
+   "\"yes\", 15101",
+   "\"no\", 9924",
+   "\"unclear\", 36"
+  ],
+  "error": "Picked up JAVA_TOOL_OPTIONS: -Dfile.encoding=UTF-8"
+ },
+ {
+  "query": "products carrying recorded_interactions",
+  "cypher": "MATCH (p:Product) WHERE p.recorded_interactions > 0 RETURN count(p) AS products, sum(p.recorded_interactions) AS pairs",
+  "exit": 0,
+  "result": [
+   "products, pairs",
+   "17287, 436283"
+  ],
+  "error": "Picked up JAVA_TOOL_OPTIONS: -Dfile.encoding=UTF-8"
+ },
+ {
+  "query": "non-medicine products with ingredient edges",
+  "cypher": "MATCH (p:Product) WHERE p.is_medicine <> 'yes' WITH p MATCH (p)-[c:CONTAINS]->() RETURN count(DISTINCT p) AS products, count(c) AS edges",
+  "exit": 0,
+  "result": [
+   "products, edges",
+   "6840, 29031"
+  ],
+  "error": "Picked up JAVA_TOOL_OPTIONS: -Dfile.encoding=UTF-8"
+ },
+ {
+  "query": "products with ingredient edges but no R435 name_en",
+  "cypher": "MATCH (p:Product)-[:CONTAINS]->() WHERE p.name_en IS NULL RETURN count(DISTINCT p) AS n",
+  "exit": 0,
+  "result": [
+   "n",
+   "6825"
+  ],
+  "error": "Picked up JAVA_TOOL_OPTIONS: -Dfile.encoding=UTF-8"
+ },
+ {
+  "query": "fulltext index only: bare fragment paracet, no wildcard (Lucene is term-based, so 0 here)",
+  "cypher": "CALL db.index.fulltext.queryNodes('product_search','paracet') YIELD node RETURN count(node) AS n",
+  "exit": 0,
+  "result": [
+   "n",
+   "0"
+  ],
+  "error": "Picked up JAVA_TOOL_OPTIONS: -Dfile.encoding=UTF-8"
+ },
+ {
+  "query": "fulltext: prefix paracet*",
+  "cypher": "CALL db.index.fulltext.queryNodes('product_search','paracet*') YIELD node RETURN count(node) AS n",
+  "exit": 0,
+  "result": [
+   "n",
+   "292"
+  ],
+  "error": "Picked up JAVA_TOOL_OPTIONS: -Dfile.encoding=UTF-8"
+ },
+ {
+  "query": "fulltext: prefix para*",
+  "cypher": "CALL db.index.fulltext.queryNodes('product_search','para*') YIELD node RETURN count(node) AS n",
+  "exit": 0,
+  "result": [
+   "n",
+   "504"
+  ],
+  "error": "Picked up JAVA_TOOL_OPTIONS: -Dfile.encoding=UTF-8"
+ },
+ {
+  "query": "fulltext: Arabic partial ون تو",
+  "cypher": "CALL db.index.fulltext.queryNodes('product_search','\\u0648\\u0646\\u0020\\u062a\\u0648') YIELD node RETURN count(node) AS n",
+  "exit": 0,
+  "result": [
+   "n",
+   "25"
+  ],
+  "error": "Picked up JAVA_TOOL_OPTIONS: -Dfile.encoding=UTF-8"
+ },
+ {
+  "query": "fulltext: Arabic prefix باراسيتامول*",
+  "cypher": "CALL db.index.fulltext.queryNodes('product_search','\\u0628\\u0627\\u0631\\u0627\\u0633\\u064a\\u062a\\u0627\\u0645\\u0648\\u0644*') YIELD node RETURN count(node) AS n",
+  "exit": 0,
+  "result": [
+   "n",
+   "11"
+  ],
+  "error": "Picked up JAVA_TOOL_OPTIONS: -Dfile.encoding=UTF-8"
+ },
+ {
+  "query": "Arabic: product_name_ar contains ون تو ثري",
+  "cypher": "MATCH (p:Product) WHERE p.product_name_ar CONTAINS '\\u0648\\u0646\\u0020\\u062a\\u0648\\u0020\\u062b\\u0631\\u064a' RETURN count(p) AS n",
+  "exit": 0,
+  "result": [
+   "n",
+   "2"
+  ],
+  "error": "Picked up JAVA_TOOL_OPTIONS: -Dfile.encoding=UTF-8"
+ },
+ {
+  "query": "Arabic normalised: ar_norm contains اباساجلار (plain alef)",
+  "cypher": "MATCH (p:Product) WHERE p.ar_norm CONTAINS '\\u0627\\u0628\\u0627\\u0633\\u0627\\u062c\\u0644\\u0627\\u0631' RETURN count(p) AS n",
+  "exit": 0,
+  "result": [
+   "n",
+   "2"
+  ],
+  "error": "Picked up JAVA_TOOL_OPTIONS: -Dfile.encoding=UTF-8"
+ },
+ {
+  "query": "Arabic unnormalised: product_name_ar contains the same plain-alef query",
+  "cypher": "MATCH (p:Product) WHERE p.product_name_ar CONTAINS '\\u0627\\u0628\\u0627\\u0633\\u0627\\u062c\\u0644\\u0627\\u0631' RETURN count(p) AS n",
+  "exit": 0,
+  "result": [
+   "n",
+   "0"
+  ],
+  "error": "Picked up JAVA_TOOL_OPTIONS: -Dfile.encoding=UTF-8"
+ },
+ {
+  "query": "Arabic article: ar_norm contains الباراسيتامول (typed with al)",
+  "cypher": "MATCH (p:Product) WHERE p.ar_norm CONTAINS '\\u0627\\u0644\\u0628\\u0627\\u0631\\u0627\\u0633\\u064a\\u062a\\u0627\\u0645\\u0648\\u0644' RETURN count(p) AS n",
+  "exit": 0,
+  "result": [
+   "n",
+   "0"
+  ],
+  "error": "Picked up JAVA_TOOL_OPTIONS: -Dfile.encoding=UTF-8"
+ },
+ {
+  "query": "Arabic article: ar_norm_noal contains باراسيتامول (typed without al)",
+  "cypher": "MATCH (p:Product) WHERE p.ar_norm_noal CONTAINS '\\u0628\\u0627\\u0631\\u0627\\u0633\\u064a\\u062a\\u0627\\u0645\\u0648\\u0644' RETURN count(p) AS n",
+  "exit": 0,
+  "result": [
+   "n",
+   "11"
+  ],
+  "error": "Picked up JAVA_TOOL_OPTIONS: -Dfile.encoding=UTF-8"
+ },
+ {
+  "query": "Arabic article: query typed with al, al dropped, matched on ar_norm_noal",
+  "cypher": "WITH '\\u0627\\u0644\\u0628\\u0627\\u0631\\u0627\\u0633\\u064a\\u062a\\u0627\\u0645\\u0648\\u0644' AS q WITH CASE WHEN q STARTS WITH '\\u0627\\u0644' THEN substring(q,2) ELSE q END AS qn MATCH (p:Product) WHERE p.ar_norm_noal CONTAINS qn RETURN count(p) AS n",
+  "exit": 0,
+  "result": [
+   "n",
+   "11"
+  ],
+  "error": "Picked up JAVA_TOOL_OPTIONS: -Dfile.encoding=UTF-8"
+ },
+ {
+  "query": "ingredient to brands: paracetamol by active_ingredients text",
+  "cypher": "MATCH (p:Product) WHERE toLower(p.active_ingredients) CONTAINS 'paracetamol' RETURN count(p) AS products, count(DISTINCT p.product_name_en) AS brands",
+  "exit": 0,
+  "result": [
+   "products, brands",
+   "292, 292"
+  ],
+  "error": "Picked up JAVA_TOOL_OPTIONS: -Dfile.encoding=UTF-8"
+ },
+ {
+  "query": "ingredient to brands: paracetamol by CONTAINS edge",
+  "cypher": "MATCH (p:Product)-[:CONTAINS]->(i:ActiveIngredient) WHERE toLower(i.name) = 'paracetamol' RETURN count(DISTINCT p) AS products, count(DISTINCT p.product_name_en) AS brands",
+  "exit": 0,
+  "result": [
+   "products, brands",
+   "292, 292"
+  ],
+  "error": "Picked up JAVA_TOOL_OPTIONS: -Dfile.encoding=UTF-8"
+ },
+ {
+  "query": "ingredient to brands: pseudoephedrine by active_ingredients text",
+  "cypher": "MATCH (p:Product) WHERE toLower(p.active_ingredients) CONTAINS 'pseudoephedrine' RETURN count(p) AS products, count(DISTINCT p.product_name_en) AS brands",
+  "exit": 0,
+  "result": [
+   "products, brands",
+   "108, 108"
+  ],
+  "error": "Picked up JAVA_TOOL_OPTIONS: -Dfile.encoding=UTF-8"
+ },
+ {
+  "query": "ingredient to brands: pseudoephedrine by CONTAINS edge",
+  "cypher": "MATCH (p:Product)-[:CONTAINS]->(i:ActiveIngredient) WHERE toLower(i.name) = 'pseudoephedrine' RETURN count(DISTINCT p) AS products, count(DISTINCT p.product_name_en) AS brands",
+  "exit": 0,
+  "result": [
+   "products, brands",
+   "107, 107"
+  ],
+  "error": "Picked up JAVA_TOOL_OPTIONS: -Dfile.encoding=UTF-8"
+ },
+ {
+  "query": "V18 unmapped source id on a condition edge",
+  "cypher": "MATCH ()-[x:CONTRAINDICATED_IN|CAUTION_IN]->() UNWIND x.source_ids AS sid OPTIONAL MATCH (s:Source {id: sid}) WITH sid, s WHERE s IS NULL RETURN count(DISTINCT sid) AS n",
+  "exit": 0,
+  "result": [
+   "n",
+   "0"
+  ],
+  "error": "Picked up JAVA_TOOL_OPTIONS: -Dfile.encoding=UTF-8"
+ },
+ {
+  "query": "CONTRAINDICATED_IN edges with more than one source id",
+  "cypher": "MATCH ()-[x:CONTRAINDICATED_IN]->() WHERE size(x.source_ids) > 1 RETURN count(x) AS n",
+  "exit": 0,
+  "result": [
+   "n",
+   "203"
+  ],
+  "error": "Picked up JAVA_TOOL_OPTIONS: -Dfile.encoding=UTF-8"
+ },
+ {
+  "query": "CAUTION_IN edges with more than one source id",
+  "cypher": "MATCH ()-[x:CAUTION_IN]->() WHERE size(x.source_ids) > 1 RETURN count(x) AS n",
+  "exit": 0,
+  "result": [
+   "n",
+   "404"
+  ],
+  "error": "Picked up JAVA_TOOL_OPTIONS: -Dfile.encoding=UTF-8"
+ },
+ {
+  "query": "edges whose source_ids is one unsplit string",
+  "cypher": "MATCH ()-[x:CONTRAINDICATED_IN|CAUTION_IN]->() WHERE any(v IN x.source_ids WHERE v CONTAINS ';') RETURN count(x) AS n",
+  "exit": 0,
+  "result": [
+   "n",
+   "0"
+  ],
+  "error": "Picked up JAVA_TOOL_OPTIONS: -Dfile.encoding=UTF-8"
+ },
+ {
+  "query": "search 07, bare fragment paracet (no wildcard)",
+  "cypher": "// 07 - search a bare fragment, no wildcard, English or Arabic.\n//\n// Why this exists: the full-text index (product_search) is Lucene term-based, so `paracet` matches nothing and only\n// `paracet*` does. A reader should not have to know that. At 25,061 products a CONTAINS scan over the three normalised\n// text fields is instant, so this query does the fragment match directly and does not depend on the index at all.\n//\n// Run in cypher-shell:\n//   :param q => 'paracet'\n//   :source queries/07_search_bare_fragment.cypher\n// or one shot:\n//   cypher-shell -a bolt://localhost:7687 -u neo4j -p <password> --param \"q => 'paracet'\" -f queries/07_search_bare_fragment.cypher\n//\n// The fragment is folded the same way ar_norm is folded, so a query typed with alef variants, teh marbuta or the\n// leading article still matches the stored normalised name.\n\nWITH toLower(trim('paracet')) AS raw\nWITH replace(replace(replace(replace(replace(replace(replace(replace(replace(replace(replace(raw,\n       'أ','ا'),'إ','ا'),'آ','ا'),'ى','ي'),'ة','ه'),'ـ',''),'ً',''),'ٌ',''),'ٍ',''),'َ',''),'ُ','') AS q0\nWITH replace(replace(q0, 'ِ',''), 'ّ','') AS q\nWITH q, CASE WHEN q STARTS WITH 'ال' THEN substring(q, 2) ELSE q END AS qn\nMATCH (p:Product)\nWHERE toLower(p.product_name_en) CONTAINS q\n   OR toLower(p.product_name_ar) CONTAINS q\n   OR p.ar_norm CONTAINS q\n   OR p.ar_norm_noal CONTAINS qn\n   OR toLower(p.active_ingredients) CONTAINS q\nRETURN count(p) AS products, count(DISTINCT p.product_name_en) AS brand_names;",
+  "exit": 0,
+  "result": [
+   "products, brand_names",
+   "292, 292"
+  ],
+  "error": "Picked up JAVA_TOOL_OPTIONS: -Dfile.encoding=UTF-8"
+ },
+ {
+  "query": "search 07, bare fragment باراسيتامول (no wildcard)",
+  "cypher": "// 07 - search a bare fragment, no wildcard, English or Arabic.\n//\n// Why this exists: the full-text index (product_search) is Lucene term-based, so `paracet` matches nothing and only\n// `paracet*` does. A reader should not have to know that. At 25,061 products a CONTAINS scan over the three normalised\n// text fields is instant, so this query does the fragment match directly and does not depend on the index at all.\n//\n// Run in cypher-shell:\n//   :param q => 'paracet'\n//   :source queries/07_search_bare_fragment.cypher\n// or one shot:\n//   cypher-shell -a bolt://localhost:7687 -u neo4j -p <password> --param \"q => 'paracet'\" -f queries/07_search_bare_fragment.cypher\n//\n// The fragment is folded the same way ar_norm is folded, so a query typed with alef variants, teh marbuta or the\n// leading article still matches the stored normalised name.\n\nWITH toLower(trim('باراسيتامول')) AS raw\nWITH replace(replace(replace(replace(replace(replace(replace(replace(replace(replace(replace(raw,\n       'أ','ا'),'إ','ا'),'آ','ا'),'ى','ي'),'ة','ه'),'ـ',''),'ً',''),'ٌ',''),'ٍ',''),'َ',''),'ُ','') AS q0\nWITH replace(replace(q0, 'ِ',''), 'ّ','') AS q\nWITH q, CASE WHEN q STARTS WITH 'ال' THEN substring(q, 2) ELSE q END AS qn\nMATCH (p:Product)\nWHERE toLower(p.product_name_en) CONTAINS q\n   OR toLower(p.product_name_ar) CONTAINS q\n   OR p.ar_norm CONTAINS q\n   OR p.ar_norm_noal CONTAINS qn\n   OR toLower(p.active_ingredients) CONTAINS q\nRETURN count(p) AS products, count(DISTINCT p.product_name_en) AS brand_names;",
+  "exit": 0,
+  "result": [
+   "products, brand_names",
+   "11, 11"
+  ],
+  "error": "Picked up JAVA_TOOL_OPTIONS: -Dfile.encoding=UTF-8"
+ },
+ {
+  "query": "search 07, bare fragment الباراسيتامول (no wildcard)",
+  "cypher": "// 07 - search a bare fragment, no wildcard, English or Arabic.\n//\n// Why this exists: the full-text index (product_search) is Lucene term-based, so `paracet` matches nothing and only\n// `paracet*` does. A reader should not have to know that. At 25,061 products a CONTAINS scan over the three normalised\n// text fields is instant, so this query does the fragment match directly and does not depend on the index at all.\n//\n// Run in cypher-shell:\n//   :param q => 'paracet'\n//   :source queries/07_search_bare_fragment.cypher\n// or one shot:\n//   cypher-shell -a bolt://localhost:7687 -u neo4j -p <password> --param \"q => 'paracet'\" -f queries/07_search_bare_fragment.cypher\n//\n// The fragment is folded the same way ar_norm is folded, so a query typed with alef variants, teh marbuta or the\n// leading article still matches the stored normalised name.\n\nWITH toLower(trim('الباراسيتامول')) AS raw\nWITH replace(replace(replace(replace(replace(replace(replace(replace(replace(replace(replace(raw,\n       'أ','ا'),'إ','ا'),'آ','ا'),'ى','ي'),'ة','ه'),'ـ',''),'ً',''),'ٌ',''),'ٍ',''),'َ',''),'ُ','') AS q0\nWITH replace(replace(q0, 'ِ',''), 'ّ','') AS q\nWITH q, CASE WHEN q STARTS WITH 'ال' THEN substring(q, 2) ELSE q END AS qn\nMATCH (p:Product)\nWHERE toLower(p.product_name_en) CONTAINS q\n   OR toLower(p.product_name_ar) CONTAINS q\n   OR p.ar_norm CONTAINS q\n   OR p.ar_norm_noal CONTAINS qn\n   OR toLower(p.active_ingredients) CONTAINS q\nRETURN count(p) AS products, count(DISTINCT p.product_name_en) AS brand_names;",
+  "exit": 0,
+  "result": [
+   "products, brand_names",
+   "11, 11"
+  ],
+  "error": "Picked up JAVA_TOOL_OPTIONS: -Dfile.encoding=UTF-8"
+ },
+ {
+  "query": "search 07, bare fragment ون تو (no wildcard)",
+  "cypher": "// 07 - search a bare fragment, no wildcard, English or Arabic.\n//\n// Why this exists: the full-text index (product_search) is Lucene term-based, so `paracet` matches nothing and only\n// `paracet*` does. A reader should not have to know that. At 25,061 products a CONTAINS scan over the three normalised\n// text fields is instant, so this query does the fragment match directly and does not depend on the index at all.\n//\n// Run in cypher-shell:\n//   :param q => 'paracet'\n//   :source queries/07_search_bare_fragment.cypher\n// or one shot:\n//   cypher-shell -a bolt://localhost:7687 -u neo4j -p <password> --param \"q => 'paracet'\" -f queries/07_search_bare_fragment.cypher\n//\n// The fragment is folded the same way ar_norm is folded, so a query typed with alef variants, teh marbuta or the\n// leading article still matches the stored normalised name.\n\nWITH toLower(trim('ون تو')) AS raw\nWITH replace(replace(replace(replace(replace(replace(replace(replace(replace(replace(replace(raw,\n       'أ','ا'),'إ','ا'),'آ','ا'),'ى','ي'),'ة','ه'),'ـ',''),'ً',''),'ٌ',''),'ٍ',''),'َ',''),'ُ','') AS q0\nWITH replace(replace(q0, 'ِ',''), 'ّ','') AS q\nWITH q, CASE WHEN q STARTS WITH 'ال' THEN substring(q, 2) ELSE q END AS qn\nMATCH (p:Product)\nWHERE toLower(p.product_name_en) CONTAINS q\n   OR toLower(p.product_name_ar) CONTAINS q\n   OR p.ar_norm CONTAINS q\n   OR p.ar_norm_noal CONTAINS qn\n   OR toLower(p.active_ingredients) CONTAINS q\nRETURN count(p) AS products, count(DISTINCT p.product_name_en) AS brand_names;",
+  "exit": 0,
+  "result": [
+   "products, brand_names",
+   "3, 3"
+  ],
+  "error": "Picked up JAVA_TOOL_OPTIONS: -Dfile.encoding=UTF-8"
+ },
+ {
+  "query": "search 07, bare fragment اباساجلار (no wildcard)",
+  "cypher": "// 07 - search a bare fragment, no wildcard, English or Arabic.\n//\n// Why this exists: the full-text index (product_search) is Lucene term-based, so `paracet` matches nothing and only\n// `paracet*` does. A reader should not have to know that. At 25,061 products a CONTAINS scan over the three normalised\n// text fields is instant, so this query does the fragment match directly and does not depend on the index at all.\n//\n// Run in cypher-shell:\n//   :param q => 'paracet'\n//   :source queries/07_search_bare_fragment.cypher\n// or one shot:\n//   cypher-shell -a bolt://localhost:7687 -u neo4j -p <password> --param \"q => 'paracet'\" -f queries/07_search_bare_fragment.cypher\n//\n// The fragment is folded the same way ar_norm is folded, so a query typed with alef variants, teh marbuta or the\n// leading article still matches the stored normalised name.\n\nWITH toLower(trim('اباساجلار')) AS raw\nWITH replace(replace(replace(replace(replace(replace(replace(replace(replace(replace(replace(raw,\n       'أ','ا'),'إ','ا'),'آ','ا'),'ى','ي'),'ة','ه'),'ـ',''),'ً',''),'ٌ',''),'ٍ',''),'َ',''),'ُ','') AS q0\nWITH replace(replace(q0, 'ِ',''), 'ّ','') AS q\nWITH q, CASE WHEN q STARTS WITH 'ال' THEN substring(q, 2) ELSE q END AS qn\nMATCH (p:Product)\nWHERE toLower(p.product_name_en) CONTAINS q\n   OR toLower(p.product_name_ar) CONTAINS q\n   OR p.ar_norm CONTAINS q\n   OR p.ar_norm_noal CONTAINS qn\n   OR toLower(p.active_ingredients) CONTAINS q\nRETURN count(p) AS products, count(DISTINCT p.product_name_en) AS brand_names;",
+  "exit": 0,
+  "result": [
+   "products, brand_names",
+   "2, 2"
+  ],
+  "error": "Picked up JAVA_TOOL_OPTIONS: -Dfile.encoding=UTF-8"
+ },
+ {
+  "query": "search 07, bare fragment augmentin (no wildcard)",
+  "cypher": "// 07 - search a bare fragment, no wildcard, English or Arabic.\n//\n// Why this exists: the full-text index (product_search) is Lucene term-based, so `paracet` matches nothing and only\n// `paracet*` does. A reader should not have to know that. At 25,061 products a CONTAINS scan over the three normalised\n// text fields is instant, so this query does the fragment match directly and does not depend on the index at all.\n//\n// Run in cypher-shell:\n//   :param q => 'paracet'\n//   :source queries/07_search_bare_fragment.cypher\n// or one shot:\n//   cypher-shell -a bolt://localhost:7687 -u neo4j -p <password> --param \"q => 'paracet'\" -f queries/07_search_bare_fragment.cypher\n//\n// The fragment is folded the same way ar_norm is folded, so a query typed with alef variants, teh marbuta or the\n// leading article still matches the stored normalised name.\n\nWITH toLower(trim('augmentin')) AS raw\nWITH replace(replace(replace(replace(replace(replace(replace(replace(replace(replace(replace(raw,\n       'أ','ا'),'إ','ا'),'آ','ا'),'ى','ي'),'ة','ه'),'ـ',''),'ً',''),'ٌ',''),'ٍ',''),'َ',''),'ُ','') AS q0\nWITH replace(replace(q0, 'ِ',''), 'ّ','') AS q\nWITH q, CASE WHEN q STARTS WITH 'ال' THEN substring(q, 2) ELSE q END AS qn\nMATCH (p:Product)\nWHERE toLower(p.product_name_en) CONTAINS q\n   OR toLower(p.product_name_ar) CONTAINS q\n   OR p.ar_norm CONTAINS q\n   OR p.ar_norm_noal CONTAINS qn\n   OR toLower(p.active_ingredients) CONTAINS q\nRETURN count(p) AS products, count(DISTINCT p.product_name_en) AS brand_names;",
+  "exit": 0,
+  "result": [
+   "products, brand_names",
+   "12, 12"
+  ],
+  "error": "Picked up JAVA_TOOL_OPTIONS: -Dfile.encoding=UTF-8"
+ },
+ {
+  "query": "search 07, bare fragment فيتامين (no wildcard)",
+  "cypher": "// 07 - search a bare fragment, no wildcard, English or Arabic.\n//\n// Why this exists: the full-text index (product_search) is Lucene term-based, so `paracet` matches nothing and only\n// `paracet*` does. A reader should not have to know that. At 25,061 products a CONTAINS scan over the three normalised\n// text fields is instant, so this query does the fragment match directly and does not depend on the index at all.\n//\n// Run in cypher-shell:\n//   :param q => 'paracet'\n//   :source queries/07_search_bare_fragment.cypher\n// or one shot:\n//   cypher-shell -a bolt://localhost:7687 -u neo4j -p <password> --param \"q => 'paracet'\" -f queries/07_search_bare_fragment.cypher\n//\n// The fragment is folded the same way ar_norm is folded, so a query typed with alef variants, teh marbuta or the\n// leading article still matches the stored normalised name.\n\nWITH toLower(trim('فيتامين')) AS raw\nWITH replace(replace(replace(replace(replace(replace(replace(replace(replace(replace(replace(raw,\n       'أ','ا'),'إ','ا'),'آ','ا'),'ى','ي'),'ة','ه'),'ـ',''),'ً',''),'ٌ',''),'ٍ',''),'َ',''),'ُ','') AS q0\nWITH replace(replace(q0, 'ِ',''), 'ّ','') AS q\nWITH q, CASE WHEN q STARTS WITH 'ال' THEN substring(q, 2) ELSE q END AS qn\nMATCH (p:Product)\nWHERE toLower(p.product_name_en) CONTAINS q\n   OR toLower(p.product_name_ar) CONTAINS q\n   OR p.ar_norm CONTAINS q\n   OR p.ar_norm_noal CONTAINS qn\n   OR toLower(p.active_ingredients) CONTAINS q\nRETURN count(p) AS products, count(DISTINCT p.product_name_en) AS brand_names;",
+  "exit": 0,
+  "result": [
+   "products, brand_names",
+   "176, 176"
+  ],
+  "error": "Picked up JAVA_TOOL_OPTIONS: -Dfile.encoding=UTF-8"
+ }
+]

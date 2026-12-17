@@ -1,0 +1,11 @@
+F11 search-safety tests (Bolt, read-only)
+
+PASS exact search returns only exact rows (25 rows, kinds ['exact'])
+PASS exact rows carry no look-alike warning
+PASS misspelling returns only spelling_variant rows (25 rows, kinds ['spelling_variant'])
+PASS every spelling_variant row carries the look-alike warning
+PASS Arabic ingredient query returns exactly one message row, not an empty list
+PASS Arabic lookup status says why there is no match ('no_arabic_ingredient_names_loaded')
+PASS Arabic message says nothing was transliterated and that this is not an absence
+
+7 checks, 0 failed

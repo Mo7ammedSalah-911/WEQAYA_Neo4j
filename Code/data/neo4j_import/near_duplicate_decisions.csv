@@ -1,0 +1,112 @@
+name_a,name_b,products_a,products_b,similarity,decision,reason,canonical_a,canonical_b
+grindelia herb extract,grindelia herba extract,2,2,0.978,merge,spelling/plural/synonym variant,grindelia herba extract,grindelia herba extract
+lactobacillus reuteri,lactobacillus reutri,12,3,0.976,merge,spelling/plural/synonym variant,lactobacillus reuteri,lactobacillus reuteri
+d-alpha tocopherol,dl-alpha tocopherol,4,2,0.973,needs_review,"natural vs synthetic vitamin E; same interaction profile, different potency",d-alpha tocopherol,dl-alpha tocopherol
+omega-3 fatty acid,omega-3 fatty acids,3,128,0.973,merge,spelling/plural/synonym variant,omega-3 fatty acids,omega-3 fatty acids
+echinacea purpurea,echinaceae purpurea,5,7,0.973,merge,spelling/plural/synonym variant,echinacea purpurea,echinacea purpurea
+meningococcal group c polysaccharide,meningococcal group y polysaccharide,5,2,0.972,do_not_merge,distinct substances/serotypes/strengths,meningococcal group c polysaccharide,meningococcal group y polysaccharide
+meningococcal group a polysaccharide,meningococcal group y polysaccharide,5,2,0.972,do_not_merge,distinct substances/serotypes/strengths,meningococcal group a polysaccharide,meningococcal group y polysaccharide
+meningococcal group a polysaccharide,meningococcal group c polysaccharide,5,5,0.972,do_not_merge,distinct substances/serotypes/strengths,meningococcal group a polysaccharide,meningococcal group c polysaccharide
+green coffee bean,green coffee beans,3,2,0.971,merge,spelling/plural/synonym variant,green coffee bean,green coffee bean
+raspberry ketone,raspberry ketones,4,3,0.97,merge,spelling/plural/synonym variant,raspberry ketone,raspberry ketone
+chamomil extract,chamomile extract,2,55,0.97,merge,spelling/plural/synonym variant,chamomile extract,chamomile extract
+tumeric extract,turmeric extract,2,10,0.968,merge,spelling/plural/synonym variant,turmeric extract,turmeric extract
+menthol crystal,menthol crystals,9,24,0.968,merge,spelling/plural/synonym variant,menthol crystals,menthol crystals
+methylcobalamin,methylcobalamine,53,7,0.968,merge,spelling/plural/synonym variant,methylcobalamin,methylcobalamin
+soy isoflavone,soy isoflavones,2,2,0.966,merge,spelling/plural/synonym variant,soy isoflavones,soy isoflavones
+cyanocobalamin,cyanocobalamine,766,5,0.966,merge,spelling/plural/synonym variant,cyanocobalamin,cyanocobalamin
+linoleic acid,linolenic acid,5,4,0.963,do_not_merge,distinct substances/serotypes/strengths,linoleic acid,linolenic acid
+licorice root,licorice roots,5,2,0.963,merge,spelling/plural/synonym variant,licorice root,licorice root
+chlorhexidine,chlorohexidine,186,4,0.963,merge,spelling/plural/synonym variant,chlorhexidine,chlorhexidine
+phenylepherine,phenylephrine,11,46,0.963,merge,spelling/plural/synonym variant,phenylephrine,phenylephrine
+multivitamin,multivitamins,5,15,0.96,merge,spelling/plural/synonym variant,multivitamins,multivitamins
+soy lecithin,soya lecithin,2,2,0.96,merge,spelling/plural/synonym variant,soy lecithin,soy lecithin
+dexapanthenol,dexpanthenol,7,8,0.96,merge,spelling/plural/synonym variant,dexpanthenol,dexpanthenol
+ginger root,ginger roots,3,2,0.957,merge,spelling/plural/synonym variant,ginger root,ginger root
+dl-threonine,l-threonine,2,11,0.957,needs_review,racemic vs L-form,dl-threonine,l-threonine
+ferrous glycine complex,ferrous-glycine complex,3,3,0.957,merge,spelling/plural/synonym variant,ferrous-glycine complex,ferrous-glycine complex
+glucosamin,glucosamine,3,144,0.952,merge,spelling/plural/synonym variant,glucosamine,glucosamine
+ashwaganda,ashwagandha,3,5,0.952,merge,spelling/plural/synonym variant,ashwagandha,ashwagandha
+phosphorous,phosphorus,4,36,0.952,merge,spelling/plural/synonym variant,phosphorus,phosphorus
+dimethicon,dimethicone,4,30,0.952,merge,spelling/plural/synonym variant,dimethicone,dimethicone
+peginterferon alfa-2a,peginterferon alfa-2b,2,4,0.952,do_not_merge,distinct substances/serotypes/strengths,peginterferon alfa-2a,peginterferon alfa-2b
+folic acid,follic acid,781,9,0.952,merge,spelling/plural/synonym variant,folic acid,folic acid
+hesperdin,hesperidin,4,16,0.947,merge,spelling/plural/synonym variant,hesperidin,hesperidin
+vaccine hepatitis a,vaccine hepatitis b,5,8,0.947,do_not_merge,distinct substances/serotypes/strengths,vaccine hepatitis a,vaccine hepatitis b
+quercetin,quercetine,9,2,0.947,merge,spelling/plural/synonym variant,quercetin,quercetin
+vitamin b,vitamin b8,22,6,0.947,do_not_merge,distinct substances/serotypes/strengths,vitamin b,vitamin b8
+probiotic,probiotics,13,16,0.947,merge,spelling/plural/synonym variant,probiotics,probiotics
+l-cysteine,l-cystine,14,2,0.947,do_not_merge,distinct substances/serotypes/strengths,l-cysteine,l-cystine
+tegobetain,tegobtain,2,2,0.947,needs_review,"cosmetic surfactant, identity unclear",tegobetain,tegobtain
+polydimethylsiloxane,polymethylsiloxane,2,2,0.947,needs_review,dimethyl vs methyl siloxane polymer; verify,polydimethylsiloxane,polymethylsiloxane
+omega-3 fatty acids,omega-6 fatty acids,128,11,0.947,do_not_merge,distinct substances/serotypes/strengths,omega-3 fatty acids,omega-6 fatty acids
+vitamin b,vitamin b7,22,24,0.947,do_not_merge,distinct substances/serotypes/strengths,vitamin b,vitamin b7
+n-acetyl cysteine,n-acetyl l-cysteine,31,15,0.944,merge,spelling/plural/synonym variant,acetylcysteine,acetylcysteine
+interferon alfa-2a,interferon alfa-2b,7,5,0.944,do_not_merge,distinct substances/serotypes/strengths,interferon alfa-2a,interferon alfa-2b
+bromalin,bromaline,2,4,0.941,needs_review,identity unclear (bromelain?),bromalin,bromaline
+fenchone,fenchonel,2,2,0.941,needs_review,fenchone vs fenchol; verify,fenchone,fenchonel
+alpha tocopherol,d-alpha tocopherol,2,4,0.941,needs_review,stereoisomer form,alpha tocopherol,d-alpha tocopherol
+alpha tocopherol,alpha-tocopherol,2,613,0.938,merge,spelling/plural/synonym variant,alpha-tocopherol,alpha-tocopherol
+avocado soya bean,avocado soybean,2,2,0.938,merge,spelling/plural/synonym variant,avocado soybean,avocado soybean
+tea trea extract,tea tree extract,2,5,0.938,merge,spelling/plural/synonym variant,tea tree extract,tea tree extract
+methyl sulfonyl methane,methyl sulphonyl methane,17,22,0.936,merge,spelling/plural/synonym variant,methyl sulfonyl methane,methyl sulfonyl methane
+omega fish oil,omega-3 fish oil,6,30,0.933,merge,spelling/plural/synonym variant,omega-3 fish oil,omega-3 fish oil
+phthalyl sulfathiazole,phthalyl sulphathiazole,2,3,0.933,merge,spelling/plural/synonym variant,phthalyl sulfathiazole,phthalyl sulfathiazole
+silicon,silicone,3,5,0.933,do_not_merge,distinct substances/serotypes/strengths,silicon,silicone
+thiamin,thiamine,6,425,0.933,merge,spelling/plural/synonym variant,thiamine,thiamine
+calcium acetate,calcium lactate,4,2,0.933,do_not_merge,distinct substances/serotypes/strengths,calcium acetate,calcium lactate
+rutosid,rutoside,8,23,0.933,merge,spelling/plural/synonym variant,rutoside,rutoside
+collagen type,collagen type 2,2,4,0.929,needs_review,unspecified type,collagen type,collagen type 2
+terpentine oil,turpentine oil,3,2,0.929,merge,spelling/plural/synonym variant,turpentine oil,turpentine oil
+blood-coagulation factor ix,blood-coagulation factor viii,4,16,0.929,do_not_merge,distinct substances/serotypes/strengths,blood-coagulation factor ix,blood-coagulation factor viii
+ascorbic acid,l-ascorbic acid,1186,19,0.929,merge,spelling/plural/synonym variant,ascorbic acid,ascorbic acid
+polysorbate 20,polysorbate 80,6,3,0.929,do_not_merge,distinct substances/serotypes/strengths,polysorbate 20,polysorbate 80
+sodium acetate,sodium lactate,13,23,0.929,do_not_merge,distinct substances/serotypes/strengths,sodium acetate,sodium lactate
+p-aminobenzoic acid,para-aminobenzoic acid,2,2,0.927,merge,spelling/plural/synonym variant,para-aminobenzoic acid,para-aminobenzoic acid
+thyme fluid extract,thyme liquid extract,12,10,0.923,merge,spelling/plural/synonym variant,thyme fluid extract,thyme fluid extract
+interferon alfa-2a,peginterferon alfa-2a,7,2,0.923,do_not_merge,distinct substances/serotypes/strengths,interferon alfa-2a,peginterferon alfa-2a
+cetyl alcohol,ethyl alcohol,2,25,0.923,do_not_merge,distinct substances/serotypes/strengths,cetyl alcohol,ethyl alcohol
+phytomenadione,phytonadione,2,46,0.923,merge,spelling/plural/synonym variant,phytonadione,phytonadione
+cineol,cineole,4,2,0.923,merge,spelling/plural/synonym variant,cineole,cineole
+interferon alfa-2b,peginterferon alfa-2b,5,4,0.923,do_not_merge,distinct substances/serotypes/strengths,interferon alfa-2b,peginterferon alfa-2b
+meningococcal group w-135 polysaccharide,meningococcal group y polysaccharide,2,2,0.921,do_not_merge,distinct substances/serotypes/strengths,meningococcal group w-135 polysaccharide,meningococcal group y polysaccharide
+meningococcal group c polysaccharide,meningococcal group w-135 polysaccharide,5,2,0.921,do_not_merge,distinct substances/serotypes/strengths,meningococcal group c polysaccharide,meningococcal group w-135 polysaccharide
+meningococcal group a polysaccharide,meningococcal group w-135 polysaccharide,5,2,0.921,do_not_merge,distinct substances/serotypes/strengths,meningococcal group a polysaccharide,meningococcal group w-135 polysaccharide
+omega-3 fatty acid,omega-6 fatty acids,3,11,0.919,do_not_merge,distinct substances/serotypes/strengths,omega-3 fatty acid,omega-6 fatty acids
+tea tree oil,tee tree oil,90,3,0.917,merge,spelling/plural/synonym variant,tea tree oil,tea tree oil
+soya bean oil,soybean oil,10,2,0.917,merge,spelling/plural/synonym variant,soybean oil,soybean oil
+fucidic acid,fusidic acid,12,51,0.917,merge,spelling/plural/synonym variant,fusidic acid,fusidic acid
+cloxacillin,dicloxacillin,3,6,0.917,do_not_merge,distinct substances/serotypes/strengths,cloxacillin,dicloxacillin
+tea trea oil,tea tree oil,2,90,0.917,merge,spelling/plural/synonym variant,tea tree oil,tea tree oil
+lipoic acid,r-lipoic acid,2,2,0.917,needs_review,racemic vs R-enantiomer,lipoic acid,r-lipoic acid
+glutathione,l-glutathione,13,4,0.917,merge,spelling/plural/synonym variant,glutathione,glutathione
+alpha tocopherol,dl-alpha tocopherol,2,2,0.914,needs_review,stereoisomer form,alpha tocopherol,dl-alpha tocopherol
+ciclopirox olamine,cyclopiroxolamine,3,2,0.914,merge,spelling/plural/synonym variant,ciclopirox olamine,ciclopirox olamine
+acetic acid,lactic acid,5,15,0.909,do_not_merge,distinct substances/serotypes/strengths,acetic acid,lactic acid
+l-methionine,methionine,18,7,0.909,merge,spelling/plural/synonym variant,l-methionine,l-methionine
+dimethicone,simethicone,30,47,0.909,do_not_merge,distinct substances/serotypes/strengths,dimethicone,simethicone
+calcipotriol,calcitriol,22,3,0.909,do_not_merge,distinct substances/serotypes/strengths,calcipotriol,calcitriol
+esomeprazole,omeprazole,95,81,0.909,do_not_merge,distinct substances/serotypes/strengths,esomeprazole,omeprazole
+isoconazole,tioconazole,10,18,0.909,do_not_merge,distinct substances/serotypes/strengths,isoconazole,tioconazole
+citalopram,escitalopram,21,44,0.909,do_not_merge,distinct substances/serotypes/strengths,citalopram,escitalopram
+interferon alfa,interferon alfa-2a,3,7,0.909,needs_review,generic vs specific subtype,interferon alfa,interferon alfa-2a
+interferon alfa,interferon alfa-2b,3,5,0.909,needs_review,generic vs specific subtype,interferon alfa,interferon alfa-2b
+aloe barbadensis extract,aloe barbadensis leaf extract,2,4,0.906,merge,spelling/plural/synonym variant,aloe barbadensis leaf extract,aloe barbadensis leaf extract
+acetylcysteine,n-acetyl cysteine,54,31,0.903,merge,spelling/plural/synonym variant,acetylcysteine,acetylcysteine
+collagen type 2,collagen type ii,4,2,0.903,merge,spelling/plural/synonym variant,collagen type 2,collagen type 2
+iron bisglycinate,iron glycinate,10,2,0.903,merge,spelling/plural/synonym variant,iron bisglycinate,iron bisglycinate
+polymyxin,polymyxin b,34,9,0.9,needs_review,polymyxin could be B or E (colistin),polymyxin,polymyxin b
+vitamin b7,vitamin b8,24,6,0.9,do_not_merge,distinct substances/serotypes/strengths,vitamin b7,vitamin b8
+armodafinil,modafinil,7,4,0.9,do_not_merge,distinct substances/serotypes/strengths,armodafinil,modafinil
+norfloxacin,ofloxacin,11,29,0.9,do_not_merge,distinct substances/serotypes/strengths,norfloxacin,ofloxacin
+d-panthenol,panthenol,11,132,0.9,needs_review,D vs DL form,d-panthenol,panthenol
+econazole,terconazole,17,9,0.9,do_not_merge,distinct substances/serotypes/strengths,econazole,terconazole
+eszopiclone,zopiclone,16,2,0.9,do_not_merge,distinct substances/serotypes/strengths,eszopiclone,zopiclone
+cobalamin,mecobalamin,3,2,0.9,needs_review,generic cobalamin vs methylcobalamin,cobalamin,mecobalamin
+borage oil,orange oil,3,2,0.9,do_not_merge,distinct substances/serotypes/strengths,borage oil,orange oil
+traxerutin,troxerutin,2,10,0.9,merge,spelling/plural/synonym variant,troxerutin,troxerutin
+omega 3,omega-3,123,4,punctuation,merge,punctuation/spacing variant only; canonical is the form with more products,omega 3,omega-3
+myo inositol,myo-inositol,1,21,punctuation,merge,punctuation/spacing variant only; canonical is the form with more products,myo-inositol,myo inositol
+avocado soybean unsaponifiables,avocado-soybean unsaponifiables,1,2,punctuation,merge,punctuation/spacing variant only; canonical is the form with more products,avocado-soybean unsaponifiables,avocado soybean unsaponifiables
+ferrous glycine sulfate complex,ferrous-glycine sulfate complex,3,3,punctuation,do_not_merge,"punctuation variant, but the two forms carry equal product counts and both appear in interaction rows, so neither is canonical by the rule; left unaliased and recorded",,
+hemi cellulase,hemicellulase,2,1,punctuation,merge,"punctuation/spacing variant; already aliased in ingredient_salt_synonym_map.csv (R229o), recorded here for completeness",hemi cellulase,hemicellulase

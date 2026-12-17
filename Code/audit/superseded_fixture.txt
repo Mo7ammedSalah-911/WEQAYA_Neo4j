@@ -1,0 +1,7 @@
+F6 superseded fixture (synthetic, nonclinical)
+
+PASS default run hides the superseded row (['TEST-F6-A'])
+PASS include_superseded shows both rows (['TEST-F6-A', 'TEST-F6-B'])
+PASS the fixture is removed afterwards (0 nodes left)
+
+3 checks, 0 failed

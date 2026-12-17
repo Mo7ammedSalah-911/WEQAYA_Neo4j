@@ -1,0 +1,39 @@
+interaction_id,condition_name,category,escalated_severity,basis
+IX-00061,Diabetes,Metabolic,Contraindicated,Label: contraindicated with ACE inhibitor/ARB in diabetes
+IX-00061,Renal Impairment (GFR below 60),Renal,Major,Label: avoid concomitant use when GFR<60
+IX-00113,Diabetes,Metabolic,Contraindicated,Label: contraindicated with ACE inhibitor/ARB in diabetes
+IX-00113,Renal Impairment (GFR below 60),Renal,Major,Label: avoid concomitant use when GFR<60
+IX-00165,Diabetes,Metabolic,Contraindicated,Label: contraindicated with ACE inhibitor/ARB in diabetes
+IX-00165,Renal Impairment (GFR below 60),Renal,Major,Label: avoid concomitant use when GFR<60
+IX-00217,Diabetes,Metabolic,Contraindicated,Label: contraindicated with ACE inhibitor/ARB in diabetes
+IX-00217,Renal Impairment (GFR below 60),Renal,Major,Label: avoid concomitant use when GFR<60
+IX-00269,Diabetes,Metabolic,Contraindicated,Label: contraindicated with ACE inhibitor/ARB in diabetes
+IX-00269,Renal Impairment (GFR below 60),Renal,Major,Label: avoid concomitant use when GFR<60
+IX-00321,Diabetes,Metabolic,Contraindicated,Label: contraindicated with ACE inhibitor/ARB in diabetes
+IX-00321,Renal Impairment (GFR below 60),Renal,Major,Label: avoid concomitant use when GFR<60
+IX-00373,Diabetes,Metabolic,Contraindicated,Label: contraindicated with ACE inhibitor/ARB in diabetes
+IX-00373,Renal Impairment (GFR below 60),Renal,Major,Label: avoid concomitant use when GFR<60
+IX-00425,Diabetes,Metabolic,Contraindicated,Label: contraindicated with ACE inhibitor/ARB in diabetes
+IX-00425,Renal Impairment (GFR below 60),Renal,Major,Label: avoid concomitant use when GFR<60
+IX-00477,Diabetes,Metabolic,Contraindicated,Label: contraindicated with ACE inhibitor/ARB in diabetes
+IX-00477,Renal Impairment (GFR below 60),Renal,Major,Label: avoid concomitant use when GFR<60
+IX-00529,Diabetes,Metabolic,Contraindicated,Label: contraindicated with ACE inhibitor/ARB in diabetes
+IX-00529,Renal Impairment (GFR below 60),Renal,Major,Label: avoid concomitant use when GFR<60
+IX-00581,Diabetes,Metabolic,Contraindicated,Label: contraindicated with ACE inhibitor/ARB in diabetes
+IX-00581,Renal Impairment (GFR below 60),Renal,Major,Label: avoid concomitant use when GFR<60
+IX-01073,Diabetes,Metabolic,Contraindicated,Label: contraindicated with aliskiren in diabetes
+IX-01073,Renal Impairment (GFR below 60),Renal,Major,Label: avoid concomitant use when GFR<60
+IX-01074,Diabetes,Metabolic,Contraindicated,Label: contraindicated with aliskiren in diabetes
+IX-01074,Renal Impairment (GFR below 60),Renal,Major,Label: avoid concomitant use when GFR<60
+IX-01075,Diabetes,Metabolic,Contraindicated,Label: contraindicated with aliskiren in diabetes
+IX-01075,Renal Impairment (GFR below 60),Renal,Major,Label: avoid concomitant use when GFR<60
+IX-01076,Diabetes,Metabolic,Contraindicated,Label: contraindicated with aliskiren in diabetes
+IX-01076,Renal Impairment (GFR below 60),Renal,Major,Label: avoid concomitant use when GFR<60
+IX-01077,Diabetes,Metabolic,Contraindicated,Label: contraindicated with aliskiren in diabetes
+IX-01077,Renal Impairment (GFR below 60),Renal,Major,Label: avoid concomitant use when GFR<60
+IX-01078,Diabetes,Metabolic,Contraindicated,Label: contraindicated with aliskiren in diabetes
+IX-01078,Renal Impairment (GFR below 60),Renal,Major,Label: avoid concomitant use when GFR<60
+IX-01079,Diabetes,Metabolic,Contraindicated,Label: contraindicated with aliskiren in diabetes (class statement; not read in this ARB label)
+IX-01079,Renal Impairment (GFR below 60),Renal,Major,Label: avoid concomitant use when GFR<60
+IX-01080,Diabetes,Metabolic,Contraindicated,Label: contraindicated with aliskiren in diabetes (class statement; not read in this ARB label)
+IX-01080,Renal Impairment (GFR below 60),Renal,Major,Label: avoid concomitant use when GFR<60

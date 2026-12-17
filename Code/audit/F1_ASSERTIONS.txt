@@ -1,0 +1,16 @@
+F1 assertions on the load tables
+
+PASS every interactions row cites a source that exists              0 
+PASS every contraindications row cites a source that exists         0 
+PASS arity equals the member rows                                   0 
+PASS pair_key is the sorted member names                            0 1 class-derived rows counted apart
+PASS no spelling resolves to two canonicals                         0 
+PASS no alias chain                                                 0 
+PASS no duplicate alias row                                         0 
+PASS ingredients.csv in_interaction_graph matches the rows          0 
+PASS no review_code value carries a word this product must not show 0 
+PASS every interaction row carries a review_code the loader knows   0 
+PASS the caffeine rows that name caffeine as the drug are members, not food members 0 
+counts:  interactions=6828 members=13671 contraindications=3252 claim_rows=10080 sources=2485 ingredients=2789 alias_rows=391
+
+11 checks, 0 failed

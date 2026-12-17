@@ -1,0 +1,1371 @@
+code,name,level,parent_code,n_ingredients
+L04AA24,abatacept,5,L04AA,1
+L01EF03,abemaciclib,5,L01EF,1
+L02BX03,abiraterone,5,L02BX,1
+D11AH08,abrocitinib,5,D11AH,1
+L01EL02,acalabrutinib,5,L01EL,1
+A10BF01,acarbose,5,A10BF,1
+M01AB16,aceclofenac,5,M01AB,1
+R03DA09,acefylline piperazine,5,R03DA,1
+M01AB11,acemetacin,5,M01AB,1
+S01EC01,acetazolamide,5,S01EC,1
+G01AD02,acetic acid,5,G01AD,1
+N06BX12,acetylcarnitine,5,N06BX,1
+R05CB01,acetylcysteine,5,R05CB,1
+C10AX06,omega-3-triglycerides incl. other esters and acids,5,C10AX,4
+D05BB02,acitretin,5,D05BB,1
+R06AX18,acrivastine,5,R06AX,1
+A07BA01,medicinal charcoal,5,A07BA,2
+J05AB01,aciclovir,5,J05AB,1
+L04AB04,adalimumab,5,L04AB,1
+D10AD03,adapalene,5,D10AD,1
+J05AF08,adefovir dipivoxil,5,J05AF,1
+C01EB10,adenosine,5,C01EB,1
+L01FD03,trastuzumab emtansine,5,L01FD,1
+C01CA24,epinephrine,5,C01CA,2
+L01EB03,afatinib,5,L01EB,1
+L01XX44,aflibercept,5,L01XX,1
+N06AX22,agomelatine,5,N06AX,1
+P02CA03,albendazole,5,P02CA,1
+S01GX11,alcaftadine,5,S01GX,1
+D07AB10,alclometasone,5,D07AB,1
+D08AX08,ethanol,5,D08AX,3
+L03AC01,aldesleukin,5,L03AC,1
+L01ED03,alectinib,5,L01ED,1
+M05BA04,alendronic acid,5,M05BA,1
+A11CC03,alfacalcidol,5,A11CC,1
+G04CA01,alfuzosin,5,G04CA,1
+C10AX14,alirocumab,5,C10AX,1
+C09XA02,aliskiren,5,C09XA,1
+A03FA05,alizapride,5,A03FA,1
+M04AA01,allopurinol,5,M04AA,1
+R07AB07,almitrine,5,R07AB,1
+N02CC05,almotriptan,5,N02CC,1
+A10BH04,alogliptin,5,A10BH,1
+L01EM03,alpelisib,5,L01EM,1
+B06AA04,chymotrypsin,5,B06AA,2
+A16AX01,thioctic acid,5,A16AX,2
+N05BA12,alprazolam,5,N05BA,1
+C01EA01,alprostadil,5,C01EA,1
+B01AD02,alteplase,5,B01AD,1
+S01XA07,alum,5,S01XA,1
+D10AX01,aluminium chloride,5,D10AX,1
+A02AB01,aluminium hydroxide,5,A02AB,1
+D10AX04,aluminium oxide,5,D10AX,1
+A03AX08,alverine,5,A03AX,1
+N04BB01,amantadine,5,N04BB,1
+C02KX02,ambrisentan,5,C02KX,1
+R05CB06,ambroxol,5,R05CB,1
+J01GB06,amikacin,5,J01GB,1
+C03DB01,amiloride,5,C03DB,1
+D08AA02,aminoacridine,5,D08AA,2
+B05BA01,amino acids,5,B05BA,1
+R03DA05,aminophylline,5,R03DA,1
+C01BD01,amiodarone,5,C01BD,1
+N05AL05,amisulpride,5,N05AL,1
+N06AA09,amitriptyline,5,N06AA,1
+A01AD07,amlexanox,5,A01AD,1
+C08CA01,amlodipine,5,C08CA,1
+G04BA01,ammonium chloride,5,G04BA,1
+D01AE16,amorolfine,5,D01AE,1
+J01CA04,amoxicillin,5,J01CA,1
+J02AA01,amphotericin B,5,J02AA,1
+J01CA01,ampicillin,5,J01CA,1
+L01XX35,anagrelide,5,L01XX,1
+L02BG03,anastrozole,5,L02BG,1
+J02AX06,anidulafungin,5,J02AX,1
+N06BX11,aniracetam,5,N06BX,1
+R01AC04,antazoline,5,R01AC,1
+L02BB05,apalutamide,5,L02BB,1
+B01AF02,apixaban,5,B01AF,1
+A04AD12,aprepitant,5,A04AD,1
+B05XB01,arginine hydrochloride,5,B05XB,3
+N05AX12,aripiprazole,5,N05AX,1
+N06BA13,armodafinil,5,N06BA,1
+P01BE02,artemether,5,P01BE,1
+P01BE03,artesunate,5,P01BE,1
+N01BB08,articaine,5,N01BB,2
+L01EA06,asciminib,5,L01EA,1
+A11GA01,ascorbic acid (vit C),5,A11GA,3
+N05AH05,asenapine,5,N05AH,1
+L01XX02,asparaginase,5,L01XX,1
+B01AC06,acetylsalicylic acid,5,B01AC,1
+C07AB03,atenolol,5,C07AB,1
+L01FF05,atezolizumab,5,L01FF,1
+N06BA09,atomoxetine,5,N06BA,1
+C10AA05,atorvastatin,5,C10AA,1
+G02CX01,atosiban,5,G02CX,1
+M03AC04,atracurium,5,M03AC,1
+A03BA01,atropine,5,A03BA,2
+M01AX26,"avocado and soyabean oil, unsaponifiables",5,M01AX,5
+L01EK01,axitinib,5,L01EK,1
+L01BC07,azacitidine,5,L01BC,1
+L04AX01,azathioprine,5,L04AX,1
+D10AX03,azelaic acid,5,D10AX,2
+R01AC03,azelastine,5,R01AC,1
+C09CA09,azilsartan medoxomil,5,C09CA,1
+J01FA10,azithromycin,5,J01FA,1
+J01DF01,aztreonam,5,J01DF,1
+D06AX05,bacitracin,5,D06AX,1
+M03BX01,baclofen,5,M03BX,1
+J05AX25,baloxavir marboxil,5,J05AX,1
+A07EC04,balsalazide,5,A07EC,1
+R03CC12,bambuterol,5,R03CC,1
+L04AF02,baricitinib,5,L04AF,1
+L04AC02,basiliximab,5,L04AC,1
+A07EA07,beclometasone,5,A07EA,2
+C10AX15,bempedoic acid,5,C10AX,1
+C09AA07,benazepril,5,C09AA,1
+L01AA09,bendamustine,5,L01AA,1
+A11DA03,benfotiamine,5,A11DA,1
+D04AB03,oxybuprocaine,5,D04AB,1
+R05DB02,benproperine,5,R05DB,1
+R03DX10,benralizumab,5,R03DX,1
+D08AJ01,benzalkonium,5,D08AJ,1
+J01CE08,benzathine benzylpenicillin,5,J01CE,1
+M04AB03,benzbromarone,5,M04AB,1
+C05AD03,benzocaine,5,C05AD,1
+R05DB01,benzonatate,5,R05DB,1
+D10AE01,benzoyl peroxide,5,D10AE,1
+A01AD02,benzydamine,5,A01AD,1
+P03AX06,benzyl alcohol,5,P03AX,1
+P03AX01,benzyl benzoate,5,P03AX,1
+S01AE08,besifloxacin,5,S01AE,1
+D02BB01,betacarotene,5,D02BB,1
+N07CA01,betahistine,5,N07CA,1
+A16AA06,betaine,5,A16AA,1
+A09AB02,betaine hydrochloride,5,A09AB,1
+H02AB01,betamethasone,5,H02AB,4
+C07AB05,betaxolol,5,C07AB,1
+L01FG01,bevacizumab,5,L01FG,1
+L02BB03,bicalutamide,5,L02BB,1
+D01AC10,bifonazole,5,D01AC,1
+R06AX29,bilastine,5,R06AX,1
+S01EE03,bimatoprost,5,S01EE,1
+A11HA05,biotin,5,A11HA,1
+N04AA02,biperiden,5,N04AA,1
+A06AB02,bisacodyl,5,A06AB,1
+A02BX05,bismuth subcitrate,5,A02BX,1
+C07AB07,bisoprolol,5,C07AB,2
+L01DC01,bleomycin,5,L01DC,1
+B02BD04,coagulation factor IX,5,B02BD,1
+B02BD05,coagulation factor VII,5,B02BD,1
+B02BD02,coagulation factor VIII,5,B02BD,2
+J05AP03,boceprevir,5,J05AP,1
+S02AA03,boric acid,5,S02AA,1
+L01XG01,bortezomib,5,L01XG,1
+C02KX01,bosentan,5,C02KX,1
+L01EA04,bosutinib,5,L01EA,1
+M03AX01,botulinum toxin,5,M03AX,1
+L01FX05,brentuximab vedotin,5,L01FX,1
+N05AX16,brexpiprazole,5,N05AX,1
+D11AX21,brimonidine,5,D11AX,2
+S01EC04,brinzolamide,5,S01EC,1
+N03AX23,brivaracetam,5,N03AX,1
+S01LA06,brolucizumab,5,S01LA,1
+N05BA08,bromazepam,5,N05BA,1
+D03BA03,bromelains,5,D03BA,1
+S01BC11,bromfenac,5,S01BC,1
+R05CB02,bromhexine,5,R05CB,2
+G02CB01,bromocriptine,5,G02CB,1
+R06AB01,brompheniramine,5,R06AB,1
+A07EA06,budesonide,5,A07EA,1
+C04AX20,buflomedil,5,C04AX,1
+M01AB07,bumadizone,5,M01AB,1
+C03CA02,bumetanide,5,C03CA,1
+N01BB01,bupivacaine,5,N01BB,1
+N06AX12,bupropion,5,N06AX,2
+N05BE01,buspirone,5,N05BE,1
+L01AB01,busulfan,5,L01AB,1
+R05DB13,butamirate,5,R05DB,1
+D01AE23,butenafine,5,D01AE,1
+G01AF15,butoconazole,5,G01AF,1
+L01CD04,cabazitaxel,5,L01CD,1
+G02CB03,cabergoline,5,G02CB,1
+N06BC01,caffeine,5,N06BC,1
+D05AX02,calcipotriol,5,D05AX,1
+H05BA01,calcitonin (salmon synthetic),5,H05BA,1
+A11CC04,calcitriol,5,A11CC,1
+A12AA20,calcium (different salts in combination),5,A12AA,2
+A12AA04,calcium carbonate,5,A12AA,1
+A12AA07,calcium chloride,5,A12AA,1
+A12AA13,calcium citrate,5,A12AA,1
+C05BX01,calcium dobesilate,5,C05BX,1
+A12AA03,calcium gluconate,5,A12AA,1
+A12AA05,calcium lactate,5,A12AA,1
+A12AA30,calcium laevulate,5,A12AA,1
+A11HA31,calcium pantothenate,5,A11HA,3
+A12AA01,calcium phosphate,5,A12AA,1
+V03AE01,polystyrene sulfonate,5,V03AE,2
+C01EB02,camphora,5,C01EB,2
+A03AA03,camylofin,5,A03AA,1
+A10BK02,canagliflozin,5,A10BK,1
+C09CA06,candesartan,5,C09CA,1
+L01BC06,capecitabine,5,L01BC,1
+M02AB01,capsaicin,5,M02AB,2
+C09AA01,captopril,5,C09AA,1
+N03AF01,carbamazepine,5,N03AF,1
+B05BC02,carbamide,5,B05BC,1
+B02BX02,carbazochrome,5,B02BX,1
+H01BB03,carbetocin,5,H01BB,1
+N04BA02,levodopa and decarboxylase inhibitor,5,N04BA,1
+H03BB01,carbimazole,5,H03BB,1
+R06AA08,carbinoxamine,5,R06AA,1
+R05CB03,carbocisteine,5,R05CB,1
+L01XA02,carboplatin,5,L01XA,1
+L01XG02,carfilzomib,5,L01XG,1
+N05AX15,cariprazine,5,N05AX,1
+M03BA02,carisoprodol,5,M03BA,1
+C07AG02,carvedilol,5,C07AG,1
+J02AX04,caspofungin,5,J02AX,1
+A06AB05,castor oil,5,A06AB,1
+J01DC04,cefaclor,5,J01DC,1
+J01DB05,cefadroxil,5,J01DB,2
+J01DB01,cefalexin,5,J01DB,1
+J01DB08,cefapirin,5,J01DB,1
+J01DB04,cefazolin,5,J01DB,1
+J01DD15,cefdinir,5,J01DD,1
+J01DD16,cefditoren,5,J01DD,1
+J01DE01,cefepime,5,J01DE,1
+J01DD08,cefixime,5,J01DD,1
+J01DD12,cefoperazone,5,J01DD,1
+J01DD01,cefotaxime,5,J01DD,1
+J01DC01,cefoxitin,5,J01DC,1
+J01DE02,cefpirome,5,J01DE,1
+J01DD13,cefpodoxime,5,J01DD,1
+J01DC10,cefprozil,5,J01DC,1
+J01DI02,ceftaroline fosamil,5,J01DI,1
+J01DD02,ceftazidime,5,J01DD,1
+J01DD14,ceftibuten,5,J01DD,1
+J01DI54,ceftolozane and beta-lactamase inhibitor,5,J01DI,1
+J01DD04,ceftriaxone,5,J01DD,1
+J01DC02,cefuroxime,5,J01DC,1
+M01AH01,celecoxib,5,M01AH,1
+J01DB09,cefradine,5,J01DB,1
+L04AB05,certolizumab pegol,5,L04AB,1
+R06AE07,cetirizine,5,R06AE,1
+D08AJ04,cetrimide,5,D08AJ,2
+H01CC02,cetrorelix,5,H01CC,1
+L01FE01,cetuximab,5,L01FE,1
+B05CA01,cetylpyridinium,5,B05CA,2
+A05AA01,chenodeoxycholic acid,5,A05AA,1
+L01AA02,chlorambucil,5,L01AA,1
+J01BA01,chloramphenicol,5,J01BA,1
+N05BA02,chlordiazepoxide,5,N05BA,1
+A01AB03,chlorhexidine,5,A01AB,6
+A04AD04,chlorobutanol,5,A04AD,1
+P01BA01,chloroquine,5,P01BA,1
+D08AE05,chloroxylenol,5,D08AE,1
+D01AE07,chlorphenesin,5,D01AE,1
+R06AB04,chlorphenamine,5,R06AB,2
+R06AA06,chlorphenoxamine,5,R06AA,1
+N05AA01,chlorpromazine,5,N05AA,1
+A10BB02,chlorpropamide,5,A10BB,1
+D08AH02,chlorquinaldol,5,D08AH,1
+C03BA04,chlortalidone,5,C03BA,1
+M03BB03,chlorzoxazone,5,M03BB,1
+A11CC05,colecalciferol,5,A11CC,3
+C10AC01,colestyramine,5,C10AC,1
+N02BA03,choline salicylate,5,N02BA,1
+M01AX25,chondroitin sulfate,5,M01AX,3
+R01AD13,ciclesonide,5,R01AD,1
+A03DA04,ciclonium and analgesics,5,A03DA,1
+D01AE14,ciclopirox,5,D01AE,1
+J01DH51,imipenem and cilastatin,5,J01DH,2
+C09AA08,cilazapril,5,C09AA,1
+B01AC23,cilostazol,5,B01AC,1
+A02BA01,cimetidine,5,A02BA,1
+G02CX04,Cimicifugae rhizoma,5,G02CX,1
+H05BX01,cinacalcet,5,H05BX,1
+C05AD04,cinchocaine,5,C05AD,1
+R05CA13,cineole,5,R05CA,1
+N07CA02,cinnarizine,5,N07CA,1
+J01MA02,ciprofloxacin,5,J01MA,1
+A03FA02,cisapride,5,A03FA,1
+M03AC11,cisatracurium,5,M03AC,1
+L01XA01,cisplatin,5,L01XA,1
+N06AB04,citalopram,5,N06AB,1
+N06BX06,citicoline,5,N06BX,2
+A05BA04,citiolone,5,A05BA,1
+A09AB04,citric acid,5,A09AB,3
+L04AA40,cladribine,5,L04AA,1
+J01FA09,clarithromycin,5,J01FA,1
+J01CR02,amoxicillin and beta-lactamase inhibitor,5,J01CR,1
+R06AA04,clemastine,5,R06AA,1
+A03CA02,clidinium and psycholeptics,5,A03CA,1
+A01AB18,clotrimazole,5,A01AB,2
+J01FF01,clindamycin,5,J01FF,1
+D08AH30,clioquinol,5,D08AH,1
+D07AD01,clobetasol,5,D07AD,1
+D07AB01,clobetasone,5,D07AB,2
+G03GB02,clomifene,5,G03GB,1
+N06AA04,clomipramine,5,N06AA,1
+N03AE01,clonazepam,5,N03AE,1
+C02AC01,clonidine,5,C02AC,1
+C03BA03,clopamide,5,C03BA,1
+R05DB21,cloperastine,5,R05DB,1
+B01AC04,clopidogrel,5,B01AC,1
+J01CF02,cloxacillin,5,J01CF,1
+N05AH02,clozapine,5,N05AH,1
+V03AX03,cobicistat,5,V03AX,1
+R05DA04,codeine,5,R05DA,1
+M04AC01,colchicine,5,M04AC,1
+C10AC04,colesevelam,5,C10AC,1
+A07AA10,colistin,5,A07AA,1
+B02BC07,collagen,5,B02BC,2
+D03BA02,collagenase,5,D03BA,1
+G03GA09,corifollitropin alfa,5,G03GA,1
+D11AH06,crisaborole,5,D11AH,1
+L01ED01,crizotinib,5,L01ED,1
+B03BA01,cyanocobalamin,5,B03BA,3
+R06AE03,cyclizine,5,R06AE,1
+M03BX08,cyclobenzaprine,5,M03BX,1
+S01FA04,cyclopentolate,5,S01FA,1
+L01AA01,cyclophosphamide,5,L01AA,1
+L04AD01,ciclosporin,5,L04AD,1
+R06AX02,cyproheptadine,5,R06AX,1
+G03HA01,cyproterone,5,G03HA,1
+L01BC01,cytarabine,5,L01BC,1
+A11HA30,dexpanthenol,5,A11HA,3
+B01AE07,dabigatran etexilate,5,B01AE,1
+L01AX04,dacarbazine,5,L01AX,1
+J05AP07,daclatasvir,5,J05AP,1
+L01EB07,dacomitinib,5,L01EB,1
+L01DA01,dactinomycin,5,L01DA,1
+N07XX07,fampridine,5,N07XX,2
+B01AB04,dalteparin,5,B01AB,1
+G03XA01,danazol,5,G03XA,1
+M03CA01,dantrolene,5,M03CA,1
+A10BK01,dapagliflozin,5,A10BK,1
+G04BX14,dapoxetine,5,G04BX,2
+J04BA02,dapsone,5,J04BA,1
+J01XX09,daptomycin,5,J01XX,1
+L01FC01,daratumumab,5,L01FC,1
+B03XA02,darbepoetin alfa,5,B03XA,1
+G04BD10,darifenacin,5,G04BD,1
+L02BB06,darolutamide,5,L02BB,1
+J05AE10,darunavir,5,J05AE,1
+L01EA02,dasatinib,5,L01EA,1
+L01DB02,daunorubicin,5,L01DB,1
+L01BC08,decitabine,5,L01BC,1
+V03AC03,deferasirox,5,V03AC,1
+V03AC02,deferiprone,5,V03AC,1
+V03AC01,deferoxamine,5,V03AC,1
+H02AB13,deflazacort,5,H02AB,1
+L02BX02,degarelix,5,L02BX,1
+M05BX04,denosumab,5,M05BX,1
+R02AA02,dequalinium,5,R02AA,1
+N01AB07,desflurane,5,N01AB,1
+R06AX27,desloratadine,5,R06AX,1
+H01BA02,desmopressin,5,H01BA,1
+G03AC09,desogestrel,5,G03AC,1
+D07AB08,desonide,5,D07AB,1
+N06AX23,desvenlafaxine,5,N06AX,1
+H02AB02,dexamethasone,5,H02AB,2
+A01AC02,dexamethasone,5,A01AC,1
+R06AB02,dexchlorpheniramine,5,R06AB,1
+M01AE14,dexibuprofen,5,M01AE,1
+M01AE17,dexketoprofen,5,M01AE,1
+A02BC06,dexlansoprazole,5,A02BC,1
+N05CM18,dexmedetomidine,5,N05CM,1
+B05AA05,dextran,5,B05AA,1
+R05DA09,dextromethorphan,5,R05DA,1
+M01AX21,diacerein,5,M01AX,1
+A09AA01,diastase,5,A09AA,1
+N05BA01,diazepam,5,N05BA,1
+M01AB05,diclofenac,5,M01AB,1
+J01CF01,dicloxacillin,5,J01CF,1
+A03AA07,dicycloverine,5,A03AA,1
+G03DB08,dienogest,5,G03DB,1
+D07AC06,diflucortolone,5,D07AC,2
+N02BA11,diflunisal,5,N02BA,1
+D07AC19,difluprednate,5,D07AC,1
+C01AA05,digoxin,5,C01AA,1
+C04AE04,dihydroergocristine,5,C04AE,1
+G01AC01,diiodohydroxyquinoline,5,G01AC,1
+P01AC01,diloxanide,5,P01AC,1
+C08DB01,diltiazem,5,C08DB,1
+R06AA11,dimenhydrinate,5,R06AA,1
+P03AX05,dimeticone,5,P03AX,3
+D04AA13,dimetindene,5,D04AA,1
+L04AX07,dimethyl fumarate,5,L04AX,1
+G04BX13,dimethyl sulfoxide,5,G04BX,1
+R06AB03,dimetindene,5,R06AB,1
+G02AD02,dinoprostone,5,G02AD,1
+A07BC05,diosmectite,5,A07BC,1
+C05CA03,diosmin,5,C05CA,1
+R06AA02,diphenhydramine,5,R06AA,1
+J06AA01,diphtheria antitoxin,5,J06AA,1
+R03DA01,diprophylline,5,R03DA,1
+B01AC07,dipyridamole,5,B01AC,1
+N02BB02,metamizole sodium,5,N02BB,1
+A06AD17,sodium phosphate,5,A06AD,3
+N07AA03,distigmine,5,N07AA,1
+D05AC01,dithranol,5,D05AC,1
+C01CA07,dobutamine,5,C01CA,1
+L01CD02,docetaxel,5,L01CD,1
+D06BB11,docosanol,5,D06BB,1
+A06AA02,docusate sodium,5,A06AA,1
+J05AJ03,dolutegravir,5,J05AJ,1
+A01AB06,domiphen,5,A01AB,1
+A03FA03,domperidone,5,A03FA,1
+N06DA02,donepezil,5,N06DA,1
+C01CA04,dopamine,5,C01CA,1
+S01EC03,dorzolamide,5,S01EC,1
+C02CA04,doxazosin,5,C02CA,1
+L01DB01,doxorubicin,5,L01DB,1
+J01AA02,doxycycline,5,J01AA,1
+R06AA09,doxylamine,5,R06AA,1
+C01BD07,dronedarone,5,C01BD,1
+G03AC10,drospirenone,5,G03AC,1
+A03AD02,drotaverine,5,A03AD,1
+A10BJ05,dulaglutide,5,A10BJ,1
+N06AX21,duloxetine,5,N06AX,1
+D11AH05,dupilumab,5,D11AH,1
+L01FF03,durvalumab,5,L01FF,1
+G04CB02,dutasteride,5,G04CB,1
+G03DB01,dydrogesterone,5,G03DB,1
+R06AX22,ebastine,5,R06AX,1
+D01AC03,econazole,5,D01AC,2
+B01AF03,edoxaban,5,B01AF,1
+J05AG03,efavirenz,5,J05AG,1
+D11AX16,eflornithine,5,D11AX,1
+A05BA10,phospholipids,5,A05BA,2
+J05AP10,elbasvir,5,J05AP,1
+B05BB01,electrolytes,5,B05BB,1
+N02CC06,eletriptan,5,N02CC,1
+A06AX09,elobixibat,5,A06AX,1
+B02BX05,eltrombopag,5,B02BX,1
+S01GX06,emedastine,5,S01GX,1
+B02BX06,emicizumab,5,B02BX,1
+A10BK03,empagliflozin,5,A10BK,1
+J05AF09,emtricitabine,5,J05AF,1
+C09AA02,enalapril,5,C09AA,1
+L01FX13,enfortumab vedotin,5,L01FX,1
+J01MA04,enoxacin,5,J01MA,1
+B01AB05,enoxaparin,5,B01AB,1
+N04BX02,entacapone,5,N04BX,1
+J05AF10,entecavir,5,J05AF,1
+L02BB04,enzalutamide,5,L02BB,1
+M03BX09,eperisone,5,M03BX,1
+R03CA02,ephedrine,5,R03CA,1
+C01CA26,ephedrine,5,C01CA,1
+R06AX24,epinastine,5,R06AX,1
+L01DB03,epirubicin,5,L01DB,1
+C03DA04,eplerenone,5,C03DA,1
+C09CA02,eprosartan,5,C09CA,1
+B01AC16,eptifibatide,5,B01AC,1
+L01EN01,erdafitinib,5,L01EN,1
+R05CB15,erdosteine,5,R05CB,1
+N02CD01,erenumab,5,N02CD,1
+A11CC01,ergocalciferol,5,A11CC,2
+N02CA02,ergotamine,5,N02CA,3
+L01XX41,eribulin,5,L01XX,1
+L01EB02,erlotinib,5,L01EB,1
+J01DH03,ertapenem,5,J01DH,1
+A10BK04,ertugliflozin,5,A10BK,1
+J01FA01,erythromycin,5,J01FA,1
+B03XA01,erythropoietin,5,B03XA,2
+N06AB10,escitalopram,5,N06AB,1
+N06AX27,esketamine,5,N06AX,1
+N03AF04,eslicarbazepine,5,N03AF,1
+C07AB09,esmolol,5,C07AB,1
+A02BC05,esomeprazole,5,A02BC,1
+G03CA03,estradiol,5,G03CA,3
+G03CA04,estriol,5,G03CA,1
+N05CF04,eszopiclone,5,N05CF,1
+L04AB01,etanercept,5,L04AB,1
+J04AK02,ethambutol,5,J04AK,1
+R07AB04,etamivan,5,R07AB,1
+B02BX01,etamsylate,5,B02BX,1
+C05BB01,monoethanolamine oleate,5,C05BB,1
+G03CA01,ethinylestradiol,5,G03CA,1
+N03AD01,ethosuximide,5,N03AD,1
+N01BX01,ethyl chloride,5,N01BX,1
+C01CA01,etilefrine,5,C01CA,1
+M01AB08,etodolac,5,M01AB,1
+M02AA06,etofenamate,5,M02AA,1
+G03AC08,etonogestrel,5,G03AC,1
+L01CB01,etoposide,5,L01CB,1
+M01AH05,etoricoxib,5,M01AH,1
+L01EG02,everolimus,5,L01EG,1
+C10AX13,evolocumab,5,C10AX,1
+L02BG06,exemestane,5,L02BG,1
+A10BJ01,exenatide,5,A10BJ,1
+C10AX09,ezetimibe,5,C10AX,1
+J05AB09,famciclovir,5,J05AB,1
+A02BA03,famotidine,5,A02BA,1
+S01LA09,faricimab,5,S01LA,1
+J05AX27,favipiravir,5,J05AX,1
+M04AA03,febuxostat,5,M04AA,1
+M02AA08,felbinac,5,M02AA,1
+C08CA02,felodipine,5,C08CA,1
+C10AB05,fenofibrate,5,C10AB,1
+M01AE04,fenoprofen,5,M01AE,1
+R03CC04,fenoterol,5,R03CC,1
+N01AH01,fentanyl,5,N01AH,1
+G01AF12,fenticonazole,5,G01AF,1
+V08CA07,ferric ammonium citrate,5,V08CA,1
+B03AB05,ferric oxide polymaltose complexes,5,B03AB,1
+B03AA02,ferrous fumarate,5,B03AA,1
+B03AA01,ferrous glycine sulfate,5,B03AA,2
+B03AA07,ferrous sulfate,5,B03AA,1
+G04BD11,fesoterodine,5,G04BD,1
+R06AX26,fexofenadine,5,R06AX,1
+L03AA02,filgrastim,5,L03AA,1
+D11AX10,finasteride,5,D11AX,1
+C03DA05,finerenone,5,C03DA,1
+L04AE01,fingolimod,5,L04AE,1
+G04BD02,flavoxate,5,G04BD,1
+N02BG04,floctafenine,5,N02BG,1
+P02CA05,flubendazole,5,P02CA,1
+J01CF05,flucloxacillin,5,J01CF,1
+J02AC01,fluconazole,5,J02AC,1
+L01BB05,fludarabine,5,L01BB,1
+H02AA02,fludrocortisone,5,H02AA,1
+V03AB25,flumazenil,5,V03AB,1
+D07AB03,flumetasone,5,D07AB,1
+C05AA10,fluocinolone acetonide,5,C05AA,1
+C05AA11,fluocinonide,5,C05AA,1
+S01JA01,fluorescein,5,S01JA,1
+A12CD51,"fluoride, combinations",5,A12CD,1
+C05AA06,fluorometholone,5,C05AA,1
+L01BC02,fluorouracil,5,L01BC,1
+N06AB03,fluoxetine,5,N06AB,1
+N05AF01,flupentixol,5,N05AF,2
+N05AB02,fluphenazine,5,N05AB,1
+M01AE09,flurbiprofen,5,M01AE,1
+L02BB01,flutamide,5,L02BB,1
+D07AC17,fluticasone,5,D07AC,2
+R01AD12,fluticasone furoate,5,R01AD,1
+C10AA04,fluvastatin,5,C10AA,1
+N06AB08,fluvoxamine,5,N06AB,1
+B03BB01,folic acid,5,B03BB,3
+G03GA05,follitropin alfa,5,G03GA,1
+G03GA06,follitropin beta,5,G03GA,1
+B01AX05,fondaparinux,5,B01AX,1
+R03CC15,formoterol,5,R03CC,2
+J01XX01,fosfomycin,5,J01XX,1
+C09AA09,fosinopril,5,C09AA,1
+D09AA01,framycetin,5,D09AA,2
+N02CC07,frovatriptan,5,N02CC,1
+V06DC02,fructose,5,V06DC,1
+L02BA03,fulvestrant,5,L02BA,1
+C03CA01,furosemide,5,C03CA,1
+D06AX01,fusidic acid,5,D06AX,1
+N02BF01,gabapentin,5,N02BF,1
+V08CA09,gadobutrol,5,V08CA,1
+V08CA03,gadodiamide,5,V08CA,1
+V08CA02,gadoteric acid,5,V08CA,1
+V08CA10,gadoxetic acid,5,V08CA,1
+N06DA04,galantamine,5,N06DA,1
+N02CD02,galcanezumab,5,N02CD,1
+J05AB06,ganciclovir,5,J05AB,1
+H01CC01,ganirelix,5,H01CC,1
+J01MA16,gatifloxacin,5,J01MA,1
+L01EB01,gefitinib,5,L01EB,1
+L01BC05,gemcitabine,5,L01BC,1
+C10AB04,gemfibrozil,5,C10AB,1
+J01MA15,gemifloxacin,5,J01MA,1
+J01GB03,gentamicin,5,J01GB,1
+G03AA10,gestodene and ethinylestradiol,5,G03AA,1
+N06DX02,Ginkgo folium,5,N06DX,4
+A10BB01,glibenclamide,5,A10BB,1
+A10BB09,gliclazide,5,A10BB,1
+A10BB12,glimepiride,5,A10BB,1
+A10BB07,glipizide,5,A10BB,1
+A10BB08,gliquidone,5,A10BB,1
+H04AA01,glucagon,5,H04AA,1
+M01AX05,glucosamine,5,M01AX,3
+B05CX01,glucose,5,B05CX,1
+A09AB01,glutamic acid hydrochloride,5,A09AB,1
+V03AB32,glutathione,5,V03AB,1
+A06AG04,glycerol,5,A06AG,2
+C01DA02,glyceryl trinitrate,5,C01DA,3
+B05CX03,glycine,5,B05CX,1
+D11AA01,glycopyrronium,5,D11AA,1
+L04AB06,golimumab,5,L04AB,1
+L02AE03,goserelin,5,L02AE,1
+R02AB30,gramicidin,5,R02AB,1
+A04AA02,granisetron,5,A04AA,1
+J05AP11,grazoprevir,5,J05AP,1
+D01BA01,griseofulvin,5,D01BA,1
+S01XA01,guaiazulen,5,S01XA,1
+R05CA03,guaifenesin,5,R05CA,1
+L04AC16,guselkumab,5,L04AC,1
+J07AG54,"haemophilus influenza B, combinations with meningococcus C,Y, conjugated",5,J07AG,1
+N05AD01,haloperidol,5,N05AD,1
+N01AB01,halothane,5,N01AB,1
+B01AB01,heparin,5,B01AB,3
+C05BA51,"heparinoid, combinations",5,C05BA,1
+J07BC01,"hepatitis B, purified antigen",5,J07BC,2
+J06BB04,hepatitis B immunoglobulin,5,J06BB,1
+C01DX08,heptaminol,5,C01DX,1
+D08AC04,hexamidine,5,D08AC,1
+J01XX05,methenamine,5,J01XX,1
+A01AB12,hexetidine,5,A01AB,1
+R03CC05,hexoprenaline,5,R03CC,1
+R02AA12,hexylresorcinol,5,R02AA,1
+A03BB06,homatropine methylbromide,5,A03BB,1
+B05AA01,albumin,5,B05AA,1
+G03GA01,chorionic gonadotrophin,5,G03GA,1
+D03AX05,hyaluronic acid,5,D03AX,4
+M09AX01,hyaluronic acid,5,M09AX,1
+B06AA03,hyaluronidase,5,B06AA,1
+C02DB02,hydralazine,5,C02DB,1
+C03AA03,hydrochlorothiazide,5,C03AA,1
+A01AC03,hydrocortisone,5,A01AC,1
+H02AB09,hydrocortisone,5,H02AB,2
+D07AB02,hydrocortisone butyrate,5,D07AB,1
+A01AB02,hydrogen peroxide,5,A01AB,1
+N02AA03,hydromorphone,5,N02AA,1
+D11AX11,hydroquinone,5,D11AX,1
+B03BA03,hydroxocobalamin,5,B03BA,1
+P01BA02,hydroxychloroquine,5,P01BA,1
+B05AA07,hydroxyethylstarch,5,B05AA,1
+S01KA02,hypromellose,5,S01KA,2
+N05BB01,hydroxyzine,5,N05BB,2
+A03BB01,butylscopolamine,5,A03BB,1
+N05CM05,scopolamine,5,N05CM,1
+A03BA03,hyoscyamine,5,A03BA,2
+S01XA03,"sodium chloride, hypertonic",5,S01XA,1
+M05BA06,ibandronic acid,5,M05BA,1
+L01EL01,ibrutinib,5,L01EL,1
+M01AE01,ibuprofen,5,M01AE,1
+L01DB06,idarubicin,5,L01DB,1
+M02AX05,idrocilamide,5,M02AX,1
+L01AA06,ifosfamide,5,L01AA,1
+L01EA01,imatinib,5,L01EA,1
+A10BX15,imeglimin,5,A10BX,1
+C09AA16,imidapril,5,C09AA,1
+A16AB02,imiglucerase,5,A16AB,1
+N06AA02,imipramine,5,N06AA,1
+D06BB10,imiquimod,5,D06BB,1
+C10AX16,inclisiran,5,C10AX,1
+R03AC18,indacaterol,5,R03AC,1
+C03BA11,indapamide,5,C03BA,1
+M01AB01,indometacin,5,M01AB,1
+L04AB02,infliximab,5,L04AB,1
+A11HA07,inositol,5,A11HA,1
+A10AB05,insulin aspart,5,A10AB,1
+A10AE06,insulin degludec,5,A10AE,1
+A10AE05,insulin detemir,5,A10AE,1
+A10AE04,insulin glargine,5,A10AE,1
+A10AC01,insulin (human),5,A10AC,1
+A10AB04,insulin lispro,5,A10AB,1
+A10AB01,insulin (human),5,A10AB,1
+S01AD05,interferon,5,S01AD,1
+L03AB04,interferon alfa-2a,5,L03AB,1
+L03AB05,interferon alfa-2b,5,L03AB,1
+L03AB07,interferon beta-1a,5,L03AB,1
+L03AB08,interferon beta-1b,5,L03AB,1
+V04CH01,inulin and other polyfructosans,5,V04CH,1
+V08AB11,iobitridol,5,V08AB,1
+D08AG03,iodine,5,D08AG,1
+V08AB09,iodixanol,5,V08AB,1
+V08AB02,iohexol,5,V08AB,1
+V08AB04,iopamidol,5,V08AB,1
+V08AB05,iopromide,5,V08AB,1
+V08AB07,ioversol,5,V08AB,1
+L01FX04,ipilimumab,5,L01FX,1
+R01AX03,ipratropium bromide,5,R01AX,1
+C09CA04,irbesartan,5,C09CA,1
+L01CE02,irinotecan,5,L01CE,1
+A11AA01,multivitamins and iron,5,A11AA,3
+D01AC05,isoconazole,5,D01AC,1
+N01AB06,isoflurane,5,N01AB,1
+J04AC01,isoniazid,5,J04AC,1
+A03AB09,isopropamide,5,A03AB,1
+D08AX05,isopropanol,5,D08AX,1
+C01DA08,isosorbide dinitrate,5,C01DA,1
+C01DA14,isosorbide mononitrate,5,C01DA,1
+D10BA01,isotretinoin,5,D10BA,1
+C04AA01,isoxsuprine,5,C04AA,1
+A06AC01,ispaghula (psylla seeds),5,A06AC,4
+A03FA07,itopride,5,A03FA,1
+J02AC02,itraconazole,5,J02AC,1
+C01EB17,ivabradine,5,C01EB,1
+P02CF01,ivermectin,5,P02CF,1
+R05CA12,Hederae helicis folium,5,R05CA,12
+L01XG03,ixazomib,5,L01XG,1
+L04AC13,ixekizumab,5,L04AC,1
+A07AA08,kanamycin,5,A07AA,1
+A07BC02,kaolin,5,A07BC,1
+N01AX03,ketamine,5,N01AX,1
+H02CA03,ketoconazole,5,H02CA,1
+M01AE03,ketoprofen,5,M01AE,1
+M01AB15,ketorolac,5,M01AB,1
+R06AX17,ketotifen,5,R06AX,1
+A16AA01,levocarnitine,5,A16AA,2
+A16AA03,glutamine,5,A16AA,1
+B05XB03,lysine,5,B05XB,3
+V03AB26,methionine,5,V03AB,1
+N06AX02,tryptophan,5,N06AX,1
+C07AG01,labetalol,5,C07AG,1
+C08CA09,lacidipine,5,C08CA,1
+N03AX18,lacosamide,5,N03AX,1
+G01AD01,lactic acid,5,G01AD,1
+G01AX14,lactobacillus,5,G01AX,1
+A06AD11,lactulose,5,A06AD,1
+J05AF05,lamivudine,5,J05AF,1
+N03AX09,lamotrigine,5,N03AX,1
+A02BC03,lansoprazole,5,A02BC,1
+V03AE03,lanthanum carbonate,5,V03AE,1
+L01EH01,lapatinib,5,L01EH,1
+S01EE01,latanoprost,5,S01EE,1
+N05BX05,Lavandulae aetheroleum,5,N05BX,1
+J05AP51,sofosbuvir and ledipasvir,5,J05AP,1
+L04AK01,leflunomide,5,L04AK,1
+L04AX04,lenalidomide,5,L04AX,1
+L03AA10,lenograstim,5,L03AA,1
+L01EX08,lenvatinib,5,L01EX,1
+C08CA13,lercanidipine,5,C08CA,1
+L02BG04,letrozole,5,L02BG,1
+L02BG01,aminoglutethimide,5,L02BG,1
+V03AF03,calcium folinate,5,V03AF,1
+L02AE02,leuprorelin,5,L02AE,2
+P02CE01,levamisole,5,P02CE,1
+N03AX14,levetiracetam,5,N03AX,1
+S01ED03,levobunolol,5,S01ED,1
+N01BB10,levobupivacaine,5,N01BB,1
+R01AC02,levocabastine,5,R01AC,1
+R06AE09,levocetirizine,5,R06AE,1
+N04BA01,levodopa,5,N04BA,1
+R05DB27,levodropropizine,5,R05DB,1
+J01MA12,levofloxacin,5,J01MA,1
+G03AD01,levonorgestrel,5,G03AD,1
+C01CX08,levosimendan,5,C01CX,1
+N05AL07,levosulpiride,5,N05AL,2
+H03AA01,levothyroxine sodium,5,H03AA,1
+C01BB01,lidocaine,5,C01BB,3
+B01AC28,limaprost,5,B01AC,1
+A10BH05,linagliptin,5,A10BH,1
+J01FF02,lincomycin,5,J01FF,1
+P03AB02,lindane,5,P03AB,1
+J01XX08,linezolid,5,J01XX,1
+A10BJ02,liraglutide,5,A10BJ,1
+C09AA03,lisinopril,5,C09AA,1
+N05AN01,lithium,5,N05AN,1
+A10BJ03,lixisenatide,5,A10BJ,1
+S01GX05,lodoxamide,5,S01GX,1
+N07BC04,lofexidine,5,N07BC,1
+J01MA07,lomefloxacin,5,J01MA,1
+L01AD02,lomustine,5,L01AD,1
+A07DA03,loperamide,5,A07DA,1
+R06AX13,loratadine,5,R06AX,1
+L01ED05,lorlatinib,5,L01ED,1
+M01AC05,lornoxicam,5,M01AC,1
+C09CA01,losartan,5,C09CA,1
+S01BA14,loteprednol,5,S01BA,1
+C10AA02,lovastatin,5,C10AA,1
+N05AH01,loxapine,5,N05AH,1
+M01AE19,loxoprofen,5,M01AE,1
+A06AX03,lubiprostone,5,A06AX,1
+D01AC18,luliconazole,5,D01AC,1
+P01BF01,artemether and lumefantrine,5,P01BF,1
+N05AE05,lurasidone,5,N05AE,1
+B03XA06,luspatercept,5,B03XA,1
+G03GA07,lutropin alfa,5,G03GA,1
+G03DC03,lynestrenol,5,G03DC,1
+D06BB07,lysozyme,5,D06BB,1
+C02KX04,macitentan,5,C02KX,1
+A06AD15,macrogol,5,A06AD,3
+A02AD02,magaldrate,5,A02AD,1
+A12CC30,magnesium (different salts in combination),5,A12CC,3
+A06AD01,magnesium carbonate,5,A06AD,1
+A12CC01,magnesium chloride,5,A12CC,1
+A12CC04,magnesium citrate,5,A12CC,2
+A02AA04,magnesium hydroxide,5,A02AA,1
+A06AD02,magnesium oxide,5,A06AD,1
+A06AD04,magnesium sulfate,5,A06AD,1
+P03AX03,malathion,5,P03AX,1
+A06AD16,mannitol,5,A06AD,1
+R05CA05,altheae radix,5,R05CA,1
+P02CA01,mebendazole,5,P02CA,1
+P02CA02,tiabendazole,5,P02CA,1
+A03AA04,mebeverine,5,A03AA,1
+R06AE05,meclozine,5,R06AE,2
+N06BX01,meclofenoxate,5,N06BX,1
+G03DA02,medroxyprogesterone,5,G03DA,1
+M01AG01,mefenamic acid,5,M01AG,1
+P01BC02,mefloquine,5,P01BC,1
+G03DB02,megestrol,5,G03DB,1
+N05CH01,melatonin,5,N05CH,1
+M01AC06,meloxicam,5,M01AC,1
+L01AA03,melphalan,5,L01AA,1
+N06DX01,memantine,5,N06DX,1
+N02AB02,pethidine,5,N02AB,1
+M03BX06,mephenesin,5,M03BX,1
+N01BB03,mepivacaine,5,N01BB,1
+N05BC01,meprobamate,5,N05BC,1
+R06AD07,mequitazine,5,R06AD,1
+L01BB02,mercaptopurine,5,L01BB,1
+J01DH02,meropenem,5,J01DH,1
+A07EC02,mesalazine,5,A07EC,1
+R05CB05,mesna,5,R05CB,1
+G03BB01,mesterolone,5,G03BB,1
+A10BA02,metformin,5,A10BA,2
+N04AA03,metixene,5,N04AA,1
+M03BA03,methocarbamol,5,M03BA,1
+L04AX03,methotrexate,5,L04AX,1
+D05BA02,methoxsalen,5,D05BA,1
+N03AA01,methylphenobarbital,5,N03AA,1
+B03BA05,mecobalamin,5,B03BA,1
+C02AB01,methyldopa (levorotatory),5,C02AB,1
+N06BA04,methylphenidate,5,N06BA,1
+H02AB04,methylprednisolone,5,H02AB,3
+D07AC14,methylprednisolone aceponate,5,D07AC,1
+A03FA01,metoclopramide,5,A03FA,1
+C03BA08,metolazone,5,C03BA,1
+A04AD05,metopimazine,5,A04AD,1
+C07AB02,metoprolol,5,C07AB,3
+P01AB01,metronidazole,5,P01AB,1
+C01BB02,mexiletine,5,C01BB,1
+N06AX03,mianserin,5,N06AX,1
+J02AX05,micafungin,5,J02AX,1
+A01AB09,miconazole,5,A01AB,1
+N05CD08,midazolam,5,N05CD,1
+C01CA17,midodrine,5,C01CA,1
+A10BF02,miglitol,5,A10BF,1
+A16AX06,miglustat,5,A16AX,1
+N06AX17,milnacipran,5,N06AX,1
+C01CE02,milrinone,5,C01CE,1
+A11AA03,"multivitamins and other minerals, incl. combinations",5,A11AA,1
+C02DC01,minoxidil,5,C02DC,1
+G04BD12,mirabegron,5,G04BD,1
+N02BF03,mirogabalin,5,N02BF,1
+N06AX11,mirtazapine,5,N06AX,1
+A02BB01,misoprostol,5,A02BB,1
+A10BX08,mitiglinide,5,A10BX,1
+L01XX23,mitotane,5,L01XX,1
+L01DB07,mitoxantrone,5,L01DB,1
+R06AX25,mizolastine,5,R06AX,1
+N06BA07,modafinil,5,N06BA,1
+C09AA13,moexipril,5,C09AA,1
+J05AB18,molnupiravir,5,J05AB,1
+D07AC13,mometasone,5,D07AC,2
+R03DC03,montelukast,5,R03DC,1
+N02AA01,morphine,5,N02AA,1
+A03FA09,mosapride,5,A03FA,1
+J01MA14,moxifloxacin,5,J01MA,1
+J07BE01,"mumps, live attenuated",5,J07BE,1
+D06AX09,mupirocin,5,D06AX,1
+L04AA06,mycophenolic acid,5,L04AA,1
+M01AX01,nabumetone,5,M01AX,1
+D10AF05,nadifloxacin,5,D10AF,1
+B01AB06,nadroparin,5,B01AB,1
+C04AX21,naftidrofuryl,5,C04AX,1
+N02AF02,nalbuphine,5,N02AF,1
+J01MB02,nalidixic acid,5,J01MB,1
+A06AH04,naloxone,5,A06AH,1
+N07BB04,naltrexone,5,N07BB,1
+N07BB01,disulfiram,5,N07BB,1
+A14AB01,nandrolone,5,A14AB,2
+R01AA08,naphazoline,5,R01AA,1
+M01AE02,naproxen,5,M01AE,1
+N02CC02,naratriptan,5,N02CC,1
+L04AG03,natalizumab,5,L04AG,1
+A01AB10,natamycin,5,A01AB,1
+A10BX03,nateglinide,5,A10BX,1
+C07AB12,nebivolol,5,C07AB,2
+N02BG06,nefopam,5,N02BG,1
+A07AA01,neomycin,5,A07AA,1
+A01AB08,neomycin,5,A01AB,1
+N07AA01,neostigmine,5,N07AA,1
+S01BC10,nepafenac,5,S01BC,1
+J01GB07,netilmicin,5,J01GB,1
+J05AG01,nevirapine,5,J05AG,1
+A11HA01,nicotinamide,5,A11HA,3
+C08CA04,nicardipine,5,C08CA,1
+C04AE02,nicergoline,5,C04AE,1
+P02DA01,niclosamide,5,P02DA,1
+C01DX16,nicorandil,5,C01DX,1
+N07BA01,nicotine,5,N07BA,1
+C04AC01,nicotinic acid,5,C04AC,1
+C08CA05,nifedipine,5,C08CA,1
+M01AX02,niflumic acid,5,M01AX,1
+A07AX03,nifuroxazide,5,A07AX,1
+L01EA03,nilotinib,5,L01EA,1
+L02BB02,nilutamide,5,L02BB,1
+M01AX17,nimesulide,5,M01AX,1
+C08CA06,nimodipine,5,C08CA,1
+L01EX09,nintedanib,5,L01EX,1
+L01XK02,niraparib,5,L01XK,1
+P01AX11,nitazoxanide,5,P01AX,1
+J01XE01,nitrofurantoin,5,J01XE,1
+L01FF01,nivolumab,5,L01FF,1
+A02BA04,nizatidine,5,A02BA,1
+C01CA03,norepinephrine,5,C01CA,1
+G03DC02,norethisterone,5,G03DC,1
+J01MA06,norfloxacin,5,J01MA,1
+G03AA11,norgestimate and ethinylestradiol,5,G03AA,1
+G03AA06,norgestrel and ethinylestradiol,5,G03AA,1
+N06AA10,nortriptyline,5,N06AA,1
+R05DA07,noscapine,5,R05DA,1
+A07AA02,nystatin,5,A07AA,1
+A05AA04,obeticholic acid,5,A05AA,1
+L01FA03,obinutuzumab,5,L01FA,1
+L04AG08,ocrelizumab,5,L04AG,1
+H01CB02,octreotide,5,H01CB,1
+J01MA01,ofloxacin,5,J01MA,1
+N05AH03,olanzapine,5,N05AH,1
+L01XK01,olaparib,5,L01XK,1
+C09CA08,olmesartan medoxomil,5,C09CA,1
+R03AC19,olodaterol,5,R03AC,1
+R01AC08,olopatadine,5,R01AC,1
+A07EC03,olsalazine,5,A07EC,1
+R03DX05,omalizumab,5,R03DX,1
+J05AP52,"dasabuvir, ombitasvir, paritaprevir and ritonavir",5,J05AP,2
+C10BA07,rosuvastatin and omega-3 fatty acids,5,C10BA,1
+A02BC01,omeprazole,5,A02BC,1
+M09AX09,onasemnogene abeparvovec,5,M09AX,1
+A04AA01,ondansetron,5,A04AA,1
+A08AB01,orlistat,5,A08AB,1
+P01AB03,ornidazole,5,P01AB,1
+M03BC01,orphenadrine (citrate),5,M03BC,1
+J05AH02,oseltamivir,5,J05AH,1
+L01EB04,osimertinib,5,L01EB,1
+D11AC30,others,5,D11AC,1
+A03AB06,otilonium bromide,5,A03AB,1
+L01XA03,oxaliplatin,5,L01XA,1
+M01AE12,oxaprozin,5,M01AE,1
+N05BA04,oxazepam,5,N05BA,1
+N03AF02,oxcarbazepine,5,N03AF,1
+R05DB09,oxeladin,5,R05DB,2
+D01AC11,oxiconazole,5,D01AC,1
+R06AD08,oxomemazine,5,R06AD,1
+G04BD04,oxybutynin,5,G04BD,1
+N02AA05,oxycodone,5,N02AA,1
+D11AX27,oxymetazoline,5,D11AX,1
+A03AB03,oxyphenonium,5,A03AB,1
+A01AB07,oxyquinoline,5,A01AB,2
+J01AA06,oxytetracycline,5,J01AA,1
+H01BB02,oxytocin,5,H01BB,1
+L01CD01,paclitaxel,5,L01CD,1
+L01EF01,palbociclib,5,L01EF,1
+N05AX13,paliperidone,5,N05AX,1
+J06BD01,palivizumab,5,J06BD,1
+A04AA05,palonosetron,5,A04AA,1
+M03AC01,pancuronium,5,M03AC,2
+L01FE02,panitumumab,5,L01FE,1
+A02BC02,pantoprazole,5,A02BC,1
+A03AD01,papaverine,5,A03AD,1
+D02BA01,aminobenzoic acid,5,D02BA,1
+N02BE01,paracetamol,5,N02BE,1
+A06AA01,liquid paraffin,5,A06AA,1
+H05BX02,paricalcitol,5,H05BX,1
+N06AB05,paroxetine,5,N06AB,1
+H01CB05,pasireotide,5,H01CB,1
+L01EX03,pazopanib,5,L01EX,1
+A07BC01,pectin,5,A07BC,1
+J01MA03,pefloxacin,5,J01MA,1
+L03AA13,pegfilgrastim,5,L03AA,1
+L03AB11,peginterferon alfa-2a,5,L03AB,1
+L03AB10,peginterferon alfa-2b,5,L03AB,1
+L01FF02,pembrolizumab,5,L01FF,1
+L01BA04,pemetrexed,5,L01BA,1
+D06BB06,penciclovir,5,D06BB,1
+M01CC01,penicillamine,5,M01CC,1
+C05BA04,pentosan polysulfate sodium,5,C05BA,1
+C04AD03,pentoxifylline,5,C04AD,1
+R05DB05,pentoxyverine,5,R05DB,1
+A03AX15,menthae piperitae aetheroleum,5,A03AX,5
+A09AA03,pepsin,5,A09AA,1
+N03AX22,perampanel,5,N03AX,1
+C09AA04,perindopril,5,C09AA,1
+P03AC04,permethrin,5,P03AC,1
+N05AB03,perphenazine,5,N05AB,1
+J07AJ01,"pertussis, inactivated, whole cell",5,J07AJ,1
+L01FD02,pertuzumab,5,L01FD,1
+N02BB01,phenazone,5,N02BB,1
+G04BX06,phenazopyridine,5,G04BX,2
+B01AA02,phenindione,5,B01AA,1
+R06AB05,pheniramine,5,R06AB,2
+N03AA02,phenobarbital,5,N03AA,2
+C05BB05,phenol,5,C05BB,1
+P03AC03,phenothrin,5,P03AC,1
+J01CE02,phenoxymethylpenicillin,5,J01CE,1
+C04AB01,phentolamine,5,C04AB,1
+M01AA01,phenylbutazone,5,M01AA,1
+R01BA03,phenylephrine,5,R01BA,2
+R01BA01,phenylpropanolamine,5,R01BA,1
+N03AB02,phenytoin,5,N03AB,1
+A03AX12,phloroglucinol,5,A03AX,1
+R05DA08,pholcodine,5,R05DA,1
+A07AB02,phthalylsulfathiazole,5,A07AB,2
+N07AX01,pilocarpine,5,N07AX,1
+D11AH02,pimecrolimus,5,D11AH,1
+N05AG02,pimozide,5,N05AG,1
+A03AX04,pinaverium,5,A03AX,1
+A10BG03,pioglitazone,5,A10BG,1
+R05DB11,pipazetate,5,R05DB,1
+J01CA12,piperacillin,5,J01CA,1
+P02CB01,piperazine,5,P02CB,2
+N06BX03,piracetam,5,N06BX,1
+L04AX05,pirfenidone,5,L04AX,1
+N04BC08,piribedil,5,N04BC,1
+M01AC01,piroxicam,5,M01AC,1
+C10AA08,pitavastatin,5,C10AA,1
+D08AE02,policresulen,5,D08AE,1
+C05BB02,polidocanol,5,C05BB,1
+J07BF03,"poliomyelitis, trivalent, inactivated, whole virus",5,J07BF,1
+A06AC08,polycarbophil calcium,5,A06AC,1
+A07AA05,polymyxin B,5,A07AA,2
+A01AB05,polynoxylin,5,A01AB,1
+L04AE04,ponesimod,5,L04AE,1
+J02AC04,posaconazole,5,J02AC,1
+A12BA30,potassium (different salts in combination),5,A12BA,5
+A12BA01,potassium chloride,5,A12BA,1
+A12BA02,potassium citrate,5,A12BA,1
+N05BA05,potassium clorazepate,5,N05BA,1
+R05CA02,potassium iodide,5,R05CA,1
+D08AG02,povidone-iodine,5,D08AG,1
+L01BA05,pralatrexate,5,L01BA,1
+N04BC05,pramipexole,5,N04BC,1
+C05AD07,pramocaine,5,C05AD,1
+A14AA07,prasterone,5,A14AA,1
+B01AC22,prasugrel,5,B01AC,1
+C10AA03,pravastatin,5,C10AA,1
+P02BA01,praziquantel,5,P02BA,1
+C02CA01,prazosin,5,C02CA,1
+D07AC18,prednicarbate,5,D07AC,1
+H02AB06,prednisolone,5,H02AB,1
+H02AB07,prednisone,5,H02AB,1
+N02BF02,pregabalin,5,N02BF,1
+R05DB18,prenoxdiazine,5,R05DB,1
+N01BB04,prilocaine,5,N01BB,1
+M04AB01,probenecid,5,M04AB,1
+L01XB01,procarbazine,5,L01XB,1
+N05AB04,prochlorperazine,5,N05AB,1
+N04AA04,procyclidine,5,N04AA,1
+G03DA04,progesterone,5,G03DA,1
+R06AD02,promethazine,5,R06AD,1
+C01BC03,propafenone,5,C01BC,1
+G04BD06,propiverine,5,G04BD,1
+N01AX10,propofol,5,N01AX,1
+C07AA05,propranolol,5,C07AA,1
+H03BA02,propylthiouracil,5,H03BA,1
+N02BB04,propyphenazone,5,N02BB,1
+V03AB14,protamine,5,V03AB,1
+A06AX05,prucalopride,5,A06AX,1
+R01BA02,pseudoephedrine,5,R01BA,1
+J04AK01,pyrazinamide,5,J04AK,1
+N07AA02,pyridostigmine,5,N07AA,1
+A11HA02,pyridoxine (vit B6),5,A11HA,4
+P01BD01,pyrimethamine,5,P01BD,1
+N06BX02,pyritinol,5,N06BX,1
+N05AH04,quetiapine,5,N05AH,1
+G02CB04,quinagolide,5,G02CB,1
+C01BA01,quinidine,5,C01BA,1
+A02BC04,rabeprazole,5,A02BC,1
+J06BB05,rabies immunoglobulin,5,J06BB,1
+A07XA04,racecadotril,5,A07XA,1
+G03XC01,raloxifene,5,G03XC,1
+J05AJ01,raltegravir,5,J05AJ,1
+C09AA05,ramipril,5,C09AA,1
+L01FG02,ramucirumab,5,L01FG,1
+S01LA04,ranibizumab,5,S01LA,1
+A02BA02,ranitidine,5,A02BA,1
+C01EB18,ranolazine,5,C01EB,1
+N04BD02,rasagiline,5,N04BD,1
+A02BX14,rebamipide,5,A02BX,1
+N06AX18,reboxetine,5,N06AX,1
+L01EX05,regorafenib,5,L01EX,1
+J05AB16,remdesivir,5,J05AB,1
+N01AH06,remifentanil,5,N01AH,1
+A10BX02,repaglinide,5,A10BX,1
+C02AA02,reserpine,5,C02AA,1
+D10AX02,resorcinol,5,D10AX,2
+D06AX13,retapamulin,5,D06AX,1
+A11CA01,retinol (vit A),5,A11CA,4
+N03AX21,retigabine,5,N03AX,1
+J06BB01,anti-D (rh) immunoglobulin,5,J06BB,1
+J05AP01,ribavirin,5,J05AP,1
+L01EF02,ribociclib,5,L01EF,1
+A11HA04,riboflavin (vit B2),5,A11HA,3
+J04AB04,rifabutin,5,J04AB,1
+J04AB02,rifampicin,5,J04AB,1
+A07AA13,rifamycin,5,A07AA,1
+A07AA11,rifaximin,5,A07AA,1
+N07XX02,riluzole,5,N07XX,1
+J05AC02,rimantadine,5,J05AC,1
+N02CD06,rimegepant,5,N02CD,1
+H02AB12,rimexolone,5,H02AB,1
+A08AX01,rimonabant,5,A08AX,1
+L04AC18,risankizumab,5,L04AC,1
+M09AX10,risdiplam,5,M09AX,1
+M05BA07,risedronic acid,5,M05BA,1
+N05AX08,risperidone,5,N05AX,1
+G02CA01,ritodrine,5,G02CA,1
+J05AE03,ritonavir,5,J05AE,1
+L01FA01,rituximab,5,L01FA,1
+B01AF01,rivaroxaban,5,B01AF,1
+N06DA03,rivastigmine,5,N06DA,1
+N02CC04,rizatriptan,5,N02CC,1
+M03AC09,rocuronium bromide,5,M03AC,1
+M01AH02,rofecoxib,5,M01AH,1
+R03DX07,roflumilast,5,R03DX,1
+B02BX04,romiplostim,5,B02BX,1
+N04BC04,ropinirole,5,N04BC,1
+N01BB09,ropivacaine,5,N01BB,1
+C10AA07,rosuvastatin,5,C10AA,1
+B03XA05,roxadustat,5,B03XA,1
+J01FA06,roxithromycin,5,J01FA,1
+J07BD52,"measles, combinations with mumps and rubella, live attenuated",5,J07BD,1
+R06AX28,rupatadine,5,R06AX,2
+C05CA01,rutoside,5,C05CA,3
+L01EJ01,ruxolitinib,5,L01EJ,1
+C09DX04,valsartan and sacubitril,5,C09DX,1
+N04BD03,safinamide,5,N04BD,1
+R03CC02,salbutamol,5,R03CC,1
+N02BA05,salicylamide,5,N02BA,1
+D01AE12,salicylic acid,5,D01AE,1
+R03AC12,salmeterol,5,R03AC,1
+A16AX07,sapropterin,5,A16AX,1
+L04AC14,sarilumab,5,L04AC,1
+A10BH03,saxagliptin,5,A10BH,1
+P01AB07,secnidazole,5,P01AB,1
+L04AC10,secukinumab,5,L04AC,1
+N04BD01,selegiline,5,N04BD,1
+D01AE13,selenium sulfide,5,D01AE,1
+B01AC27,selexipag,5,B01AC,1
+L01EX22,selpercatinib,5,L01EX,1
+L01EE04,selumetinib,5,L01EE,1
+A10BJ06,semaglutide,5,A10BJ,1
+R05CA06,senega,5,R05CA,1
+A06AB06,senna glycosides,5,A06AB,2
+D01AC14,sertaconazole,5,D01AC,1
+N05AE03,sertindole,5,N05AE,1
+N06AB06,sertraline,5,N06AB,1
+V03AE02,sevelamer,5,V03AE,1
+N01AB08,sevoflurane,5,N01AB,1
+G04BE03,sildenafil,5,G04BE,2
+A03AX13,silicones,5,A03AX,1
+G04CA04,silodosin,5,G04CA,1
+D06BA01,silver sulfadiazine,5,D06BA,1
+A05BA03,silymarin,5,A05BA,1
+J05AP05,simeprevir,5,J05AP,1
+C10AA01,simvastatin,5,C10AA,1
+L04AE03,siponimod,5,L04AE,1
+L04AH01,sirolimus,5,L04AH,1
+A10BH01,sitagliptin,5,A10BH,1
+B05XA08,sodium acetate,5,B05XA,1
+A16AX11,sodium benzoate,5,A16AX,1
+B05CB04,sodium bicarbonate,5,B05CB,3
+S01AX07,sodium borate,5,S01AX,1
+A12CA01,sodium chloride,5,A12CA,2
+B05CB02,sodium citrate,5,B05CB,2
+A07EB01,cromoglicic acid,5,A07EB,1
+A12CE02,sodium selenite,5,A12CE,2
+A01AA01,sodium fluoride,5,A01AA,2
+J01XC01,fusidic acid,5,J01XC,1
+B05XA14,sodium glycerophosphate,5,B05XA,1
+A06AG11,"sodium lauryl sulfoacetate, incl. combinations",5,A06AG,1
+A01AA02,sodium monofluorophosphate,5,A01AA,3
+C02DD01,nitroprusside,5,C02DD,1
+A06AB08,sodium picosulfate,5,A06AB,2
+A06AD13,sodium sulfate,5,A06AD,1
+N03AG01,valproic acid,5,N03AG,2
+V03AE10,sodium zirconium cyclosilicate,5,V03AE,1
+J05AP08,sofosbuvir,5,J05AP,1
+G04BD08,solifenacin,5,G04BD,2
+H01CB01,somatostatin,5,H01CB,1
+H01AC01,somatropin,5,H01AC,1
+L01EX02,sorafenib,5,L01EX,1
+A06AD18,sorbitol,5,A06AD,2
+C07AA07,sotalol,5,C07AA,1
+J01MA09,sparfloxacin,5,J01MA,1
+J01FA02,spiramycin,5,J01FA,1
+J01FA08,troleandomycin,5,J01FA,1
+C03DA01,spironolactone,5,C03DA,1
+J05AF04,stavudine,5,J05AF,1
+B01AD01,streptokinase,5,B01AD,1
+A07AA04,streptomycin,5,A07AA,1
+M05BX03,strontium ranelate,5,M05BX,1
+A07AB04,succinylsulfathiazole,5,A07AB,1
+A02BX02,sucralfate,5,A02BX,1
+V03AB35,sugammadex,5,V03AB,1
+J01CG01,sulbactam,5,J01CG,1
+A11DA02,sulbutiamine,5,A11DA,1
+D01AC09,sulconazole,5,D01AC,1
+D10AF06,sulfacetamide,5,D10AF,2
+J01EC01,sulfamethoxazole,5,J01EC,2
+M04AB02,sulfinpyrazone,5,M04AB,1
+D10AB02,sulfur,5,D10AB,1
+M01AB02,sulindac,5,M01AB,1
+J01EC02,sulfadiazine,5,J01EC,1
+J01EB03,sulfadimidine,5,J01EB,1
+A07EC01,sulfasalazine,5,A07EC,1
+N05AL01,sulpiride,5,N05AL,1
+N02CC01,sumatriptan,5,N02CC,1
+L01EX01,sunitinib,5,L01EX,1
+L04AD02,tacrolimus,5,L04AD,1
+G04BE08,tadalafil,5,G04BE,1
+S01EE05,tafluprost,5,S01EE,1
+L01XK04,talazoparib,5,L01XK,1
+L02BA01,tamoxifen,5,L02BA,1
+G04CA02,tamsulosin,5,G04CA,1
+D05AX05,tazarotene,5,D05AX,1
+J01CG02,tazobactam,5,J01CG,1
+J01XX11,tedizolid,5,J01XX,1
+L01BC03,tegafur,5,L01BC,1
+A06AX06,tegaserod,5,A06AX,1
+J01XA02,teicoplanin,5,J01XA,1
+J05AF11,telbivudine,5,J05AF,1
+C09CA07,telmisartan,5,C09CA,1
+L01AX03,temozolomide,5,L01AX,1
+L01EG01,temsirolimus,5,L01EG,1
+B01AD11,tenecteplase,5,B01AD,1
+J05AF13,tenofovir alafenamide,5,J05AF,1
+J05AF07,tenofovir disoproxil,5,J05AF,1
+M01AC02,tenoxicam,5,M01AC,1
+G04CA03,terazosin,5,G04CA,1
+D01BA02,terbinafine,5,D01BA,1
+R03CC03,terbutaline,5,R03CC,1
+G01AG02,terconazole,5,G01AG,1
+L04AK02,teriflunomide,5,L04AK,1
+H05AA02,teriparatide,5,H05AA,1
+H01BA04,terlipressin,5,H01BA,1
+G03BA03,testosterone,5,G03BA,5
+J06BB02,tetanus immunoglobulin,5,J06BB,1
+J07AM01,tetanus toxoid,5,J07AM,1
+C05AD02,tetracaine,5,C05AD,1
+H01AA02,tetracosactide,5,H01AA,1
+J01AA07,tetracycline,5,J01AA,1
+R01AA06,tetryzoline,5,R01AA,3
+P03BA04,tetramethrin,5,P03BA,1
+M03BX07,tetrazepam,5,M03BX,1
+L04AX02,thalidomide,5,L04AX,1
+R03DA04,theophylline,5,R03DA,2
+A11DA01,thiamine (vit B1),5,A11DA,4
+J01BA02,thiamphenicol,5,J01BA,1
+M03BX05,thiocolchicoside,5,M03BX,1
+L01BB03,tioguanine,5,L01BB,1
+D08AK06,thiomersal,5,D08AK,1
+N01AF03,thiopental,5,N01AF,1
+N05AC02,thioridazine,5,N05AC,1
+L01AC01,thiotepa,5,L01AC,1
+N05AL03,tiapride,5,N05AL,1
+M01AE11,tiaprofenic acid,5,M01AE,1
+G03CX01,tibolone,5,G03CX,1
+B01AC24,ticagrelor,5,B01AC,1
+B01AC05,ticlopidine,5,B01AC,1
+A03AB17,tiemonium iodide,5,A03AB,1
+J01AA12,tigecycline,5,J01AA,1
+P01AA05,tilbroquinol,5,P01AA,1
+P01AA30,tilbroquinol and tiliquinol,5,P01AA,1
+C07AA06,timolol,5,C07AA,1
+P01AB02,tinidazole,5,P01AB,1
+B01AB10,tinzaparin,5,B01AB,1
+D01AC07,tioconazole,5,D01AC,1
+R03BB04,tiotropium bromide,5,R03BB,1
+B01AC17,tirofiban,5,B01AC,1
+A10BX16,tirzepatide,5,A10BX,1
+M03BX02,tizanidine,5,M03BX,1
+J01GB01,tobramycin,5,J01GB,1
+L04AC07,tocilizumab,5,L04AC,1
+A11HA03,tocopherol (vit E),5,A11HA,3
+L04AF01,tofacitinib,5,L04AF,1
+N05BA23,tofisopam,5,N05BA,1
+N05BA06,lorazepam,5,N05BA,1
+M01AG02,tolfenamic acid,5,M01AG,1
+M01AB03,tolmetin,5,M01AB,1
+D01AE18,tolnaftate,5,D01AE,1
+G04BD07,tolterodine,5,G04BD,1
+C03XA01,tolvaptan,5,C03XA,1
+N03AX11,topiramate,5,N03AX,1
+L01CE01,topotecan,5,L01CE,1
+C03CA04,torasemide,5,C03CA,1
+L01CX01,trabectedin,5,L01CX,1
+A11AA04,multivitamins and trace elements,5,A11AA,1
+N02AX02,tramadol,5,N02AX,1
+C09AA10,trandolapril,5,C09AA,1
+B02AA02,tranexamic acid,5,B02AA,1
+N06AF04,tranylcypromine,5,N06AF,1
+L01FD01,trastuzumab,5,L01FD,1
+L01FD04,trastuzumab deruxtecan,5,L01FD,1
+S01EE04,travoprost,5,S01EE,1
+N06AX05,trazodone,5,N06AX,1
+L01FX20,tremelimumab,5,L01FX,1
+D10AD01,tretinoin,5,D10AD,1
+H02AB08,triamcinolone,5,H02AB,2
+C03DB02,triamterene,5,C03DB,1
+C05AX05,tribenoside,5,C05AX,1
+D08AE04,triclosan,5,D08AE,1
+N05AB06,trifluoperazine,5,N05AB,2
+S01AD02,trifluridine,5,S01AD,1
+N04AA01,trihexyphenidyl,5,N04AA,1
+A03AA05,trimebutine,5,A03AA,1
+C01EB15,trimetazidine,5,C01EB,1
+J01EA01,trimethoprim,5,J01EA,1
+N06AA06,trimipramine,5,N06AA,1
+R06AX07,triprolidine,5,R06AX,1
+L02AE04,triptorelin,5,L02AE,1
+D06BB02,tromantadine,5,D06BB,1
+S01FA06,tropicamide,5,S01FA,1
+A04AA03,tropisetron,5,A04AA,1
+G04BD09,trospium,5,G04BD,1
+C05CA04,troxerutin,5,C05CA,1
+B06AA07,trypsin,5,B06AA,1
+G03AD02,ulipristal,5,G03AD,1
+R03BB07,umeclidinium bromide,5,R03BB,1
+D01AE04,undecylenic acid,5,D01AE,1
+L04AF03,upadacitinib,5,L04AF,1
+G03GA04,urofollitropin,5,G03GA,1
+B01AD04,urokinase,5,B01AD,1
+A05AA02,ursodeoxycholic acid,5,A05AA,1
+L04AC05,ustekinumab,5,L04AC,1
+J07AF01,diphtheria toxoid,5,J07AF,1
+J07BC02,"hepatitis A, inactivated, whole virus",5,J07BC,1
+J05AB11,valaciclovir,5,J05AB,1
+N05CM09,Valerianae radix,5,N05CM,1
+J05AB14,valganciclovir,5,J05AB,1
+C09CA03,valsartan,5,C09CA,1
+J01XA01,vancomycin,5,J01XA,1
+G04BE09,vardenafil,5,G04BE,1
+N07BA03,varenicline,5,N07BA,1
+M03AC03,vecuronium,5,M03AC,1
+L04AG05,vedolizumab,5,L04AG,1
+J05AP55,sofosbuvir and velpatasvir,5,J05AP,1
+L01XX52,venetoclax,5,L01XX,1
+N06AX16,venlafaxine,5,N06AX,1
+C08DA01,verapamil,5,C08DA,1
+S01LA01,verteporfin,5,S01LA,1
+N03AG04,vigabatrin,5,N03AG,1
+R03AK10,vilanterol and fluticasone furoate,5,R03AK,1
+N06AX24,vilazodone,5,N06AX,1
+A10BH02,vildagliptin,5,A10BH,1
+L01CA01,vinblastine,5,L01CA,1
+C04AX17,vinburnine,5,C04AX,1
+C04AX07,vincamine,5,C04AX,1
+L01CA02,vincristine,5,L01CA,1
+L01CA04,vinorelbine,5,L01CA,1
+N06BX18,vinpocetine,5,N06BX,1
+B02BA01,phytomenadione,5,B02BA,2
+B02BD10,von Willebrand factor,5,B02BD,1
+A02BC08,vonoprazan,5,A02BC,1
+J02AC03,voriconazole,5,J02AC,1
+N06AX26,vortioxetine,5,N06AX,2
+J05AP56,"sofosbuvir, velpatasvir and voxilaprevir",5,J05AP,1
+B01AA03,warfarin,5,B01AA,1
+C03BA10,xipamide,5,C03BA,1
+R01AA07,xylometazoline,5,R01AA,1
+R03DC01,zafirlukast,5,R03DC,1
+N05CF03,zaleplon,5,N05CF,1
+L01EL03,zanubrutinib,5,L01EL,1
+J05AF01,zidovudine,5,J05AF,1
+A16AX05,zinc acetate,5,A16AX,1
+B05XA12,zinc chloride,5,B05XA,1
+A12CB02,zinc gluconate,5,A12CB,1
+D11AX12,pyrithione zinc,5,D11AX,1
+A12CB01,zinc sulfate,5,A12CB,1
+N05AE04,ziprasidone,5,N05AE,1
+M05BA08,zoledronic acid,5,M05BA,1
+N02CC03,zolmitriptan,5,N02CC,1
+N05CF02,zolpidem,5,N05CF,1
+N03AX15,zonisamide,5,N03AX,1
+N05CF01,zopiclone,5,N05CF,1
+N05AF05,zuclopenthixol,5,N05AF,1
+N06AX14,tianeptine,5,N06AX,1
+A12BA04,Potassium hydrogencarbonate,5,A12BA,0
+C05BA01,Organo-heparinoid,5,C05BA,0

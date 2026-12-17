@@ -1,0 +1,215 @@
+class_id,name
+opioid,opioid
+benzodiazepine,benzodiazepine
+qt_known_risk,qt known risk
+serotonergic,serotonergic
+other_cns_depressant,other cns depressant
+raas_inhibitor,ACE inhibitor or ARB
+diuretic,diuretic (any class)
+nsaid,NSAID (aspirin excluded: dose-dependent)
+statin,statin
+cyp3a4_substrate,cyp3a4 substrate
+protease_inhibitor,protease inhibitor
+coumarin_anticoagulant,coumarin anticoagulant
+systemic_fusidic_acid,systemic fusidic acid
+acid_suppressant,acid-suppressing medicine (PPI or H2 receptor antagonist)
+antihistamine,H1 antihistamine (systemic products in the dataset)
+sedating_antihistamine,first-generation sedating H1 antihistamine
+vitamin_b12_supplement,vitamin B12 supplement
+cyp3a4_or_2d6_inhibitor,CYP3A4 or CYP2D6 inhibitor
+loratadine_containing,loratadine
+chloramphenicol_containing,chloramphenicol
+myelosuppressive_drug,myelosuppressive drug (bone marrow depression)
+sodium_chloride_containing,sodium chloride (intravenous infusion)
+glucose_containing,glucose (intravenous infusion)
+hyponatraemia_risk_drug,drug that raises the vasopressin effect or the risk of hyponatraemia (glucose label class statement)
+bromelain_containing,bromelain
+anticoagulant_or_antiplatelet,anticoagulant or platelet aggregation inhibitor (bromelain SmPC 4.3 class statement)
+glucosamine_containing,glucosamine
+antidiabetic,antidiabetic medicine (glucosamine SmPC 4.5 hypoglycaemic-agent statement)
+vitamin_b1_containing,vitamin B1 (thiamine)
+thioctic_acid_containing,thioctic acid (alpha-lipoic acid)
+licorice_containing,liquorice root (Glycyrrhiza) preparation
+peppermint_oil_containing,Peppermint oil preparations
+cough_suppressant,Cough suppressant (antitussive)
+beta2_agonist,Beta-2 adrenergic agonist
+dapoxetine_containing,Dapoxetine-containing product
+ambroxol_containing,Ambroxol-containing product
+atomoxetine_containing,Atomoxetine-containing product
+budesonide_containing,Budesonide-containing product
+alendronate_containing,Alendronate-containing product
+mannitol_containing,Mannitol-containing product
+nifuroxazide_containing,Nifuroxazide-containing product
+fennel_oil_containing,Fennel oil-containing product
+oral_contraceptive,Oral contraceptive (progestogen or oestrogen product in this dataset)
+halogenated_anaesthetic,halogenated inhalation anaesthetic agent
+systemic_corticosteroid,systemic corticosteroid
+non_selective_beta_blocker,non-selective beta-adrenergic blocking agent
+hypokalaemic_diuretic,hypokalaemia-inducing diuretic
+stimulant_laxative,stimulant laxative
+insulin_containing,insulin-containing product
+tetracycline_antibiotic,tetracycline antibiotic
+fluoroquinolone,fluoroquinolone antibiotic
+oral_iron_preparation,oral iron preparation
+thyroid_hormone,thyroid hormone
+bisphosphonate,bisphosphonate
+antiepileptic,antiepileptic medicine
+antidepressant,antidepressant medicine
+narrow_therapeutic_index_drug,medicine with a narrow therapeutic index
+expectorant,expectorant or mucolytic medicine
+strong_cyp3a4_inhibitor,strong inhibitor of cytochrome P450 3A4
+cyp3a4_inducer,inducer of cytochrome P450 3A4
+bcrp_inhibitor,inhibitor of breast cancer resistance protein
+cyp1a2_inhibitor,inhibitor of cytochrome P450 1A2
+beta_blocker,beta-adrenergic blocking agent
+alpelisib_containing,alpelisib (containing product)
+lorlatinib_containing,lorlatinib (containing product)
+osimertinib_containing,osimertinib (containing product)
+ribociclib_containing,ribociclib (containing product)
+selpercatinib_containing,selpercatinib (containing product)
+upadacitinib_containing,upadacitinib (containing product)
+perampanel_containing,perampanel (containing product)
+riluzole_containing,riluzole (containing product)
+rimegepant_containing,rimegepant (containing product)
+ponesimod_containing,ponesimod (containing product)
+icosapent_ethyl_containing,icosapent ethyl (containing product)
+phenoxymethyl_penicillin_containing,phenoxymethyl penicillin (containing product)
+eltrombopag_olamine_containing,eltrombopag olamine (containing product)
+hydroxychloroquine_sulfate_containing,hydroxychloroquine sulfate (containing product)
+hydroxyethyl_starch_containing,hydroxyethyl starch (containing product)
+pentosan_polysulphate_containing,pentosan polysulphate (containing product)
+leuprorelin_containing,leuprorelin (containing product)
+licorice_root_containing,licorice root (containing product)
+hexoprenaline_containing,hexoprenaline (containing product)
+vincamine_containing,vincamine (containing product)
+thiamphenicol_containing,thiamphenicol (containing product)
+lipids_containing,lipids (containing product)
+anethol_containing,anethol (containing product)
+potassium_bicarbonate_containing,potassium bicarbonate (containing product)
+interferon_beta-1a_containing,interferon beta-1a (containing product)
+macrogol_3350_containing,macrogol 3350 (containing product)
+sodium_sulfate_containing,sodium sulfate (containing product)
+butamirate_citrate_containing,butamirate citrate (containing product)
+acalabrutinib_containing,acalabrutinib (containing product)
+axitinib_containing,axitinib (containing product)
+crizotinib_containing,crizotinib (containing product)
+olaparib_containing,olaparib (containing product)
+pazopanib_containing,pazopanib (containing product)
+nintedanib_containing,nintedanib (containing product)
+venetoclax_containing,venetoclax (containing product)
+immunosuppressant,immunosuppressive medicinal product
+interferon_beta,interferon beta product
+cytidine_analogue,cytidine nucleoside analogue
+hepatotoxic_medicine,medicine with recognised hepatotoxic potential
+atezolizumab_containing,atezolizumab (containing product)
+durvalumab_containing,durvalumab (containing product)
+alirocumab_containing,alirocumab (containing product)
+ado-trastuzumab_emtansine_containing,ado-trastuzumab emtansine (containing product)
+cladribine_containing,cladribine (containing product)
+degarelix_containing,degarelix (containing product)
+emtricitabine_containing,emtricitabine (containing product)
+asparaginase_containing,asparaginase (containing product)
+enfortumab_vedotin-ejfv_containing,enfortumab vedotin-ejfv (containing product)
+crisaborole_containing,crisaborole (containing product)
+cytotoxic_chemotherapy,cytotoxic antineoplastic chemotherapy
+pgp_inhibitor,inhibitor of P-glycoprotein
+cyp2c19_inhibitor,inhibitor of cytochrome P450 2C19
+nivolumab_containing,nivolumab (containing product)
+romiplostim_containing,romiplostim (containing product)
+pegfilgrastim_containing,pegfilgrastim (containing product)
+talazoparib_containing,talazoparib (containing product)
+selumetinib_containing,selumetinib (containing product)
+biological_dmard,biological disease-modifying antirheumatic or immunomodulatory medicine
+live_vaccine,live attenuated vaccine
+anti_vegf,vascular endothelial growth factor inhibitor
+cyp2c9_substrate,substrate of cytochrome P450 2C9
+brentuximab_vedotin_containing,brentuximab vedotin (containing product)
+cabazitaxel_containing,cabazitaxel (containing product)
+carfilzomib_containing,carfilzomib (containing product)
+certolizumab_pegol_containing,certolizumab pegol (containing product)
+golimumab_containing,golimumab (containing product)
+faricimab_containing,faricimab (containing product)
+ms_dmt,disease-modifying therapy for multiple sclerosis
+ugt1a1_inducer,inducer of UDP glucuronosyltransferase 1A1
+imiglucerase_containing,imiglucerase (containing product)
+macitentan_containing,macitentan (containing product)
+niraparib_containing,niraparib (containing product)
+zanubrutinib_containing,zanubrutinib (containing product)
+pembrolizumab_containing,pembrolizumab (containing product)
+natalizumab_containing,natalizumab (containing product)
+miglustat_containing,miglustat (containing product)
+raltegravir_containing,raltegravir (containing product)
+trabectedin_containing,trabectedin (containing product)
+xanthine_oxidase_inhibitor,inhibitor of xanthine oxidase
+maoi,monoamine oxidase inhibitor
+photosensitising_medicine,medicine that increases photosensitivity
+mitotane_containing,mitotane (containing product)
+mercaptopurine_containing,mercaptopurine (containing product)
+netupitant_containing,netupitant (containing product)
+thiotepa_containing,thiotepa (containing product)
+esketamine_containing,esketamine (containing product)
+busulphan_containing,busulphan (containing product)
+polatuzumab_containing,polatuzumab (containing product)
+tremelimumab_containing,tremelimumab (containing product)
+verteporfin_containing,verteporfin (containing product)
+pgp_substrate,P-glycoprotein substrate
+bcrp_substrate,breast cancer resistance protein substrate
+pgp_inducer,P-glycoprotein inducer
+oct2_substrate,organic cation transporter 2 substrate
+platinum_chemotherapy,platinum-based chemotherapy
+fluoropyrimidine,fluoropyrimidine
+cyp2c8_inhibitor,CYP2C8 inhibitor
+ugt_substrate,UGT substrate
+cyp2c19_substrate,CYP2C19 substrate
+afatinib_containing,afatinib (containing product)
+alectinib_containing,alectinib (containing product)
+apalutamide_containing,apalutamide (containing product)
+asciminib_containing,asciminib (containing product)
+enzalutamide_containing,enzalutamide (containing product)
+eribulin_containing,eribulin (containing product)
+imiquimod_containing,imiquimod (containing product)
+infliximab_containing,infliximab (containing product)
+interferon_beta_1b_containing,interferon beta-1b (containing product)
+cetuximab_containing,cetuximab (containing product)
+decitabine_containing,decitabine (containing product)
+fampridine_containing,fampridine (containing product)
+paclitaxel_protein_bound_containing,paclitaxel protein-bound (containing product)
+aminoglycoside,aminoglycoside antibiotic
+aminosalicylate,aminosalicylate
+tricyclic_antidepressant,tricyclic antidepressant
+melphalan_containing,melphalan (containing product)
+hepatitis_b_immunoglobulin_containing,hepatitis b immunoglobulin (containing product)
+avibactam_containing,avibactam (containing product)
+procarbazine_containing,procarbazine (containing product)
+thioguanine_containing,thioguanine (containing product)
+pralatrexate_containing,pralatrexate (containing product)
+isoproterenol_containing,isoproterenol (containing product)
+iron_sucrose_containing,iron sucrose (containing product)
+amphotericin_b_liposomal_containing,amphotericin b liposomal (containing product)
+paricalcitol_containing,paricalcitol (containing product)
+valganciclovir_containing,valganciclovir (containing product)
+purine_nucleoside_analogue,purine nucleoside analogue
+thiopurine,thiopurine
+antifibrinolytic,antifibrinolytic
+anticholinergic,anticholinergic medicine
+balsalazide_containing,balsalazide (containing product)
+chlorambucil_containing,chlorambucil (containing product)
+lomustine_containing,lomustine (containing product)
+olsalazine_containing,olsalazine (containing product)
+luliconazole_containing,luliconazole (containing product)
+vitamin_k_containing,vitamin k (containing product)
+macrogol_4000_containing,macrogol 4000 (containing product)
+testosterone_oenanthate_containing,testosterone oenanthate (containing product)
+penicillin_g_procaine_containing,penicillin g procaine (containing product)
+olodaterol_hydrochloride_containing,olodaterol hydrochloride (containing product)
+ginkgo_containing,Ginkgo biloba containing products
+gelatin_containing,Gelatin-containing products (modified fluid gelatin)
+alizapride_containing,Alizapride-containing products
+antihypertensive,"Antihypertensive medicines (ATC C02, C03, C07, C08, C09)"
+nitrate,Organic nitrates and related derivatives (ATC C01DA)
+ketoanalogue_containing,Alpha ketoanalogue of amino acids (containing product)
+piribedil_containing,Piribedil (containing product)
+calcium_containing,Calcium-containing medicines (ATC A12AA calcium preparations)
+sedative,"Sedatives and anxiolytics (ATC N05B anxiolytics, N05C hypnotics and sedatives)"
+potassium_sparing_diuretic,potassium-sparing diuretic (containing product)
+potassium_salt,potassium salt supplement (containing product)
