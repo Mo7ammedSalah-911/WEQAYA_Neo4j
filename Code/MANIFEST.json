@@ -83,7 +83,7 @@
   },
   {
    "path": "audit/F1_INVENTORY.md",
-   "sha256": "22cf6344501139b200ee5eea931de08319c7a8f5057f2157fe532dca34336f38",
+   "sha256": "ca10bde1404c3c2019d01c29048bbed5a08d711752c13650015b4ef994443418",
    "bytes": 1670
   },
   {
@@ -113,12 +113,12 @@
   },
   {
    "path": "audit/VERIFICATION_RECORD.json",
-   "sha256": "d1182f813c5eccc6aebd68697042be153facccaca88bbc3247a1f8b532e20eea",
+   "sha256": "19bbfe2fb2a8bf800d65e2b2a38e9a3f9d23f79814805108934da229193d35d3",
    "bytes": 7994
   },
   {
    "path": "audit/VERIFICATION_RECORD.md",
-   "sha256": "da81807f99ee2b18e80f7c081614d1d464223a43d154558bd096c7fc08847682",
+   "sha256": "cd8ac38c34b40a4717eb102efdbd25300a18696e51630ecbe2d2dee278915726",
    "bytes": 2064
   },
   {
