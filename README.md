@@ -240,6 +240,9 @@ A `MISMATCH` line or a non-zero exit means the database does not hold what this 
 
 ## Querying the graph
 
+The query library is 12 files in `Code/queries/`, and `Code/queries/user/` holds the 10 queries the checker runs, so
+one definition answers each question whether you open it in the browser or call it from a script.
+
 ### In Neo4j Browser, which is the shortest route
 
 The database is already serving Neo4j Browser on <http://localhost:7474>. Open it and connect:
@@ -440,7 +443,6 @@ project.
 | Ingredient classifications | 912, each tied to the rule that derived it |
 | Products | 25,061 rows, of which 15,116 carry an ingredient mapping |
 | Ingredient names | 2,793 (2,788 substances, 5 placeholders) |
-| Query library | 12 files in `Code/queries/`, and 10 end-user queries in `Code/queries/user/` |
 
 Every row stays in the graph whether or not it carries a quotable sentence, and no query hides a row.
 `Code/COVERAGE.md` says how many rows carry the sentence they rest on, and what each coverage value means.
